@@ -31,7 +31,7 @@ async function setup(width,role='admin'){
   else if(path==='/api/admin/overview')result={totals:{users:1,activeUsers:1,events:1,words:1,progress:1,unlocked:1,chats:0},items:[{...user,events:1,words:1,progress:1,unlocked:1,chats:0}],total:1,page:1,pageSize:10};
   else if(path==='/api/admin/records'){const kind=new URL(req.url()).searchParams.get('kind');result={items:kind==='progress'?[{id:'coffee',userId:user.id,username:user.username,data:state.progress.coffee}]:kind==='words'?state.words.map(data=>({id:data.id,userId:user.id,username:user.username,data})):state.events.map(data=>({id:data.id,userId:user.id,username:user.username,data})),counts:{events:1,words:1,progress:1},total:1,page:1,pageSize:10,readAt:'2026-11-25T00:00:00Z'}}
   else if(path==='/api/chats'){const chat={...body,date:new Date().toISOString(),ended:false,hints:0,provider:'siliconflow',messages:[{role:'assistant',text:'Hi! What can I get for you today?'}]};state.chats.push(chat);result=chat}
-  else if(path.endsWith('/turn')){const chat=state.chats.find(c=>c.id===path.split('/')[3]);chat.messages.push({role:'user',text:body.text},{role:'assistant',text:'Of course. Would you like that to go?'});result={chat}}
+  else if(path.endsWith('/turn')){const chat=state.chats.find(c=>c.id===path.split('/')[3]);chat.messages.push({role:'user',text:body.text},{role:'assistant',text:process.env.PRODUCT_SCREENSHOTS&&body.text==='To go, please. Can I have oat milk?'?'Absolutely! A small latte with oat milk, to go. Anything else?':'Of course. Would you like that to go?'});result={chat}}
   else if(path.endsWith('/finish')){const chat=state.chats.find(c=>c.id===path.split('/')[3]);chat.ended=true;result=chat}
   else {await route.fulfill({status:501,json:{detail:'Unexpected test request: '+path}});return}
   await route.fulfill({json:result});
@@ -72,14 +72,20 @@ try{
   }
   if(process.env.PRODUCT_SCREENSHOTS){
    const dest=new URL('../../docs/screenshots/',import.meta.url);await fs.mkdir(dest,{recursive:true});
-   for(const [name,path] of [['home','/'],['videos','/videos'],['video-practice','/learn/nasa-career?tab=transcript'],['dictation','/learn/nasa-career?tab=dictation'],['shadowing','/learn/nasa-career?tab=shadow'],['scenarios','/scenarios'],['vocabulary','/vocabulary'],['history','/history']]){
+   for(const [name,path] of [['home','/'],['videos','/videos'],['video-practice','/learn/nasa-career?tab=transcript'],['dictation','/learn/nasa-career?tab=dictation'],['shadowing','/learn/nasa-career?tab=shadow'],['scenarios','/scenarios'],['vocabulary','/vocabulary'],['history','/history'],['scenario-chat','/chat/coffee']]){
     if(process.env.SCREENSHOT_NAMES&&!process.env.SCREENSHOT_NAMES.split(',').includes(name))continue;
     await goto(path);await page.evaluate(()=>document.fonts.ready);
     const captureTab={'video-practice':'原文积累',dictation:'听写复现',shadowing:'跟读练习'}[name];if(captureTab)await page.getByRole('button',{name:captureTab,exact:true}).click();
     if(['video-practice','dictation','shadowing'].includes(name)){await page.locator('video').evaluate(async v=>{if(v.readyState<2)await new Promise(resolve=>v.addEventListener('loadeddata',resolve,{once:true}));v.currentTime=12;await new Promise(resolve=>v.addEventListener('seeked',resolve,{once:true}));v.pause();});}
     if(name==='dictation'){await page.getByLabel('听写内容').fill('Hi I am Jasmin');await page.getByRole('button',{name:'校验这次听写'}).click();}
+    if(name==='scenario-chat'){
+     await page.getByRole('button',{name:'开始对话',exact:true}).click();
+     for(const [i,message] of ['A small latte, please.','To go, please. Can I have oat milk?'].entries()){
+      await page.getByLabel('对话输入').fill(message);await page.getByRole('button',{name:'发送回复'}).click();await expect(page.locator('.message.assistant')).toHaveCount(i+2);
+     }
+    }
     if(name==='shadowing'){await page.getByRole('button',{name:'查看英文原句'}).click();}
-    await page.mouse.move(0,0);await page.waitForTimeout(1800);await page.screenshot({path:new URL(name+'.png',dest).pathname.replace(/^\/(\w:)/,'$1'),fullPage:['dictation','shadowing','vocabulary','history'].includes(name)});
+    await page.mouse.move(0,0);await page.waitForTimeout(1800);await page.screenshot({path:new URL(name+'.png',dest).pathname.replace(/^\/(\w:)/,'$1'),fullPage:['dictation','shadowing','vocabulary','history','scenario-chat'].includes(name)});
    }
    await browser.close();process.exit(0);
   }
