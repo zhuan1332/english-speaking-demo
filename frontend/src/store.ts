@@ -5,7 +5,7 @@ export interface Progress { passes:number; ranges:Range[]; ready:boolean; positi
 export interface Word {id:string;text:string;note:string;meaning:string;type:string;tags:string;date:string;due:string;level:number;sources:{lesson:string;segment:number;sentence:string;zh:string;chat?:string}[]}
 export interface CustomScenario {title:string;scenario:string;userRole:string;aiRole:string;goals:string[];level:string;opening:string;sourceVideo?:string|null}
 export interface Chat {scenarioDefinition?:CustomScenario;id:string;lesson:string;mode:string;messages:{role:'user'|'assistant';text:string;hint?:boolean}[];date:string;ended:boolean;hints:number;recordings?:string[];draft?:string;provider?:'deepseek'|'siliconflow'}
-export interface AppState {progress:Record<string,Progress>;words:Word[];chats:Chat[];events:{id:string;type:string;title:string;date:string;lesson?:string;definition?:CustomScenario}[];reviews:{id:string;wordId?:string;date:string;result:string}[]}
+export interface AppState {progress:Record<string,Progress>;words:Word[];chats:Chat[];events:{id:string;type:string;title:string;date:string;lesson?:string;definition?:CustomScenario;interests?:string[]}[];reviews:{id:string;wordId?:string;date:string;result:string}[]}
 const empty:AppState={progress:{},words:[],chats:[],events:[],reviews:[]};
 export const state=reactive<AppState>(structuredClone(empty));
 export function loadUserCache(){

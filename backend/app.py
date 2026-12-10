@@ -71,6 +71,9 @@ class StateBody(BaseModel):
                 if not isinstance(row,dict) or not isinstance(row.get('id'),str) or not 1<=len(row['id'])<=100: raise ValueError('Invalid id')
                 if not isinstance(row.get('date'),str): raise ValueError('Invalid date')
                 ids.append(row['id'])
+                if key=='events' and row.get('type')=='preferences':
+                    interests=row.get('interests')
+                    if row['id']!='learning-interests' or not isinstance(interests,list) or len(interests)>5 or any(not isinstance(x,str) or x not in ['餐饮购物','社交生活','出行住宿','工作交流','拓展听力'] for x in interests) or len(set(interests))!=len(interests): raise ValueError('Invalid interests')
                 if key=='events' and row.get('type')=='scenario':
                     if not custom_id(row['id']): raise ValueError('Invalid scenario id')
                     CustomScenario.model_validate(row.get('definition'))

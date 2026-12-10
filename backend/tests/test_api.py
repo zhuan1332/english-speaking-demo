@@ -351,3 +351,17 @@ def test_filtered_excel_export(client):
         assert 'included' in rows and 'excluded' not in rows
     body['types']=[];assert client.post('/api/export',json=body).status_code==422
     body['types']=['words'];body['start']='2026-12-01';assert client.post('/api/export',json=body).status_code==422
+
+
+def test_learning_interests_roundtrip_validation_and_scope(client,monkeypatch):
+    before=client.get('/api/bootstrap').json();data=before['state']
+    data['events']=[e for e in data['events'] if e['id']!='learning-interests']
+    data['events'].append({'id':'learning-interests','type':'preferences','date':'2026-12-10T00:00:00Z','title':'学习兴趣','interests':['拓展听力','工作交流']})
+    r=client.put('/api/state',json={'revision':before['revision'],'state':data});assert r.status_code==200,r.text
+    result=client.get('/api/bootstrap').json()
+    assert next(e for e in result['state']['events'] if e['id']=='learning-interests')['interests']==['拓展听力','工作交流']
+    data['events'][-1]['interests']=['invalid']
+    assert client.put('/api/state',json={'revision':result['revision'],'state':data}).status_code==422
+    monkeypatch.setattr(auth,'uid',lambda:999999999)
+    from db import read_state
+    with server.transaction() as cur:assert not any(e['id']=='learning-interests' for e in read_state(cur)['events'])

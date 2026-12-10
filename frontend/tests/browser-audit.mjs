@@ -4,7 +4,7 @@ import fs from 'node:fs/promises';
 const out=new URL('../../docs/ui-check/',import.meta.url);await fs.mkdir(out,{recursive:true});
 const browser=await chromium.launch({headless:true,channel:'msedge',args:['--use-fake-ui-for-media-stream','--use-fake-device-for-media-stream']});
 const reports=[];const flowWidth=Number(process.env.FLOW_WIDTH||375);
-const makeState=()=>({progress:{coffee:{passes:2,ready:false,viewed:true,ranges:[],position:0,drafts:{},answers:{},checks:{},recordings:[]}},words:[{id:'word-test',text:'Could you give me a little more time?',meaning:'可以再给我一点时间吗？',note:'在工作中礼貌地请求延期',type:'表达',tags:'工作',date:'2026-11-25T00:00:00Z',due:'2026-11-01T00:00:00Z',level:0,sources:[{lesson:'coffee',segment:0,sentence:'Could you give me a little more time?',zh:'可以再给我一点时间吗？'}]}],events:[{id:'event-test',type:'watch',title:'完成第二遍无字幕观看',lesson:'coffee',date:'2026-11-25T00:00:00Z'}],reviews:[],chats:[]});
+const makeState=()=>({progress:{coffee:{passes:2,ready:false,viewed:true,ranges:[],position:0,drafts:{},answers:{},checks:{},recordings:[]}},words:[{id:'word-test',text:'Could you give me a little more time?',meaning:'可以再给我一点时间吗？',note:'在工作中礼貌地请求延期',type:'表达',tags:'工作',date:'2026-11-25T00:00:00Z',due:'2026-11-01T00:00:00Z',level:0,sources:[{lesson:'coffee',segment:0,sentence:'Could you give me a little more time?',zh:'可以再给我一点时间吗？'}]}],events:[...(process.env.INTEREST_ONLY?[]:[{id:'learning-interests',type:'preferences',date:'2026-12-10T00:00:00Z',title:'学习兴趣',interests:process.env.PRODUCT_SCREENSHOTS?['拓展听力']:[]}]),{id:'event-test',type:'watch',title:'完成第二遍无字幕观看',lesson:'coffee',date:'2026-11-25T00:00:00Z'}],reviews:[],chats:[]});
 async function setup(width,role='admin'){
  const context=await browser.newContext({viewport:{width,height:844},deviceScaleFactor:1});let state=makeState(),revision=1,logged=true;
  await context.route('**/api/**',async route=>{
@@ -59,9 +59,12 @@ try{
  if(process.env.FLOWS_ONLY){
   const goto=async path=>{await page.goto('http://127.0.0.1:5174/#'+path);await page.locator('.app-shell').waitFor()};
   await page.getByLabel('用户名',{exact:true}).fill('visual_test');await page.getByLabel('密码',{exact:true}).fill('fixture-password');await page.getByRole('button',{name:'登录',exact:true}).click();await page.locator('.app-shell').waitFor();
+  if(process.env.INTEREST_ONLY){
+   await expect(page.getByRole('dialog',{name:'选择学习兴趣'})).toBeVisible();await page.getByLabel('太空与科学',{exact:true}).check();await inspect(page,'interest-picker',flowWidth);await page.getByRole('button',{name:'保存兴趣并推荐'}).click();await expect(page.getByRole('dialog')).toHaveCount(0);await expect(page.locator('.hero h2')).toContainText('宇航员');await expect(page.locator('.hero-art img')).toBeVisible();await inspect(page,'personalized-home',flowWidth);await page.reload();await page.locator('.hero').waitFor();await expect(page.getByRole('dialog')).toHaveCount(0);await expect(page.locator('.hero h2')).toContainText('宇航员');await page.getByRole('button',{name:'调整兴趣'}).click();await page.getByLabel('太空与科学',{exact:true}).uncheck();await page.getByLabel('职场交流',{exact:true}).check();await page.getByRole('button',{name:'保存兴趣并推荐'}).click();await expect(page.locator('.hero h2')).toContainText('进度');await page.getByRole('button',{name:'调整兴趣'}).click();await page.getByRole('button',{name:'探索全部主题'}).click();await expect(page.locator('.hero')).toContainText('探索推荐');console.log('PASS interests onboarding, persistence, recommendation change, reset',JSON.stringify(reports));await browser.close();process.exit(reports.some(r=>r.issues.length||r.pageOverflow)?1:0);
+  }
   if(process.env.PRODUCT_SCREENSHOTS){
    const dest=new URL('../../docs/screenshots/',import.meta.url);await fs.mkdir(dest,{recursive:true});
-   for(const [name,path] of [['videos','/videos'],['video-practice','/learn/nasa-career?tab=transcript'],['scenarios','/scenarios']]){
+   for(const [name,path] of [['home','/'],['videos','/videos'],['video-practice','/learn/nasa-career?tab=transcript'],['scenarios','/scenarios']]){
     await goto(path);await page.evaluate(()=>document.fonts.ready);
     if(name==='video-practice'){await page.locator('video').evaluate(async v=>{if(v.readyState<2)await new Promise(resolve=>v.addEventListener('loadeddata',resolve,{once:true}));v.currentTime=12;await new Promise(resolve=>v.addEventListener('seeked',resolve,{once:true}));v.pause();});}
     await page.waitForTimeout(500);await page.screenshot({path:new URL(name+'.png',dest).pathname.replace(/^\/(\w:)/,'$1'),fullPage:false});
