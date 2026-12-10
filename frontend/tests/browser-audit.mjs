@@ -59,6 +59,15 @@ try{
  if(process.env.FLOWS_ONLY){
   const goto=async path=>{await page.goto('http://127.0.0.1:5174/#'+path);await page.locator('.app-shell').waitFor()};
   await page.getByLabel('用户名',{exact:true}).fill('visual_test');await page.getByLabel('密码',{exact:true}).fill('fixture-password');await page.getByRole('button',{name:'登录',exact:true}).click();await page.locator('.app-shell').waitFor();
+  if(process.env.PRODUCT_SCREENSHOTS){
+   const dest=new URL('../../docs/screenshots/',import.meta.url);await fs.mkdir(dest,{recursive:true});
+   for(const [name,path] of [['videos','/videos'],['video-practice','/learn/nasa-career?tab=transcript'],['scenarios','/scenarios']]){
+    await goto(path);await page.evaluate(()=>document.fonts.ready);
+    if(name==='video-practice'){await page.locator('video').evaluate(async v=>{if(v.readyState<2)await new Promise(resolve=>v.addEventListener('loadeddata',resolve,{once:true}));v.currentTime=12;await new Promise(resolve=>v.addEventListener('seeked',resolve,{once:true}));v.pause();});}
+    await page.waitForTimeout(500);await page.screenshot({path:new URL(name+'.png',dest).pathname.replace(/^\/(\w:)/,'$1'),fullPage:false});
+   }
+   await browser.close();process.exit(0);
+  }
   if(process.env.FREE_LEARNING_ONLY){
    await goto('/learn/hotel?tab=transcript');await expect(page.locator('.transcript')).toBeVisible();await page.getByRole('button',{name:'收藏第1句',exact:true}).click();await expect(page.getByLabel('自动释义')).not.toHaveValue('');await page.getByRole('button',{name:'关闭收藏'}).click();await page.getByRole('button',{name:'听写复现',exact:true}).click();await page.getByLabel('听写内容').fill('Hello I am staying in room two hundred and four');await page.getByRole('button',{name:'校验这次听写'}).click();await expect(page.locator('.dictation-diff')).toBeVisible();await inspect(page,'free-dictation',flowWidth);await page.getByRole('button',{name:'理解问答',exact:true}).click();await page.getByRole('button',{name:'查看参考答案'}).click();await expect(page.locator('.answer-box')).toBeVisible();await page.getByRole('button',{name:'跟读练习',exact:true}).click();await page.getByRole('button',{name:'查看英文原句'}).click();await expect(page.locator('.answer-box.english')).toBeVisible();await inspect(page,'free-shadow',flowWidth);await goto('/collection');await expect(page.locator('.locked-cover')).toHaveCount(0);await inspect(page,'free-collection',flowWidth);console.log('PASS unwatched video transcript, collect, dictation, answer, shadow and collection',JSON.stringify(reports));await browser.close();process.exit(reports.some(r=>r.issues.length||r.pageOverflow)?1:0);
   }
