@@ -64,10 +64,13 @@ try{
   }
   if(process.env.PRODUCT_SCREENSHOTS){
    const dest=new URL('../../docs/screenshots/',import.meta.url);await fs.mkdir(dest,{recursive:true});
-   for(const [name,path] of [['home','/'],['videos','/videos'],['video-practice','/learn/nasa-career?tab=transcript'],['scenarios','/scenarios']]){
+   for(const [name,path] of [['home','/'],['videos','/videos'],['video-practice','/learn/nasa-career?tab=transcript'],['dictation','/learn/nasa-career?tab=dictation'],['shadowing','/learn/nasa-career?tab=shadow'],['scenarios','/scenarios']]){
     await goto(path);await page.evaluate(()=>document.fonts.ready);
-    if(name==='video-practice'){await page.locator('video').evaluate(async v=>{if(v.readyState<2)await new Promise(resolve=>v.addEventListener('loadeddata',resolve,{once:true}));v.currentTime=12;await new Promise(resolve=>v.addEventListener('seeked',resolve,{once:true}));v.pause();});}
-    await page.waitForTimeout(500);await page.screenshot({path:new URL(name+'.png',dest).pathname.replace(/^\/(\w:)/,'$1'),fullPage:false});
+    const captureTab={'video-practice':'原文积累',dictation:'听写复现',shadowing:'跟读练习'}[name];if(captureTab)await page.getByRole('button',{name:captureTab,exact:true}).click();
+    if(['video-practice','dictation','shadowing'].includes(name)){await page.locator('video').evaluate(async v=>{if(v.readyState<2)await new Promise(resolve=>v.addEventListener('loadeddata',resolve,{once:true}));v.currentTime=12;await new Promise(resolve=>v.addEventListener('seeked',resolve,{once:true}));v.pause();});}
+    if(name==='dictation'){await page.getByLabel('听写内容').fill('Hi I am Jasmin');await page.getByRole('button',{name:'校验这次听写'}).click();}
+    if(name==='shadowing'){await page.getByRole('button',{name:'查看英文原句'}).click();}
+    await page.mouse.move(0,0);await page.waitForTimeout(1800);await page.screenshot({path:new URL(name+'.png',dest).pathname.replace(/^\/(\w:)/,'$1'),fullPage:['dictation','shadowing'].includes(name)});
    }
    await browser.close();process.exit(0);
   }
