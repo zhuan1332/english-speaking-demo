@@ -1,0 +1,80 @@
+{
+  "title": "如何成为宇航员",
+  "subtitle": "How can I be an astronaut?",
+  "relatedScenario": "work",
+  "questions": [
+    {
+      "q": "视频中提到，需要哪个领域的硕士学位？",
+      "answer": "科学、技术、工程或数学等 STEM 领域。",
+      "keys": [
+        "stem",
+        "science",
+        "engineering",
+        "科学",
+        "工程",
+        "数学"
+      ]
+    },
+    {
+      "q": "宇航员为什么需要通过体检？",
+      "answer": "训练和任务包含太空行走、发射和驾驶飞机，需要良好的身体状态。",
+      "keys": [
+        "physical",
+        "spacewalk",
+        "fit",
+        "身体",
+        "行走",
+        "发射"
+      ]
+    },
+    {
+      "q": "第一次穿航天服时，她有什么感受？",
+      "answer": "很棒，但比想象中更难，也很累。",
+      "keys": [
+        "hard",
+        "tiring",
+        "awesome",
+        "难",
+        "累",
+        "棒"
+      ]
+    },
+    {
+      "q": "她认为最棒的工作经历是什么？",
+      "answer": "认识一起工作的宇航员、工程师、任务控制和支持人员。",
+      "keys": [
+        "meeting",
+        "people",
+        "认识",
+        "同事",
+        "团队"
+      ]
+    }
+  ],
+  "expressions": [
+    [
+      "a bunch of",
+      "一堆；许多"
+    ],
+    [
+      "let's move on",
+      "我们继续吧"
+    ],
+    [
+      "you have what it takes",
+      "你具备所需的能力"
+    ],
+    [
+      "I could go on",
+      "我还能继续说下去"
+    ],
+    [
+      "by far",
+      "远远地；显然"
+    ],
+    [
+      "stick with",
+      "坚持使用"
+    ]
+  ]
+}

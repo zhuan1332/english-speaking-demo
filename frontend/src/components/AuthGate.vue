@@ -1,0 +1,11 @@
+<script setup lang="ts">
+import {ref,onMounted} from 'vue';
+import App from '../App.vue';import {account} from '../auth';import {api,setToken} from '../api';import {loadUserCache} from '../store';import {initializeSync,startSync,loadSyncMeta} from '../sync';
+const loading=ref(true),ready=ref(false),setup=ref(false),username=ref('admin'),password=ref(''),code=ref(''),error=ref('');
+type AuthResult={user:{id:number;username:string;role:string}|null;token:string;setupRequired?:boolean};
+async function enter(r:AuthResult){account.user=r.user;setToken(r.token);loadUserCache();loadSyncMeta();await initializeSync();startSync();ready.value=true;}
+async function check(){loading.value=true;try{const r=await api<AuthResult>('/auth/me');setup.value=!!r.setupRequired;if(r.user)await enter(r);}catch(e){error.value=(e as Error).message;}finally{loading.value=false;}}
+async function submit(){loading.value=true;error.value='';try{const r=await api<AuthResult>(setup.value?'/auth/setup':'/auth/login','POST',{username:username.value,password:password.value,setup_code:code.value});await enter(r);}catch(e){error.value=(e as Error).message;}finally{loading.value=false;}}
+onMounted(check);
+</script>
+<template><App v-if="ready"/><main v-else class="auth-page"><form class="card auth-card" @submit.prevent="submit"><span class="eyebrow">SPEAKEASY · 开口</span><h1>{{setup?'设置管理员':'欢迎回来'}}</h1><p>{{setup?'原有学习数据会保留在此管理员账号。':'登录后继续你的英语练习。普通用户账号由管理员创建。'}}</p><label>用户名<input v-model="username" required pattern="[a-zA-Z0-9_]{3,40}" autocomplete="username" placeholder="3–40 位字母、数字或下划线"/></label><label>密码<input v-model="password" type="password" required minlength="8" maxlength="128" :autocomplete="setup?'new-password':'current-password'" placeholder="至少 8 位"/></label><label v-if="setup">本机初始化码<input v-model="code" type="password" required autocomplete="off"/><small>打开项目 backend/admin-setup.txt，复制其中内容。只需初始化一次。</small></label><p v-if="error" class="error" role="alert">{{error}}</p><button class="btn primary wide" :disabled="loading">{{loading?'连接中…':setup?'设置并进入':'登录'}}</button><button v-if="setup" type="button" class="text-button" @click="setup=false">已有账号，前往登录</button><button type="button" class="text-button" @click="check">刷新连接状态</button></form></main></template>

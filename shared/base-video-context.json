@@ -1,0 +1,146 @@
+[
+  {
+    "id": "coffee",
+    "title": "一杯咖啡，也能从容点单",
+    "scenario": "你是顾客，点一杯中杯冰拿铁，换燕麦奶并打包。",
+    "segments": [
+      {
+        "en": "Hi! What can I get for you today?"
+      },
+      {
+        "en": "Could I have a medium iced latte, please?"
+      },
+      {
+        "en": "Of course. Would you like regular milk?"
+      },
+      {
+        "en": "Could you make it with oat milk instead?"
+      },
+      {
+        "en": "Sure. Is that for here or to go?"
+      },
+      {
+        "en": "To go, please. And could I get a little less ice?"
+      }
+    ]
+  },
+  {
+    "id": "weekend",
+    "title": "今晚没空，周末见怎么样？",
+    "scenario": "朋友邀请你今晚看电影。你已有安排，希望改到周六晚上。",
+    "segments": [
+      {
+        "en": "Hey, do you want to catch a movie tonight?"
+      },
+      {
+        "en": "I would love to, but I already have plans tonight."
+      },
+      {
+        "en": "No worries. How about this weekend?"
+      },
+      {
+        "en": "Saturday evening works for me. Does that work for you?"
+      },
+      {
+        "en": "Sounds good! Shall we meet outside the cinema at seven?"
+      },
+      {
+        "en": "Perfect. See you there!"
+      }
+    ]
+  },
+  {
+    "id": "meal",
+    "title": "这好像不是我点的餐",
+    "scenario": "你点了蔬菜意面，却收到鸡肉意面。请服务员帮忙更换。",
+    "segments": [
+      {
+        "en": "Excuse me, I think there has been a mix-up."
+      },
+      {
+        "en": "I ordered the vegetable pasta, but this has chicken in it."
+      },
+      {
+        "en": "I am sorry about that. Let me check your order."
+      },
+      {
+        "en": "Could you replace it with the vegetable pasta, please?"
+      },
+      {
+        "en": "Of course. It will take about ten minutes."
+      },
+      {
+        "en": "That is fine. Thank you for your help."
+      }
+    ]
+  },
+  {
+    "id": "hello",
+    "title": "认识新朋友，从一句问候开始",
+    "scenario": "你在读书会第一次遇见 Alex。介绍自己，并主动询问对方的兴趣。",
+    "segments": [
+      {
+        "en": "Hi, I am Alex. Is this your first time here?"
+      },
+      {
+        "en": "Yes, it is. I just moved to the neighborhood."
+      },
+      {
+        "en": "Welcome! What do you like to do in your free time?"
+      },
+      {
+        "en": "I enjoy reading and going for walks. How about you?"
+      },
+      {
+        "en": "I love cooking. Maybe we could get coffee sometime."
+      },
+      {
+        "en": "That sounds lovely. Nice to meet you!"
+      }
+    ]
+  },
+  {
+    "id": "hotel",
+    "title": "房间有点问题，可以帮忙吗？",
+    "scenario": "你入住酒店后发现空调不制冷。向前台说明情况并询问能否换房。",
+    "segments": [
+      {
+        "en": "Hello, I am staying in room two hundred and four."
+      },
+      {
+        "en": "The air conditioning does not seem to be working."
+      },
+      {
+        "en": "I am sorry to hear that. Is the room too warm?"
+      },
+      {
+        "en": "Yes. Could someone take a look, or could I change rooms?"
+      },
+      {
+        "en": "We have another room available. I can move you right away."
+      }
+    ]
+  },
+  {
+    "id": "work",
+    "title": "进度晚了一点，怎么说清楚？",
+    "scenario": "你需要向同事说明报告将延迟到明天下午，并确认新的交付安排。",
+    "segments": [
+      {
+        "en": "Do you have a minute? I wanted to give you a quick update."
+      },
+      {
+        "en": "The report is taking longer than I expected."
+      },
+      {
+        "en": "I am still waiting for the latest sales figures."
+      },
+      {
+        "en": "Would it be okay if I sent it tomorrow afternoon?"
+      },
+      {
+        "en": "That works. Please send me what you have so far today."
+      }
+    ]
+  }
+]

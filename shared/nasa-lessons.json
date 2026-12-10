@@ -1,0 +1,3590 @@
+[
+  {
+    "id": "nasa-career",
+    "title": "如何成为宇航员",
+    "subtitle": "How can I be an astronaut?",
+    "category": "拓展听力",
+    "level": "B1–B2",
+    "color": "#c9d5e5",
+    "icon": "meal",
+    "duration": 233.28,
+    "segments": [
+      {
+        "en": "Hi, I'm Jasmin Moghbeli.",
+        "start": 0.52,
+        "end": 1.74,
+        "zh": "大家好，我是贾斯敏·莫赫贝利。"
+      },
+      {
+        "en": "I'm a NASA astronaut and this is #AskNASA.",
+        "start": 1.74,
+        "end": 5.46,
+        "zh": "我是NASA宇航员，这里是#AskNASA。"
+      },
+      {
+        "en": "[Music] NASA will be opening its applications for more astronauts on March 2nd through March 31st.",
+        "start": 5.8,
+        "end": 15.9,
+        "zh": "[音乐] 3月2日至3月31日，NASA将开启新一轮宇航员申请。"
+      },
+      {
+        "en": "So, we've got a bunch of questions related to that.",
+        "start": 16.48,
+        "end": 19.439,
+        "zh": "所以，我们收到了一堆相关问题。"
+      },
+      {
+        "en": "What is this online assessment about?",
+        "start": 19.439,
+        "end": 22.109,
+        "zh": "这个在线评估是关于什么的？"
+      },
+      {
+        "en": "It's testing things like your aptitude and skills to make sure earlier in the process that you have what it takes to be a NASA astronaut.",
+        "start": 22.109,
+        "end": 30.14,
+        "zh": "它测试的是你的能力和技能，以确保在流程早期就知道你是否具备成为NASA宇航员的素质。"
+      },
+      {
+        "en": "Okay, let's move on to our next question.",
+        "start": 30.58,
+        "end": 33.08,
+        "zh": "好的，让我们继续下一个问题。"
+      },
+      {
+        "en": "What degrees don't count?",
+        "start": 33.44,
+        "end": 36.16,
+        "zh": "哪些学位不算数？"
+      },
+      {
+        "en": "So I like to be positive and start with what degrees do count.",
+        "start": 36.16,
+        "end": 39.74,
+        "zh": "我喜欢从积极的角度开始说哪些学位算数。"
+      },
+      {
+        "en": "So, you do need a master's degree.",
+        "start": 39.74,
+        "end": 42.28,
+        "zh": "所以，你确实需要一个硕士学位。"
+      },
+      {
+        "en": "Thanks!",
+        "start": 42.92,
+        "end": 44.38,
+        "zh": "谢谢！"
+      },
+      {
+        "en": "You need a master's degree in a STEM field so Science, Technology, Engineering or Mathematics.",
+        "start": 44.38,
+        "end": 50.42,
+        "zh": "你需要一个STEM领域的硕士学位，即科学、技术、工程或数学。"
+      },
+      {
+        "en": "There are certain degrees in there that don't count such as nursing, psychology, exercise physiology or social sciences, but for details on that you can go to nasa.gov/astronauts.",
+        "start": 50.43,
+        "end": 63.42,
+        "zh": "其中有某些学位不算数，比如护理、心理学、运动生理学或社会科学，但具体细节你可以访问nasa.gov/astronauts查询。"
+      },
+      {
+        "en": "What was the weirdest question you got during your interview?",
+        "start": 65.26,
+        "end": 68.44,
+        "zh": "在你面试期间被问到最奇怪的问题是什么？"
+      },
+      {
+        "en": "So, when I went to see the ear doctor in the interview, and he asked if I could do a Valsalva Maneuver.",
+        "start": 70.22,
+        "end": 75.62,
+        "zh": "当我在面试中去看耳科医生时，他问我能不能做瓦尔萨尔瓦动作。"
+      },
+      {
+        "en": "You may be familiar with that from flying in commercial aircraft.",
+        "start": 76.84,
+        "end": 81.06,
+        "zh": "你可能在乘坐民航飞机时对此有所了解。"
+      },
+      {
+        "en": "Anyway, afterwords he told me I did textbook Valsalva.",
+        "start": 81.069,
+        "end": 85.819,
+        "zh": "总之，事后他告诉我我做的瓦尔萨尔瓦动作堪称教科书级别。"
+      },
+      {
+        "en": "Shoo in.",
+        "start": 85.819,
+        "end": 86.96000000000001,
+        "zh": "必胜无疑。"
+      },
+      {
+        "en": "Next question.",
+        "start": 86.96000000000001,
+        "end": 87.96000000000001,
+        "zh": "下一个问题。"
+      },
+      {
+        "en": "What are you most excited about for being a part of the Artemis generation?",
+        "start": 89.02,
+        "end": 92.8,
+        "zh": "作为阿尔忒弥斯一代的一员，你最期待什么？"
+      },
+      {
+        "en": "Wow!",
+        "start": 94.02000000000001,
+        "end": 94.7,
+        "zh": "哇！"
+      },
+      {
+        "en": "I could go on about that one for a while.",
+        "start": 94.88,
+        "end": 97.12,
+        "zh": "关于那个我可以说很久。"
+      },
+      {
+        "en": "First off, we haven't stepped on another planetary body in my lifetime.",
+        "start": 97.12,
+        "end": 100.32,
+        "zh": "首先，在我有生之年我们还没有踏上过另一个行星的表面。"
+      },
+      {
+        "en": "So, it will be super exciting to see someone I know stepping on the surface of the Moon.",
+        "start": 100.6,
+        "end": 105.8,
+        "zh": "所以，看到我认识的人踏上月球表面将会超级令人兴奋。"
+      },
+      {
+        "en": "But also, how that sets us up for future missions to go farther than we have ever gone in our solar system before, on to Mars.",
+        "start": 105.81,
+        "end": 112.46000000000001,
+        "zh": "但同时，这也为我们未来的任务做好了准备，让我们比以往在太阳系中走得更远，前往火星。"
+      },
+      {
+        "en": "So, we're constantly working on training.",
+        "start": 113.47999999999999,
+        "end": 115.42,
+        "zh": "所以，我们一直在持续进行训练。"
+      },
+      {
+        "en": "Our first two years were purely training.",
+        "start": 115.43,
+        "end": 117.759,
+        "zh": "我们前两年纯粹是训练。"
+      },
+      {
+        "en": "Tomorrow I'm getting in the neutral buoyancy lab to practice a spacewalk.",
+        "start": 117.759,
+        "end": 121.389,
+        "zh": "明天我要去中性浮力实验室练习太空行走。"
+      },
+      {
+        "en": "Friday I'm getting in a T-38, so it's a continuous process every day.",
+        "start": 121.389,
+        "end": 125.649,
+        "zh": "周五我要驾驶T-38教练机，所以这是一个每天持续的过程。"
+      },
+      {
+        "en": "Here, let's move on to our next question.",
+        "start": 125.649,
+        "end": 128.32,
+        "zh": "下面，我们来看下一个问题。"
+      },
+      {
+        "en": "Why do astronauts need to pass a physical?",
+        "start": 128.32,
+        "end": 131.22,
+        "zh": "为什么宇航员需要通过身体素质测试？"
+      },
+      {
+        "en": "So, there are actually lots of physical aspects to our astronaut training and I can tell you that from the last two years I've constantly been working out.",
+        "start": 132.12,
+        "end": 140.44,
+        "zh": "实际上，我们的宇航员训练中有很多身体的方面，我可以告诉你，在过去两年里我一直在持续锻炼。"
+      },
+      {
+        "en": "But you need to be able to one, do the spacewalks.",
+        "start": 140.44,
+        "end": 143.53,
+        "zh": "但你需要能够做到，第一，进行太空行走。"
+      },
+      {
+        "en": "You also need to be able to launch to space, fly in jets, so need to make sure everyone is in their best physical condition.",
+        "start": 143.53,
+        "end": 150.72,
+        "zh": "你还需要能够发射到太空，驾驶喷气式飞机，所以需要确保每个人都处于最佳身体状态。"
+      },
+      {
+        "en": "Well the first time I got in the suit, it was a lot harder than I thought it was going to be.",
+        "start": 151.86,
+        "end": 156.44,
+        "zh": "嗯，我第一次穿上宇航服的时候，比我想象的要难得多。"
+      },
+      {
+        "en": "You're working within this whole spacesuit, it's really your own spacecraft and it's really tiring.",
+        "start": 156.52,
+        "end": 161.68,
+        "zh": "你在整个宇航服里工作，它实际上是你自己的小型航天器，而且真的很累。"
+      },
+      {
+        "en": "You walk with your hands, not your feet.",
+        "start": 162.16,
+        "end": 164.57999999999998,
+        "zh": "你是用手走路，而不是用脚。"
+      },
+      {
+        "en": "Everything you do, you're much bigger than you expect to be so you have to make sure you're not running into things.",
+        "start": 164.57999999999998,
+        "end": 169.01,
+        "zh": "你做的每件事，你的体积比你预期的大很多，所以你必须确保不撞到东西。"
+      },
+      {
+        "en": "My first thought was, this is awesome, but this it's also really hard.",
+        "start": 169.01,
+        "end": 172.68,
+        "zh": "我的第一反应是，这太棒了，但同时也真的很难。"
+      },
+      {
+        "en": "Hummm.",
+        "start": 173.82,
+        "end": 174.66,
+        "zh": "嗯。"
+      },
+      {
+        "en": "Well, tell your \"friend\" that at NASA we really like the planet Earth and we don't wanna waste all that paper.",
+        "start": 174.67000000000002,
+        "end": 181.95,
+        "zh": "好吧，告诉你那位“朋友”，在NASA我们真的很喜欢地球，我们不想浪费那么多纸。"
+      },
+      {
+        "en": "We had over eighteen thousand applications last time so, we'll probably stick with emails.",
+        "start": 181.95,
+        "end": 186.82,
+        "zh": "上次我们收到了超过一万八千份申请，所以，我们可能还是用电子邮件吧。"
+      },
+      {
+        "en": "My best experience, by far, has been meeting the other people that work here.",
+        "start": 186.82,
+        "end": 191.6,
+        "zh": "目前为止，我最棒的体验就是遇到了在这里工作的其他人。"
+      },
+      {
+        "en": "Not just the other astronauts, but the engineers, those that work in Mission Control, all the support personnel that help us every day.",
+        "start": 191.6,
+        "end": 198.63,
+        "zh": "不仅仅是其他宇航员，还有工程师、任务控制中心的工作人员，以及每天帮助我们所有支持人员。"
+      },
+      {
+        "en": "The divers at the Neutral Buoyancy Lab.",
+        "start": 198.63,
+        "end": 200.66,
+        "zh": "中性浮力实验室的潜水员们。"
+      },
+      {
+        "en": "We've got so many people here at Johnson Space Center and all the other NASA centers supporting us every day.",
+        "start": 200.66,
+        "end": 206.84,
+        "zh": "约翰逊航天中心有这么多人，还有其他所有NASA中心每天都在支持我们。"
+      },
+      {
+        "en": "All right, that's all our questions.",
+        "start": 207.2,
+        "end": 208.52,
+        "zh": "好了，我们的问题问完了。"
+      },
+      {
+        "en": "Perfect!",
+        "start": 209.52,
+        "end": 210.34,
+        "zh": "完美！"
+      },
+      {
+        "en": "[Music]",
+        "start": 211.02,
+        "end": 215.72,
+        "zh": "[音乐]"
+      },
+      {
+        "en": "Do you have a question for NASA?",
+        "start": 222.54,
+        "end": 223.84,
+        "zh": "你有想问NASA的问题吗？"
+      },
+      {
+        "en": "Send your questions to our experts on Twitter using #AskNASA.",
+        "start": 224.26,
+        "end": 229.8,
+        "zh": "用#AskNASA把你的问题通过推特发给我们专家吧。"
+      }
+    ],
+    "questions": [
+      {
+        "q": "视频中提到，需要哪个领域的硕士学位？",
+        "answer": "科学、技术、工程或数学等 STEM 领域。",
+        "keys": [
+          "stem",
+          "science",
+          "engineering",
+          "科学",
+          "工程",
+          "数学"
+        ]
+      },
+      {
+        "q": "宇航员为什么需要通过体检？",
+        "answer": "训练和任务包含太空行走、发射和驾驶飞机，需要良好的身体状态。",
+        "keys": [
+          "physical",
+          "spacewalk",
+          "fit",
+          "身体",
+          "行走",
+          "发射"
+        ]
+      },
+      {
+        "q": "第一次穿航天服时，她有什么感受？",
+        "answer": "很棒，但比想象中更难，也很累。",
+        "keys": [
+          "hard",
+          "tiring",
+          "awesome",
+          "难",
+          "累",
+          "棒"
+        ]
+      },
+      {
+        "q": "她认为最棒的工作经历是什么？",
+        "answer": "认识一起工作的宇航员、工程师、任务控制和支持人员。",
+        "keys": [
+          "meeting",
+          "people",
+          "认识",
+          "同事",
+          "团队"
+        ]
+      }
+    ],
+    "scenario": "在已有生活场景中练习相关表达。",
+    "goals": [
+      "听懂主旨",
+      "复现关键内容",
+      "积累可迁移表达"
+    ],
+    "turns": [],
+    "relatedScenario": "work",
+    "sourceUrl": "https://images.nasa.gov/details/NHQ_2020_0302_AskNASA - How can I be an Astronaut",
+    "poster": "/media/nasa-career.png",
+    "expressions": [
+      {
+        "text": "a bunch of",
+        "meaning": "一堆；许多",
+        "segment": 3
+      },
+      {
+        "text": "let's move on",
+        "meaning": "我们继续吧",
+        "segment": 6
+      },
+      {
+        "text": "you have what it takes",
+        "meaning": "你具备所需的能力",
+        "segment": 5
+      },
+      {
+        "text": "I could go on",
+        "meaning": "我还能继续说下去",
+        "segment": 21
+      },
+      {
+        "text": "by far",
+        "meaning": "远远地；显然",
+        "segment": 42
+      },
+      {
+        "text": "stick with",
+        "meaning": "坚持使用",
+        "segment": 41
+      }
+    ]
+  },
+  {
+    "id": "nasa-daily",
+    "title": "太空中的日常生活",
+    "subtitle": "Daily life in space",
+    "category": "拓展听力",
+    "level": "B1–B2",
+    "color": "#c9d5e5",
+    "icon": "meal",
+    "duration": 459.54,
+    "segments": [
+      {
+        "en": "HELLO!",
+        "start": 0.2,
+        "end": 0.967,
+        "zh": "你好！"
+      },
+      {
+        "en": "I'M NASA ASTRONAUT JESSICA MEIR.",
+        "start": 0.967,
+        "end": 3.436,
+        "zh": "我是美国国家航空航天局宇航员杰西卡·梅尔。"
+      },
+      {
+        "en": "I RECENTLY SPENT 205 DAYS ONBOARD THE INTERNATIONAL SPACE STATION.",
+        "start": 3.436,
+        "end": 8.808,
+        "zh": "我最近在国际空间站度过了205天。"
+      },
+      {
+        "en": "THIS IS #AskNASA.",
+        "start": 8.808,
+        "end": 11.044,
+        "zh": "这里是#向NASA提问。"
+      },
+      {
+        "en": "[ MUSIC ] HELLO, MY NAME IS SANA.",
+        "start": 12.045,
+        "end": 19.452,
+        "zh": "[音乐] 你好，我叫萨娜。"
+      },
+      {
+        "en": "WHEN PEOPLE PRACTICE TO BE ASTRONAUTS, HOW DO THEY PRACTICE?",
+        "start": 19.452,
+        "end": 24.057,
+        "zh": "当人们练习成为宇航员时，他们是怎么练习的？"
+      },
+      {
+        "en": "YOU CAN'T JUST PULL AWAY, UM, GRAVITY FROM A PLACE.",
+        "start": 24.057,
+        "end": 27.927,
+        "zh": "你不能就这么把重力从某个地方拉开，嗯，因为重力是无形的。"
+      },
+      {
+        "en": "NO, YOU CAN'T, BECAUSE IT'S INVISIBLE.",
+        "start": 27.927,
+        "end": 30.029,
+        "zh": "不，你不能，因为重力是看不见的。"
+      },
+      {
+        "en": "YOU CAN'T SEE IT, SO HOW DO THEY PRACTICE?",
+        "start": 30.029,
+        "end": 33.166,
+        "zh": "你看不见它，所以他们怎么练习呢？"
+      },
+      {
+        "en": "WELL, SANA, THAT IS A GREAT QUESTION.",
+        "start": 33.166,
+        "end": 35.468,
+        "zh": "嗯，萨娜，这是一个很好的问题。"
+      },
+      {
+        "en": "IT IS SOMETHING THAT ALL OF THE NASA ENGINEERS AND PERSONNEL HAVE BEEN PERFECTING ON THE GROUND FOR US IN ORDER TO TRAIN US EFFECTIVELY AS ASTRONAUTS.",
+        "start": 35.468,
+        "end": 44.878,
+        "zh": "这是所有NASA工程师和工作人员在地面上为我们不断完善的事情，以便有效地训练我们成为宇航员。"
+      },
+      {
+        "en": "WE DO IT UNDER WATER IN A REALLY BIG POOL CALLED THE NEUTRAL BUOYANCY LAB.",
+        "start": 44.878,
+        "end": 50.183,
+        "zh": "我们是在水下做的，那是一个非常大的池子，叫做中性浮力实验室。"
+      },
+      {
+        "en": "UNDER WATER, WE CAN MIMIC SOME OF THOSE EFFECTS.",
+        "start": 50.183,
+        "end": 53.42,
+        "zh": "在水下，我们可以模拟一些这样的效果。"
+      },
+      {
+        "en": "WE CAN MAINTAIN WHAT WE CALL NEUTRAL BUOYANCY, WHERE WE DON'T FLOAT UP AND WE DON'T SINK DOWN.",
+        "start": 53.42,
+        "end": 58.992,
+        "zh": "我们能维持我们所说的中性浮力，既不会浮上去也不会沉下去。"
+      },
+      {
+        "en": "AND WE ALSO HAVE AN ENTIRE REPLICA OF THE INTERNATIONAL SPACE STATION, WHERE WE CAN LEARN AND TRAIN IN THE INSIDE OF THE SPACE STATION.",
+        "start": 58.992,
+        "end": 67.267,
+        "zh": "而且我们还有整个国际空间站的复制品，在那里我们可以学习和训练空间站的内部。"
+      },
+      {
+        "en": "IT IS REALLY INTERESTING FOR A LAUNCH, BECAUSE WE HAVE SPENT SO MANY HOURS TRAINING AND LEARNING HOW TO FLY THE SPACECRAFT.",
+        "start": 70.203,
+        "end": 77.377,
+        "zh": "对于发射来说，这真的很有趣，因为我们花了很多时间训练和学习如何驾驶航天器。"
+      },
+      {
+        "en": "I ACTUALLY HAD TO REMIND MYSELF, WOW, THIS IS REAL THIS TIME.",
+        "start": 77.377,
+        "end": 81.91499999999999,
+        "zh": "实际上，我不得不提醒自己，哇，这次是真的。"
+      },
+      {
+        "en": "SO IT WAS INCREDIBLY EXCITING TO FINALLY START FEELING THOSE THINGS.",
+        "start": 81.91499999999999,
+        "end": 86.019,
+        "zh": "所以，终于开始感受到那些东西，真是令人难以置信地兴奋。"
+      },
+      {
+        "en": "YOU COULD FEEL THE ENGINES IGNITE AND YOU CAN FEEL THE ACCELERATION ON YOUR BODY.",
+        "start": 86.019,
+        "end": 91.291,
+        "zh": "你能感觉到引擎点火，你能感觉到加速度施加在你的身体上。"
+      },
+      {
+        "en": "AND THEN, AFTER ONLY ABOUT EIGHT MINUTES, YOU'RE SUDDENLY WEIGHTLESS.",
+        "start": 91.291,
+        "end": 95.795,
+        "zh": "然后，仅仅大约八分钟后，你突然就失重了。"
+      },
+      {
+        "en": "AND THEN YOU WOULD REALIZE, OKAY, THIS IS REAL.",
+        "start": 95.795,
+        "end": 98.398,
+        "zh": "然后你就会意识到，好吧，这是真的。"
+      },
+      {
+        "en": "THIS ONE'S GOING TO ACTUALLY CARRY ME TO SPACE.",
+        "start": 98.398,
+        "end": 102.368,
+        "zh": "这个真的会把我带到太空去。"
+      },
+      {
+        "en": "WE ARE ABLE TO BRING A FEW ITEMS WITH US, SOME PERSONAL ITEMS THAT YOU WANT TO SUPPORT THROUGHOUT YOUR MISSION.",
+        "start": 102.368,
+        "end": 109.309,
+        "zh": "我们能够随身携带一些物品，一些你希望在任务中陪伴你的个人物品。"
+      },
+      {
+        "en": "ONE OF THE THINGS THAT I BROUGHT WAS MY PICCOLO.",
+        "start": 109.309,
+        "end": 111.945,
+        "zh": "我带来的其中一样东西是我的短笛。"
+      },
+      {
+        "en": "[ \"STAR WARS\" THEME SONG ]",
+        "start": 111.945,
+        "end": 115.61500000000001,
+        "zh": "[《星球大战》主题曲]"
+      },
+      {
+        "en": "I ALSO FLEW MY PANDA BEAR, PANDA MONIUM, WHO HAS BEEN WITH ME SINCE I WAS SIX YEARS OLD.",
+        "start": 120.62,
+        "end": 126.426,
+        "zh": "我还带了我的熊猫，潘达莫尼姆，它从六岁起就一直陪着我。"
+      },
+      {
+        "en": "HE'S BEEN IN THE ANTARCTIC, HE'S BEEN TRAVELING ALL AROUND THE PLANET, AND NOW HE'S ALSO BEEN TO SPACE.",
+        "start": 126.426,
+        "end": 132.665,
+        "zh": "它去过南极洲，环游过世界各地，现在它也去过太空了。"
+      },
+      {
+        "en": "SO FOR ME, MY SCHEDULE, I WAS ABLE TO MAINTAIN ABOUT THE SAME NUMBER OF HOURS.",
+        "start": 132.665,
+        "end": 136.836,
+        "zh": "所以对我而言，我的日程安排，我能够保持大约相同的小时数。"
+      },
+      {
+        "en": "SOME PEOPLE SLEEP MUCH BETTER IN SPACE THAN THEY DO ON EARTH, BECAUSE THEY DON'T HAVE THINGS LIKE SORE KNEES OR BACKS WITHOUT GRAVITY PUSHING DOWN ON YOU.",
+        "start": 136.836,
+        "end": 146.613,
+        "zh": "有些人在太空睡得比在地球上更好，因为没有重力压着你，就不会有膝盖疼或背疼的问题。"
+      },
+      {
+        "en": "WHAT WE HAVE IS A SLEEPING BAG, AND WE HAVE THAT UP AGAINST ONE OF THE WALLS, AND IT'S STRAPPED TO ONE OF THE WALLS SO THAT YOU CAN KIND OF KEEP YOURSELF IN POSITION.",
+        "start": 149.315,
+        "end": 157.29,
+        "zh": "我们有一个睡袋，我们把它放在一面墙边，并用带子绑在墙上，这样你可以让自己保持在一个位置上。"
+      },
+      {
+        "en": "I WOULD ZIP MYSELF IN THE SLEEPING BAG AND I ALSO HAD A LITTLE BELT THAT I WRAPPED AROUND THE MIDDLE AND I COULD PUT MY ARMS DOWN AND TRY TO KEEP THEM DOWN SOMETIMES.",
+        "start": 157.29,
+        "end": 165.33100000000002,
+        "zh": "我会把自己拉链进睡袋里，还有一个带子绑在中间，我能把手臂放下来，有时试着让它们保持不动。"
+      },
+      {
+        "en": "SOMETIMES I ACTUALLY SLEPT WITH MY ARMS UP OVER MY HEAD LIKE THAT.",
+        "start": 165.33100000000002,
+        "end": 168.96800000000002,
+        "zh": "有时候我实际上就那样把手举过头顶睡。"
+      },
+      {
+        "en": "USUALLY PEOPLE LIKE TO SECURE THEMSELVES A LITTLE BIT SO YOU'RE NOT JUST KINDA FREE-FLOATING EVERYWHERE AND THEN KINDA WAKING YOURSELF UP.",
+        "start": 168.96800000000002,
+        "end": 177.176,
+        "zh": "通常人们喜欢把自己固定好一点，这样你就不会到处飘浮，然后把自己弄醒。"
+      },
+      {
+        "en": "JUST LIKE EVERYTHING ELSE, GOING TO THE BATHROOM IN SPACE IS SOMETHING THAT YOU HAVE TO GET USED TO.",
+        "start": 177.176,
+        "end": 182.315,
+        "zh": "就像其他所有事情一样，在太空上厕所也是你必须习惯的事情。"
+      },
+      {
+        "en": "ONE OF THE BEST THINGS IS TO GET TRAINING FROM ALL OF YOUR CREW MATES THAT HAVE ALREADY BEEN UP THERE AND ALREADY USED TO USING EVERYTHING, LIKE THE TOILET.",
+        "start": 182.315,
+        "end": 189.722,
+        "zh": "最好的事情之一就是从那些已经上过太空并习惯使用所有东西（比如马桶）的机组同事那里接受培训。"
+      },
+      {
+        "en": "AND HOW THAT WORKS, WE ACTUALLY USE, LIKE, A VACUUM SYSTEM.",
+        "start": 189.722,
+        "end": 193.459,
+        "zh": "而且那是怎么运作的呢，我们实际上用的是真空系统。"
+      },
+      {
+        "en": "SO IMAGINE IF YOU HAVE A VACUUM CLEANER AND YOU'RE SUCKING THINGS DOWN.",
+        "start": 193.459,
+        "end": 197.32999999999998,
+        "zh": "想象一下，你有一个真空吸尘器，你在往下吸东西。"
+      },
+      {
+        "en": "WE TURN ON A BIG FAN, AND SO THAT'S PULLING EVERYTHING DOWN INTO THE TOILET.",
+        "start": 197.32999999999998,
+        "end": 201.801,
+        "zh": "我们打开一个大风扇，这样就所有东西都被吸进马桶里。"
+      },
+      {
+        "en": "WE HAVE A LONG FUNNEL THAT WE USE TO COLLECT ALL OF THE URINE.",
+        "start": 201.801,
+        "end": 205.338,
+        "zh": "我们有一个长漏斗，用来收集所有的尿液。"
+      },
+      {
+        "en": "AND THEN THERE'S ANOTHER SEAT THAT YOU CAN SIT ON, AGAIN, WITH THAT FAN PULLING THINGS THROUGH TO COLLECT EVERYTHING AND KEEP IT CONTAINED, WHICH OF COURSE, IS THE MOST IMPORTANT PART ON THE SPACE STATION.",
+        "start": 205.338,
+        "end": 216.482,
+        "zh": "然后还有一个你可以坐的座位，同样地，用风扇把东西吸过去，收集所有东西并保持密闭，这当然是空间站上最重要的事情。"
+      },
+      {
+        "en": "YOU DON'T WANNA HAVE EVERYTHING FLOATING AROUND.",
+        "start": 216.482,
+        "end": 219.619,
+        "zh": "你不想让所有东西都飘来飘去。"
+      },
+      {
+        "en": "[ REWINDING ] ...FLOATING AROUND.",
+        "start": 219.619,
+        "end": 221.821,
+        "zh": "[倒带] ...飘来飘去。"
+      },
+      {
+        "en": "AND IT WAS REALLY INTERESTING FOR ME IN THE BEGINNING IN THOSE FIRST FEW DAYS, YOUR BODY IS SENSING THINGS DIFFERENTLY, TOO, WITHOUT GRAVITY.",
+        "start": 221.821,
+        "end": 228.494,
+        "zh": "对我来说，刚开始的几天真的很有趣，没有重力，你的身体对事物的感知也会不同。"
+      },
+      {
+        "en": "YOU KNOW, EVERYTHING-- INCLUDING YOUR INTERNAL ORGANS, EVERYTHING IS KIND OF LIFTED UP.",
+        "start": 228.494,
+        "end": 232.999,
+        "zh": "你知道，一切——包括你的内脏器官——都会有某种向上提升的感觉。"
+      },
+      {
+        "en": "AND SO SOME OF THOSE PRESSURE SENSORS THAT GIVE YOU THAT FEELING THAT YOU NEED TO GO TO THE BATHROOM, THAT FEELING OF FULLNESS IN YOU BLADDER, THAT TAKES A LITTLE BIT OF TIME TO ADJUST TO SPACE AS WELL.",
+        "start": 232.999,
+        "end": 244.444,
+        "zh": "所以那些压力传感器，让你产生需要上厕所的感觉，那种膀胱充盈的感觉，也需要一点时间来适应太空。"
+      },
+      {
+        "en": "WE'RE ACTUALLY GETTING A NEW TOILET ONBOARD THE INTERNATIONAL SPACE STATION.",
+        "start": 244.444,
+        "end": 248.081,
+        "zh": "我们实际上在国际空间站上安装了一个新马桶。"
+      },
+      {
+        "en": "THIS NEW TOILET IS GOING TO BE A LITTLE BIT EASIER TO USE FOR BOTH MEN AND WOMEN.",
+        "start": 248.081,
+        "end": 252.585,
+        "zh": "这个新马桶对于男性和女性来说都会更容易使用一些。"
+      },
+      {
+        "en": "OF COURSE, THERE ARE SOME ANATOMICAL DIFFERENCE, AND SOME OF THE EARLIER VERSIONS DIDN'T TAKE INTO ACCOUNT EVERYTHING EQUALLY KIND OF FOR BOTH MEN AND WOMEN, SO THIS ONE SHOULD BE A LITTLE BIT EASIER TO USE FOR EVERYBODY.",
+        "start": 252.585,
+        "end": 264.564,
+        "zh": "当然，存在一些解剖学上的差异，而早期的一些版本并没有完全平等地考虑到男性和女性的不同需求，所以这个新马桶应该对每个人都更方便一些。"
+      },
+      {
+        "en": "IT'LL ALSO INCREASE THE CAPACITY.",
+        "start": 264.564,
+        "end": 266.199,
+        "zh": "它还会增加容量。"
+      },
+      {
+        "en": "WE'LL HAVE ANOTHER TOILET ONBOARD THE SPACE STATION.",
+        "start": 266.199,
+        "end": 268.468,
+        "zh": "我们将在空间站上再安装一个马桶。"
+      },
+      {
+        "en": "WE CAN CONTINUE TO TEST AND REFINE THESE TECHNOLOGIES THAT WILL BE USED ON THE FUTURE IN THE ORION SPACECRAFT WHEN ASTRONAUTS RETURN TO THE MOON.",
+        "start": 268.468,
+        "end": 279.479,
+        "zh": "我们可以继续测试和完善这些技术，这些技术将来会用于猎户座飞船，当宇航员重返月球时。"
+      },
+      {
+        "en": "MOST FEMALE ASTRONAUTS ACTUALLY SUPPRESS THEIR MENSTRUAL CYCLE WHEN WE GO ON OUR SPACE MISSIONS, JUST TO MAKE THINGS A LITTLE BIT MORE CONVENIENT.",
+        "start": 279.479,
+        "end": 287.954,
+        "zh": "实际上，大多数女性宇航员在执行太空任务时都会抑制月经周期，只是为了更方便一些。"
+      },
+      {
+        "en": "IT CERTAINLY IS NOT A REQUIREMENT.",
+        "start": 287.954,
+        "end": 289.956,
+        "zh": "这当然不是必须的。"
+      },
+      {
+        "en": "ALL OF THOSE FUNCTIONS CAN GO EXACTLY AS THEY DO DOWN ON EARTH.",
+        "start": 289.956,
+        "end": 294.093,
+        "zh": "所有这些功能都可以完全像在地球上一样进行。"
+      },
+      {
+        "en": "WE HAVE SUPPLIES UP THERE AS NEEDED AND WE CAN ACCOMMODATE IT WITH ALL OF THE HARDWARE THAT WE HAVE FOR THE TOILET.",
+        "start": 294.093,
+        "end": 300.333,
+        "zh": "我们上面有需要的物资，可以用所有马桶硬件来应对。"
+      },
+      {
+        "en": "TO WASH OUR HAIR, WE TAKE A DRINK BAG, JUST LIKE THE NORMAL DRINK BAGS WE USE, SO I'LL GET MY HAIR NICE AND WET, AND YOU HAVE TO JUST TAKE THAT WATER AND GET IT-- TOUCH RIGHT UP TO YOUR HAIR SO THAT IT STICKS ONTO YOUR HAIR, AND THEN YOU'LL RINSE IT ALL AROUND, APPLY YOUR SHAMPOO, RINSE IT AGAIN, AND THEN TOWEL IT OFF.",
+        "start": 300.333,
+        "end": 319.652,
+        "zh": "洗头发时，我们会用一个饮水袋，就像我们平时用的那种，所以我会把头发弄湿，你只需要把水弄到头发上，让它粘在头发上，然后冲洗均匀，涂抹洗发水，再次冲洗，最后用毛巾擦干。"
+      },
+      {
+        "en": "IT'S PRETTY SIMILAR TO WASHING YOUR HAIR ON THE GROUND.",
+        "start": 319.652,
+        "end": 323.122,
+        "zh": "这和在地面上洗头发很相似。"
+      },
+      {
+        "en": "THE FOOD THAT WE EAT ON THE INTERNATIONAL SPACE STATION IS DELICIOUS THESE DAYS.",
+        "start": 323.122,
+        "end": 327.493,
+        "zh": "如今，我们在国际空间站吃的食物很美味。"
+      },
+      {
+        "en": "IT'S REALLY NOT THAT KIND OF FREEZE-DRIED ICE CREAM THING THAT PEOPLE HAVE THIS IDEA THAT WE EAT.",
+        "start": 327.493,
+        "end": 333.633,
+        "zh": "它真的不是人们想象中那种冻干冰淇淋。"
+      },
+      {
+        "en": "WE HAVE AN ENTIRE LAB AT THE NASA JOHNSON SPACE CENTER THAT IS ALWAYS DEVELOPING NEW AND DELICIOUS FOODS, AND I WAS EVEN A SUBJECT FOR AN EXPERIMENT UP THERE CALLED FOOD PHYSIOLOGY WHERE I HAD A WHOLE DIFFERENT KIND OF MENU.",
+        "start": 333.633,
+        "end": 347.947,
+        "zh": "我们在NASA约翰逊航天中心有一个完整的实验室，一直在开发新的美味食物，我甚至还是那里一项名为“食物生理学”的实验的受试者，我有完全不同的菜单。"
+      },
+      {
+        "en": "THINGS LIKE MORE FISHES, HIGHER OMEGA-3s, MORE LYCOPENE, MORE VEGETABLES.",
+        "start": 347.947,
+        "end": 353.319,
+        "zh": "比如更多的鱼类，更高的Omega-3含量，更多的番茄红素，更多的蔬菜。"
+      },
+      {
+        "en": "I WOULD SAY THE ONLY THING THAT IS LACKING AS SORT OF A FOODIE HERE ON EARTH IS THE PRESENTATION.",
+        "start": 353.319,
+        "end": 360.226,
+        "zh": "我想说的是，作为地球上的美食家，唯一缺少的就是摆盘。"
+      },
+      {
+        "en": "YOU NEVER FORGET THAT FIRST MOMENT WHEN THE HATCH OPENS AND YOU TAKE YOUR FIRST MOVEMENTS OUT OF THE SPACE STATION AND INTO THE VOID OF SPACE.",
+        "start": 360.226,
+        "end": 368.968,
+        "zh": "你永远不会忘记舱门打开的那一刻，你第一次从空间站移动出来，进入太空的虚空。"
+      },
+      {
+        "en": "NOTHING ELSE BETWEEN MY BOOTS AND THE EARTH BELOW.",
+        "start": 368.968,
+        "end": 373.272,
+        "zh": "我的靴子和下方地球之间什么都没有。"
+      },
+      {
+        "en": "AND YOU GET MUCH MORE OF A SENSE OF MOTION WHEN YOU'RE ON SPACEWALK OF HOW QUICKLY WE'RE MOVING, PASSING OVER THE EARTH 17,500 MILES PER HOUR, GOING AROUND THE ENTIRE PLANET EVERY 90 MINUTES.",
+        "start": 373.272,
+        "end": 386.552,
+        "zh": "在太空行走时，你会更强烈地感受到运动，知道我们正以每小时17,500英里的速度飞越地球，每90分钟绕行整个星球一圈。"
+      },
+      {
+        "en": "YOU'RE IN THE SPACE SUIT AND YOUR BODY IS KIND OF AT A STRANGE ANGLE AND IT'S 450 POUNDS OF MASS THAT YOU NEED TO MOVE AROUND, AND EVERY MOVEMENT IS PRESSURIZED WITH YOUR HANDS.",
+        "start": 386.552,
+        "end": 398.464,
+        "zh": "你穿着太空服，身体处于一种奇怪的角度，有450磅的质量需要移动，每一次动作都需要双手施加压力。"
+      },
+      {
+        "en": "EVERY ONCE IN A WHILE, THOUGH, YOU DO NEED TO REMIND YOURSELF JUST TO TAKE A MOMENT AND ENJOY WHAT YOU'RE DOING.",
+        "start": 398.464,
+        "end": 404.771,
+        "zh": "不过，偶尔你需要提醒自己，花点时间享受你所做的事情。"
+      },
+      {
+        "en": "APPRECIATE IT.",
+        "start": 404.771,
+        "end": 405.872,
+        "zh": "好好欣赏它。"
+      },
+      {
+        "en": "CHRISTINA AND I BOTH FELT SO PRIVILEGED TO HAVE HAD ANY TYPE OF ROLE IN THAT HISTORIC EVENT.",
+        "start": 409.642,
+        "end": 415.815,
+        "zh": "克里斯蒂娜和我都感到非常荣幸，能在那个历史性事件中扮演任何角色。"
+      },
+      {
+        "en": "AND FOR US, I THINK IT WAS THE MOST IMPORTANT, NOT FOR OUR PERSONAL ACHIEVEMENTS, BUT REALLY FOR THE GENERATIONS OF WOMEN AND MINORITIES THAT WERE PUSHING THE ENVELOPE WHEN WE DIDN'T HAVE A SEAT AT THE TABLE.",
+        "start": 415.815,
+        "end": 427.36,
+        "zh": "对我们来说，最重要的不是我们个人的成就，而是那些在我们没有发言权时不断突破界限的女性们和少数族裔们。"
+      },
+      {
+        "en": "BUT THAT DAY, SO MANY PEOPLE WERE WATCHING AND SO MANY PEOPLE WERE EXCITED.",
+        "start": 427.36,
+        "end": 432.131,
+        "zh": "但那天，这么多人都在观看，这么多人感到兴奋。"
+      },
+      {
+        "en": "PEOPLE OF ALL AGES.",
+        "start": 432.131,
+        "end": 433.366,
+        "zh": "各个年龄段的人。"
+      },
+      {
+        "en": "YOUNG GIRLS, YOUNG BOYS, TOO, AND ONE OF THE THINGS THAT IT BROUGHT TO MIND WAS THAT ANYBODY CAN ACCOMPLISH THEIR DREAM, NO MATTER WHO WE ARE, WHAT WE LOOK LIKE, OR WHAT OUR BACKGROUND IS, THOSE POSSIBILITIES ARE OPEN TO EVERYBODY.",
+        "start": 433.366,
+        "end": 449.448,
+        "zh": "小姑娘们，小男孩们也是，这让我们想起，任何人都能实现他们的梦想，无论我们是谁，我们长什么样，或者我们的背景如何，这些可能性对每个人都是开放的。"
+      },
+      {
+        "en": "DO YOU HAVE A QUESTION FOR NASA?",
+        "start": 449.448,
+        "end": 451.717,
+        "zh": "你有问题要问NASA吗？"
+      },
+      {
+        "en": "WRITE US OR SEND IN YOUR VIDEO USING THE HASHTAG, #AskNASA.",
+        "start": 451.717,
+        "end": 456.455,
+        "zh": "给我们写信或用#AskNASA标签发送你的视频。"
+      }
+    ],
+    "questions": [
+      {
+        "q": "视频中如何在地球上模拟部分失重效果？",
+        "answer": "在大水池中保持中性浮力，既不上浮也不下沉。",
+        "keys": [
+          "pool",
+          "water",
+          "buoyancy",
+          "水池",
+          "水下",
+          "浮力"
+        ]
+      },
+      {
+        "q": "她带了哪两件个人物品去太空？",
+        "answer": "短笛和从六岁起陪伴她的熊猫玩偶。",
+        "keys": [
+          "piccolo",
+          "panda",
+          "短笛",
+          "熊猫",
+          "玩偶"
+        ]
+      },
+      {
+        "q": "宇航员睡觉时如何避免四处漂浮？",
+        "answer": "睡袋固定在墙边，也可以用带子固定身体。",
+        "keys": [
+          "bag",
+          "strap",
+          "belt",
+          "睡袋",
+          "固定",
+          "带子"
+        ]
+      },
+      {
+        "q": "太空厕所如何收集排泄物？",
+        "answer": "利用风扇产生气流，像吸尘器一样将物质吸入并收集。",
+        "keys": [
+          "fan",
+          "vacuum",
+          "风扇",
+          "气流",
+          "吸尘",
+          "吸入"
+        ]
+      }
+    ],
+    "scenario": "在已有生活场景中练习相关表达。",
+    "goals": [
+      "听懂主旨",
+      "复现关键内容",
+      "积累可迁移表达"
+    ],
+    "turns": [],
+    "relatedScenario": "hello",
+    "sourceUrl": "https://images.nasa.gov/details/NHQ_2020_0925_AskNASA┃ HOW DO ASTRONAUTS USE THE POTTY IN SPACE",
+    "poster": "/media/nasa-daily.png",
+    "expressions": [
+      {
+        "text": "GET USED TO",
+        "meaning": "习惯于",
+        "segment": 33
+      },
+      {
+        "text": "TAKE INTO ACCOUNT",
+        "meaning": "考虑到",
+        "segment": 47
+      },
+      {
+        "text": "AS NEEDED",
+        "meaning": "按需要",
+        "segment": 54
+      },
+      {
+        "text": "EVERY ONCE IN A WHILE",
+        "meaning": "偶尔",
+        "segment": 66
+      },
+      {
+        "text": "TAKE A MOMENT",
+        "meaning": "花一点时间",
+        "segment": 66
+      },
+      {
+        "text": "NO MATTER WHO WE ARE",
+        "meaning": "无论我们是谁",
+        "segment": 72
+      }
+    ]
+  },
+  {
+    "id": "nasa-eating",
+    "title": "如何在太空吃饭",
+    "subtitle": "How to eat in space",
+    "category": "拓展听力",
+    "level": "B1–B2",
+    "color": "#c9d5e5",
+    "icon": "meal",
+    "duration": 269.0,
+    "segments": [
+      {
+        "en": "Around the Moon meal.",
+        "start": 0.667,
+        "end": 1.968,
+        "zh": "绕月就餐。"
+      },
+      {
+        "en": "Around the Moon meal.",
+        "start": 1.968,
+        "end": 2.869,
+        "zh": "绕月就餐。"
+      },
+      {
+        "en": "What would you eat? Cheese?",
+        "start": 2.869,
+        "end": 4.771,
+        "zh": "你想吃什么？芝士吗？"
+      },
+      {
+        "en": "Oh my gosh.",
+        "start": 4.771,
+        "end": 6.606,
+        "zh": "天哪。"
+      },
+      {
+        "en": "That's clever.",
+        "start": 6.606,
+        "end": 9.609,
+        "zh": "真聪明。"
+      },
+      {
+        "en": "What do you think?",
+        "start": 9.943,
+        "end": 11.845,
+        "zh": "你觉得呢？"
+      },
+      {
+        "en": "That is good.",
+        "start": 11.845,
+        "end": 13.346,
+        "zh": "不错。"
+      },
+      {
+        "en": "My name is Christina Koch, and I'm Jeremy Hansen.",
+        "start": 13.346,
+        "end": 16.082,
+        "zh": "我是克里斯蒂娜·科赫，我是杰里米·汉森。"
+      },
+      {
+        "en": "We're crew members on the Artemis two mission flying around the Moon.",
+        "start": 16.082,
+        "end": 19.452,
+        "zh": "我们是阿尔忒弥斯二号任务的机组人员，将绕月飞行。"
+      },
+      {
+        "en": "And when we fly around the Moon, of course, we're going to be taking some food with us.",
+        "start": 19.686,
+        "end": 22.589,
+        "zh": "当我们绕月飞行时，当然，我们要带一些食物上去。"
+      },
+      {
+        "en": "That's right.",
+        "start": 22.589,
+        "end": 23.423,
+        "zh": "没错。"
+      },
+      {
+        "en": "This is “How to Eat in Space.”",
+        "start": 23.423,
+        "end": 26.426,
+        "zh": "这里是《如何在太空进食》。"
+      },
+      {
+        "en": "Here we are in what we call our food lab at NASA Johnson Space Center.",
+        "start": 30.764,
+        "end": 35.101,
+        "zh": "现在我们来到 NASA 约翰逊航天中心的食品实验室。"
+      },
+      {
+        "en": "We come in here quite often to sample space food.",
+        "start": 35.101,
+        "end": 38.171,
+        "zh": "我们经常来这里试吃太空食品。"
+      },
+      {
+        "en": "The neat thing about the food selection is it is so diverse, different entrees that you wouldn't imagine can be rehydrated and actually good in space are completely fair game.",
+        "start": 38.972,
+        "end": 49.983,
+        "zh": "选食品很妙的一点是种类繁多，你想象不到的各种主菜，都能加水复原，在太空里也照样美味，完全可行。"
+      },
+      {
+        "en": "And it's pretty awesome.",
+        "start": 50.383,
+        "end": 51.985,
+        "zh": "真的很棒。"
+      },
+      {
+        "en": "We came in for Artemis to do this.",
+        "start": 51.985,
+        "end": 53.82,
+        "zh": "我们为阿尔忒弥斯任务来这里做这个。"
+      },
+      {
+        "en": "We got about halfway through the first session and we're like, we're not really sure we're going to have time on board to warm this stuff up.",
+        "start": 53.82,
+        "end": 59.993,
+        "zh": "第一次试吃进行到一半，我们就觉得，真不确定在飞船上有那么多时间加热这些东西。"
+      },
+      {
+        "en": "We talked a lot about day one. It's a long day.",
+        "start": 60.026,
+        "end": 62.595,
+        "zh": "我们聊了很多关于第一天的事。那是漫长的一天。"
+      },
+      {
+        "en": "It's hours before we even leave the launchpad on our way to space. And then when we get to space we have a lot of important events that day.",
+        "start": 62.595,
+        "end": 69.436,
+        "zh": "甚至还没离开发射台前往太空，就已经要好几个小时。等到了太空，那天还有很多重要的任务要做。"
+      },
+      {
+        "en": "We just did a sim yesterday, where lunch is scheduled.",
+        "start": 69.436,
+        "end": 72.439,
+        "zh": "我们昨天刚做了一次模拟，午餐时间已经安排好了。"
+      },
+      {
+        "en": "It's a meal, midday meal for all four of us.",
+        "start": 72.439,
+        "end": 75.875,
+        "zh": "那是一顿饭，我们四个人一起吃的午餐。"
+      },
+      {
+        "en": "And so those will be great moments.",
+        "start": 75.875,
+        "end": 77.444,
+        "zh": "所以那些会是很好的时刻。"
+      },
+      {
+        "en": "I think in our mission to have prepped some food and sit down or float as a, as a crew and just have a joint meal, I think that'd be fun.",
+        "start": 77.444,
+        "end": 85.819,
+        "zh": "我觉得在我们的任务中，准备好一些食物，然后坐下来或者漂浮着，作为一组人，一起享用一顿餐，我觉得那会很有趣。"
+      },
+      {
+        "en": "My name is Xulei Wu, I'm the food systems manager for ISS and Artemis.",
+        "start": 90.19,
+        "end": 94.561,
+        "zh": "我叫 Xulei Wu，是国际空间站和阿尔忒弥斯任务的食品系统负责人。"
+      },
+      {
+        "en": "The food lab at Johnson Space Center.",
+        "start": 95.328,
+        "end": 96.93,
+        "zh": "约翰逊航天中心的食品实验室。"
+      },
+      {
+        "en": "That's where we make and package most of the space food, and also where we will be making all the food for the Artemis missions.",
+        "start": 96.93,
+        "end": 103.636,
+        "zh": "那里是我们制造和包装大部分太空食品的地方，也是我们将为阿尔忒弥斯任务制作所有食物的地方。"
+      },
+      {
+        "en": "Food is a big part for our crew members.",
+        "start": 104.204,
+        "end": 106.973,
+        "zh": "食物对我们宇航员来说非常重要。"
+      },
+      {
+        "en": "They provide the nutrition, the calorie, macronutrient for crew members, but also boosting crew morale.",
+        "start": 106.973,
+        "end": 112.879,
+        "zh": "它们提供营养、卡路里和宏量营养素，同时也提升宇航员的士气。"
+      },
+      {
+        "en": "It’s very important.",
+        "start": 112.879,
+        "end": 113.847,
+        "zh": "这非常重要。"
+      },
+      {
+        "en": "There is always a lot of steps, very strict steps for us to follow, to making sure the food we provide are consistent and the meet all the food safety and nutritional requirements and most important, also need to taste good.",
+        "start": 113.847,
+        "end": 129.429,
+        "zh": "我们需要遵循许多严格的步骤，确保食品品质稳定，满足食品安全和营养要求；同样重要的是，食物还要好吃。"
+      },
+      {
+        "en": "The other strategy is always promote the variety because everybody's food preference can be very different.",
+        "start": 129.762,
+        "end": 136.936,
+        "zh": "另一个策略是尽量增加多样性，因为每个人的食物偏好可能非常不同。"
+      },
+      {
+        "en": "Therefore, the more variety we can have, the better to meet the needs of the astronaut group.",
+        "start": 137.07,
+        "end": 141.908,
+        "zh": "因此，我们提供的种类越多，就越能满足宇航员群体的需求。"
+      },
+      {
+        "en": "They bring out these little tiny, tiny samples of each food and you're like, oh my gosh, I thought we were having lunch.",
+        "start": 142.509,
+        "end": 147.147,
+        "zh": "他们拿出每样食物的小小样品，你会想，天哪，我还以为我们是来吃午餐的。"
+      },
+      {
+        "en": "And then by the end there's so many space foods and every time you leave, you're like, I am.",
+        "start": 147.147,
+        "end": 151.05,
+        "zh": "然后到最后，有那么多太空食品，每次你离开的时候，你都会想，我……"
+      },
+      {
+        "en": "So I'm so full, I'm in pain.",
+        "start": 151.05,
+        "end": 153.586,
+        "zh": "我撑得不行了，都疼了。"
+      },
+      {
+        "en": "And you just rate.",
+        "start": 153.586,
+        "end": 154.42,
+        "zh": "然后你就打分。"
+      },
+      {
+        "en": "I'm like, I love this. I don't want to eat it.",
+        "start": 154.42,
+        "end": 156.789,
+        "zh": "我会给出这样的评价：“这个我很喜欢”“这个我不想吃”。"
+      },
+      {
+        "en": "I'd eat it if you tell me I need it.",
+        "start": 156.789,
+        "end": 158.925,
+        "zh": "如果你告诉我需要吃，我会吃。"
+      },
+      {
+        "en": "Because what the food lab does is they take all your preferences, but they're also like good parents and they’re like you need a well balanced diet. Exactly.",
+        "start": 158.925,
+        "end": 165.331,
+        "zh": "因为食品实验室做的事情是他们收集你所有的偏好，但同时也像好父母一样，他们会说你需要均衡饮食。没错。"
+      },
+      {
+        "en": "They were like, no, you can't have mac and cheese every day.",
+        "start": 165.331,
+        "end": 167.867,
+        "zh": "他们说，不行，你不能每天都吃芝士通心粉。"
+      },
+      {
+        "en": "Christina. Sorry.",
+        "start": 167.867,
+        "end": 169.002,
+        "zh": "克里斯蒂娜。抱歉。"
+      },
+      {
+        "en": "I'm Wyeth McKinley.",
+        "start": 173.94,
+        "end": 175.141,
+        "zh": "我是韦思·麦金利。"
+      },
+      {
+        "en": "I'm a flight controller and a crew instructor for Artemis two.",
+        "start": 175.141,
+        "end": 178.144,
+        "zh": "我是飞行控制器，也是阿尔忒弥斯二号任务的乘员教练。"
+      },
+      {
+        "en": "We're here at the Space Vehicle Mockup Facility at Johnson Space Center.",
+        "start": 178.444,
+        "end": 182.282,
+        "zh": "我们现在在约翰逊航天中心的航天器模拟设施。"
+      },
+      {
+        "en": "We're inside of the Orion mockup, where we perform crew training for the Artemis two mission.",
+        "start": 183.183,
+        "end": 187.654,
+        "zh": "我们在猎户座飞船的模拟舱内，这里用来进行阿尔忒弥斯二号任务的乘员训练。"
+      },
+      {
+        "en": "On the Orion vehicle, crew is able to heat up their food using our briefcase style food warmer.",
+        "start": 187.654,
+        "end": 193.293,
+        "zh": "在猎户座飞船上，乘员可以用我们的公文包式食物加热器来加热食物。"
+      },
+      {
+        "en": "The food is held in contact with the central heater plate by these springs so they can warm up and they can have a delicious meal.",
+        "start": 193.393,
+        "end": 199.199,
+        "zh": "食物通过这些弹簧与中央加热板保持接触，这样食物就能加热，他们就能享用美味的一餐。"
+      },
+      {
+        "en": "Much of the food and drink that’s on Orion is rehydratable, and so crew at our potable water dispenser will fill up their food and drink.",
+        "start": 199.599,
+        "end": 208.408,
+        "zh": "猎户座上的许多食物和饮料都是可加水复原的，乘员在我们的饮用水分配器那里给自己的食物和饮料加水。"
+      },
+      {
+        "en": "And then at that point, you go ahead and pop it in your food warmer.",
+        "start": 208.474,
+        "end": 211.511,
+        "zh": "然后，你就可以把它放进食物加热器里。"
+      },
+      {
+        "en": "I'm kind of envisioning there's maybe one person putting the stuff in and out, kind of tossing it out to everyone as it's done.",
+        "start": 212.178,
+        "end": 218.117,
+        "zh": "我在想象，可能是有人负责把东西放进去又拿出来，做好后就递给每个人。"
+      },
+      {
+        "en": "Or maybe if we're not scheduled together, you're just on your own over there popping some things in, or maybe just doing your two minutes of free time between things are trying to getting it ready so it has time to warm up.",
+        "start": 218.418,
+        "end": 228.261,
+        "zh": "或者，如果我们没有排在同一时间，那就各管各的，自己在那里放一些东西进去，或者可能在两件事之间用那两分钟空闲时间准备一下，让食物有时间加热。"
+      },
+      {
+        "en": "We'll see.",
+        "start": 228.261,
+        "end": 228.828,
+        "zh": "到时候看吧。"
+      },
+      {
+        "en": "Eating together really resonates with me.",
+        "start": 229.862,
+        "end": 231.564,
+        "zh": "一起吃饭对我来说真的很有意义。"
+      },
+      {
+        "en": "I think it's just a human thing to break bread together and to enjoy that.",
+        "start": 231.564,
+        "end": 237.27,
+        "zh": "我觉得一起分享食物是人类的天性，享受那种过程。"
+      },
+      {
+        "en": "That necessary thing you have to do the thing you should be grateful for.",
+        "start": 237.47,
+        "end": 240.907,
+        "zh": "那是你必须做的事，也是你应该心怀感激的事。"
+      },
+      {
+        "en": "And so doing that as a, as a group, as a family, has always been meaningful for me.",
+        "start": 241.007,
+        "end": 245.778,
+        "zh": "所以，作为一群人，作为一个家庭那样去做，对我来说一直意义重大。"
+      },
+      {
+        "en": "It represents togetherness and something a little out of the ordinary.",
+        "start": 246.246,
+        "end": 249.482,
+        "zh": "它代表着团结，也代表着一些不寻常的东西。"
+      },
+      {
+        "en": "You don't necessarily get to have those meals with everybody in your life, but if you are sharing a meal, especially if you're sharing breakfast, lunch and dinner with a group of people, that means something. It's like a camping trip.",
+        "start": 249.482,
+        "end": 259.225,
+        "zh": "你未必能和你生命中的每个人一起吃饭，但如果你和一群人共享一顿饭，尤其是早餐、午餐和晚餐都一起，那意义非凡。就像去露营一样。"
+      }
+    ],
+    "questions": [
+      {
+        "q": "宇航员去食品实验室主要做什么？",
+        "answer": "试吃太空食品，并对自己的喜好进行评价。",
+        "keys": [
+          "sample",
+          "try",
+          "taste",
+          "试吃",
+          "品尝",
+          "评价"
+        ]
+      },
+      {
+        "q": "食品除了提供营养，还对乘员有什么作用？",
+        "answer": "提升士气；一起吃饭也能增进团队联系和团聚感。",
+        "keys": [
+          "morale",
+          "together",
+          "士气",
+          "联系",
+          "团聚"
+        ]
+      },
+      {
+        "q": "猎户座飞船上怎样把食物加热？",
+        "answer": "使用公文包式食物加热器，让食品袋接触中央加热板；需要复水的食物先加饮用水。",
+        "keys": [
+          "warmer",
+          "heater",
+          "加热器",
+          "加热板",
+          "加水"
+        ]
+      },
+      {
+        "q": "他们为什么觉得一起吃饭有意义？",
+        "answer": "一起分享食物像家人团聚，代表陪伴与共同生活的联系。",
+        "keys": [
+          "family",
+          "together",
+          "share",
+          "家人",
+          "一起",
+          "分享",
+          "陪伴"
+        ]
+      }
+    ],
+    "scenario": "在已有生活场景中练习相关表达。",
+    "goals": [
+      "听懂主旨",
+      "复现关键内容",
+      "积累可迁移表达"
+    ],
+    "turns": [],
+    "relatedScenario": "meal",
+    "sourceUrl": "https://images.nasa.gov/details/jsc2025m000036_How_To_Eat_In_Space_251124",
+    "poster": "/media/nasa-eating.png",
+    "expressions": [
+      {
+        "text": "warm this stuff up",
+        "meaning": "把这些东西加热",
+        "segment": 17
+      },
+      {
+        "text": "meet the needs of",
+        "meaning": "满足……的需要",
+        "segment": 32
+      },
+      {
+        "text": "well balanced diet",
+        "meaning": "均衡饮食",
+        "segment": 39
+      },
+      {
+        "text": "on your own",
+        "meaning": "自己独立地",
+        "segment": 51
+      },
+      {
+        "text": "break bread together",
+        "meaning": "一起吃饭；共享一餐",
+        "segment": 54
+      },
+      {
+        "text": "out of the ordinary",
+        "meaning": "不同寻常的",
+        "segment": 57
+      }
+    ]
+  },
+  {
+    "id": "nasa-food",
+    "title": "宇航员在太空吃什么？",
+    "subtitle": "What do astronauts eat in space?",
+    "category": "拓展听力",
+    "level": "B1–B2",
+    "color": "#c9d5e5",
+    "icon": "meal",
+    "duration": 92.6,
+    "segments": [
+      {
+        "en": "What do astronauts eat in space?",
+        "start": 0.633,
+        "end": 2.666,
+        "zh": "宇航员在太空中吃什么？"
+      },
+      {
+        "en": "Aboard the International Space Station, food pouches are always an option, while other items rely on using a chiller or adding water to heat a meal.",
+        "start": 2.666,
+        "end": 10.066,
+        "zh": "在国际空间站上，袋装食品始终是一种选择；其他食物则可能需要冷藏，或加水加热后食用。"
+      },
+      {
+        "en": "But it turns out, you can do a lot even with those limitations.",
+        "start": 10.499,
+        "end": 13.833,
+        "zh": "但事实证明，即使有这些限制，你也能做很多事情。"
+      },
+      {
+        "en": "Food scientists at NASA have created menus that offer variety, nutrition and taste. And astronauts get to try the available options ahead of launches and put in their top requests.",
+        "start": 14.266,
+        "end": 24.133,
+        "zh": "NASA 的食品科学家设计了兼顾多样性、营养和口味的菜单。宇航员在发射前可以试吃各类食品，并提出自己最想要的选择。"
+      },
+      {
+        "en": "Of course, everyone has their favorites.",
+        "start": 24.566,
+        "end": 26.933,
+        "zh": "当然，每个人都有自己喜欢的。"
+      },
+      {
+        "en": "And to spice things up on the station, many crew members report loving strong flavors like hot sauce or curries.",
+        "start": 26.933,
+        "end": 33.033,
+        "zh": "为了给空间站的饮食增添风味，许多乘员说自己喜欢辣酱或咖喱等浓郁口味。"
+      },
+      {
+        "en": "For meals, tortillas are a daily staple.",
+        "start": 33.366,
+        "end": 36.299,
+        "zh": "薄饼是日常用餐的主食。"
+      },
+      {
+        "en": "Bread creates crumb problems, but tortillas are less crumbly.",
+        "start": 36.299,
+        "end": 39.666,
+        "zh": "面包容易掉渣，薄饼则不太容易产生碎屑。"
+      },
+      {
+        "en": "They also last up to 18 months, and they're mold resistant.",
+        "start": 40.033,
+        "end": 43.366,
+        "zh": "它们还能保存长达18个月，并且防霉。"
+      },
+      {
+        "en": "In 2024, crew members consumed over 3,100 tortillas for tacos, space burgers, pizzas and more.",
+        "start": 43.933,
+        "end": 50.966,
+        "zh": "2024 年，乘员吃掉了超过 3100 张薄饼，用来制作墨西哥卷饼、太空汉堡、披萨等。"
+      },
+      {
+        "en": "Crackers, dried fruit, nuts, chocolate and protein bars are also common snacks.",
+        "start": 51.366,
+        "end": 55.866,
+        "zh": "饼干、干果、坚果、巧克力和蛋白棒也是常见的零食。"
+      },
+      {
+        "en": "Resupply missions also include a limited supply of fresh apples and oranges.",
+        "start": 56.233,
+        "end": 60.566,
+        "zh": "补给任务还包括有限数量的新鲜苹果和橙子。"
+      },
+      {
+        "en": "But as missions stretch farther to the Moon and Mars, food scientists are focused on creating meals that will remain shelf stable for at least five years.",
+        "start": 60.899,
+        "end": 69.466,
+        "zh": "但随着任务向更远的月球和火星延伸，食品科学家正着力研发能够在常温下稳定储存至少五年的餐食。"
+      },
+      {
+        "en": "That food must fit in small spaces and meet essential safety and nutritional needs.",
+        "start": 69.466,
+        "end": 74.099,
+        "zh": "这些食物必须适合小空间存放，并满足基本的安全和营养需求。"
+      },
+      {
+        "en": "Plus, it has to be tasty.",
+        "start": 74.099,
+        "end": 76.033,
+        "zh": "此外，它们还得好吃。"
+      },
+      {
+        "en": "NASA scientists routinely enlist people on Earth to sample products in development. Why?",
+        "start": 76.033,
+        "end": 81.366,
+        "zh": "NASA的科学家们经常请地球上的人们来试吃正在开发的产品。为什么？"
+      },
+      {
+        "en": "Because crews have to continue eating this food even a year into a mission.",
+        "start": 81.533,
+        "end": 85.233,
+        "zh": "因为机组人员即使在任务进行一年后，也得继续吃这些食物。"
+      },
+      {
+        "en": "And really, hot sauce can only do so much.",
+        "start": 85.533,
+        "end": 88.199,
+        "zh": "而且，说真的，辣酱的作用是有限的。"
+      }
+    ],
+    "questions": [
+      {
+        "q": "为什么空间站经常用薄饼代替面包？",
+        "answer": "薄饼不容易掉渣，也耐储存；面包碎屑在失重环境中会带来问题。",
+        "keys": [
+          "crumb",
+          "碎屑",
+          "掉渣",
+          "面包屑"
+        ]
+      },
+      {
+        "q": "宇航员喜欢用什么给食物增加风味？",
+        "answer": "辣酱、咖喱等味道较浓的食物或调味品。",
+        "keys": [
+          "hot sauce",
+          "curry",
+          "curries",
+          "辣酱",
+          "咖喱"
+        ]
+      },
+      {
+        "q": "面向更远的月球和火星任务，食物至少要稳定储存多久？",
+        "answer": "至少五年，同时仍然安全、有营养且好吃。",
+        "keys": [
+          "five",
+          "5",
+          "五年"
+        ]
+      },
+      {
+        "q": "NASA 为什么会请地面的人试吃研发中的食品？",
+        "answer": "确保食物好吃，让乘员在长期任务中仍愿意持续食用。",
+        "keys": [
+          "taste",
+          "tasty",
+          "eat",
+          "口味",
+          "好吃",
+          "愿意",
+          "长期"
+        ]
+      }
+    ],
+    "scenario": "在已有生活场景中练习相关表达。",
+    "goals": [
+      "听懂主旨",
+      "复现关键内容",
+      "积累可迁移表达"
+    ],
+    "turns": [],
+    "relatedScenario": "meal",
+    "sourceUrl": "https://images.nasa.gov/details/What Do Astronauts Eat In Space",
+    "poster": "/media/nasa-food.png",
+    "expressions": [
+      {
+        "text": "it turns out",
+        "meaning": "结果发现；事实证明",
+        "segment": 2
+      },
+      {
+        "text": "spice things up",
+        "meaning": "增添趣味或风味",
+        "segment": 5
+      },
+      {
+        "text": "a daily staple",
+        "meaning": "日常必备；主食",
+        "segment": 6
+      },
+      {
+        "text": "last up to",
+        "meaning": "最长可保存／持续",
+        "segment": 8
+      },
+      {
+        "text": "a limited supply of",
+        "meaning": "数量有限的……",
+        "segment": 11
+      },
+      {
+        "text": "can only do so much",
+        "meaning": "能起的作用也有限",
+        "segment": 17
+      }
+    ]
+  },
+  {
+    "id": "nasa-moon",
+    "title": "一起了解月球",
+    "subtitle": "Questions about the Moon",
+    "category": "拓展听力",
+    "level": "B1–B2",
+    "color": "#c9d5e5",
+    "icon": "meal",
+    "duration": 228.71,
+    "segments": [
+      {
+        "en": "[ MUSIC ] HI, I'M SARAH NOBLE.",
+        "start": 1.468,
+        "end": 6.706,
+        "zh": "[音乐] 嗨，我是莎拉·诺布尔。"
+      },
+      {
+        "en": "I STUDY THE MOON, AND THIS IS \"ASK NASA.\"",
+        "start": 6.706,
+        "end": 8.908,
+        "zh": "我研究月球，这里是“问NASA”。"
+      },
+      {
+        "en": "OUR FIRST QUESTION IS, \"WHAT IS THE MOON MADE OF?\"",
+        "start": 15.048,
+        "end": 18.084,
+        "zh": "我们的第一个问题是，“月球是由什么构成的？”"
+      },
+      {
+        "en": "THE MOON IS MADE OF MOST OF THE SAME STUFF THAT THE EARTH IS MADE OF.",
+        "start": 18.084,
+        "end": 20.987,
+        "zh": "月球的大部分构成物质与地球相同。"
+      },
+      {
+        "en": "THE MOON FORMED, UH, MANY YEARS AGO WHEN THE EARTH WAS STILL, SORT OF, MOLTEN, AND IT WAS HIT BY SOMETHING ABOUT THE SIZE OF MARS, AND IT KICKED OFF A LOT OF MATERIAL AND THAT MATERIAL CAME TO FORM THE MOON.",
+        "start": 20.987,
+        "end": 31.564,
+        "zh": "月球形成于多年前，当时地球仍处于熔融状态，被一个大约火星大小的天体撞击，撞击飞溅出大量物质，这些物质最终形成了月球。"
+      },
+      {
+        "en": "AND SO, WE'RE MADE OF THE SAME STUFF.",
+        "start": 31.564,
+        "end": 33.533,
+        "zh": "所以，我们由相同的物质构成。"
+      },
+      {
+        "en": "\"CAN WE LIVE ON THE MOON?\"",
+        "start": 35.168,
+        "end": 36.903,
+        "zh": "“我们能在月球上生活吗？”"
+      },
+      {
+        "en": "THAT'S A GREAT QUESTION.",
+        "start": 36.903,
+        "end": 37.804,
+        "zh": "这是个好问题。"
+      },
+      {
+        "en": "WELL, THE MOON DOESN'T HAVE AN ATMOSPHERE, SO WE'LL- WE'LL NEED SOME TECHNOLOGY IN ORDER TO SURVIVE THERE.",
+        "start": 37.804,
+        "end": 42.542,
+        "zh": "嗯，月球没有大气层，所以我们需要一些技术才能在那里生存。"
+      },
+      {
+        "en": "BUT THERE'S NO REASON WHY WE CAN'T BRING WHAT WE NEED WITH US, AND WE'RE WORKING RIGHT NOW WITH THE ARTEMIS PROGRAM TO HELP US PREPARE FOR THAT EVENTUALITY.",
+        "start": 42.542,
+        "end": 51.451,
+        "zh": "但我们完全可以把所需之物带上去，我们现在正通过阿尔忒弥斯计划为此做准备。"
+      },
+      {
+        "en": "\"IS THERE REAL WATER \"ON THE MOON?\"",
+        "start": 51.451,
+        "end": 53.686,
+        "zh": "“月球上真的有水吗？”"
+      },
+      {
+        "en": "WE DO THINK THERE'S WATER ON THE MOON.",
+        "start": 53.686,
+        "end": 55.588,
+        "zh": "我们确实认为月球上有水。"
+      },
+      {
+        "en": "WE THINK THAT THERE IS WATER HIDDEN IN-IN PERMANENTLY SHADOWED CRATERS AT THE POLES OF THE MOON, UH, WHERE SUNLIGHT ACTUALLY CAN'T REACH DOWN IN THERE, SO IT'S SUPER, SUPER COLD, AND IT'S SO COLD THAT ONCE WATER GETS THERE, IT CAN'T ESCAPE AGAIN.",
+        "start": 55.588,
+        "end": 67.901,
+        "zh": "我们认为在月球两极永久阴影的陨石坑中隐藏着水，那里阳光无法照射到，所以非常非常冷，以至于水一旦到达那里就无法逃逸。"
+      },
+      {
+        "en": "THAT'S ONE OF THE REASONS WHY ARTEMIS IS HEADED FIRST TO THE SOUTH POLE OF THE MOON, SO THAT WE CAN INVESTIGATE AND FIND OUT JUST HOW MUCH WATER IS THERE.",
+        "start": 67.901,
+        "end": 73.873,
+        "zh": "这也正是阿尔忒弥斯首先前往月球南极的原因之一，以便我们能够调查并确知那里有多少水。"
+      },
+      {
+        "en": "IT'S TIME FOR US TO GET DOWN TO THE SURFACE.",
+        "start": 73.873,
+        "end": 75.975,
+        "zh": "是我们踏上月球表面的时候了。"
+      },
+      {
+        "en": "\"HOW MANY TIMES DID NASA \"GO TO THE MOON?\"",
+        "start": 79.913,
+        "end": 81.91499999999999,
+        "zh": "“NASA去过月球多少次？”"
+      },
+      {
+        "en": "WELL, WE'VE SENT SIX LANDERS TO THE SURFACE OF THE MOON DURING APOLLO.",
+        "start": 81.91499999999999,
+        "end": 85.919,
+        "zh": "在阿波罗计划期间，我们曾将六艘着陆器送上月球表面。"
+      },
+      {
+        "en": "THAT'S A LOT, BUT NOT ENOUGH.",
+        "start": 85.919,
+        "end": 88.121,
+        "zh": "那很多，但还不够。"
+      },
+      {
+        "en": "WE HAVE ACTUALLY SENT A LOT OF OTHER THINGS TO ORBIT THE MOON, THOUGH, AND IN FACT, RIGHT NOW WE HAVE SEVERAL THINGS ORBITING THE MOON, INCLUDING THE LUNAR RECONNAISSANCE ORBITER, WHICH IS GIVING US A GREAT MAP AND HELPING US PREPARE FOR OUR NEXT LANDINGS.",
+        "start": 88.121,
+        "end": 99.499,
+        "zh": "不过，我们也确实发送了许多其他探测器绕月飞行，实际上，现在就有几个探测器在绕月运行，包括月球勘测轨道飞行器，它正为我们绘制详细地图，并帮助我们为下一次着陆做准备。"
+      },
+      {
+        "en": "SO, WE'RE THERE NOW?",
+        "start": 99.499,
+        "end": 100.63300000000001,
+        "zh": "所以，我们现在在那里吗？"
+      },
+      {
+        "en": "ABSOLUTELY, WE'RE THERE NOW.",
+        "start": 100.63300000000001,
+        "end": 102.001,
+        "zh": "当然，我们现在就在那里。"
+      },
+      {
+        "en": "\"HOW WAS NASA ABLE TO FILM \"THE MOON LANDINGS?\"",
+        "start": 106.039,
+        "end": 109.175,
+        "zh": "“美国国家航空航天局是如何拍摄‘登月’的？”"
+      },
+      {
+        "en": "WE BROUGHT A LOT OF CAMERAS WITH US, AND WE WILL BRING EVEN MORE THE NEXT TIME.",
+        "start": 109.175,
+        "end": 113.112,
+        "zh": "我们带了很多相机，下次还会带更多。"
+      },
+      {
+        "en": "ALL RIGHT, SO WE-- THEY ACTUALLY HAD A VERY SORT OF INGENIOUS SYSTEM WHERE-WHERE WHEN THEY LANDED THE MOON LANDER, A CAMERA WOULD POP OUT FROM THE SIDE SO THAT IT COULD FILM THE ACTUAL FIRST STEPS ONTO THE MOON. WE WANT 'EM-- WE WANNA DOCUMENT EVERYTHING AS WELL AS WE CAN, SO, LOTS AND LOTS OF CAMERAS.",
+        "start": 113.112,
+        "end": 127.327,
+        "zh": "好的，所以我们——他们实际上有一个非常巧妙的设计，当登月器着陆时，相机从侧面弹出，这样就能拍摄到踏上月球的第一步。我们想尽可能完整地记录一切，所以带了很多很多相机。"
+      },
+      {
+        "en": "[ LAUGHS ] RAPID FIRE.",
+        "start": 127.327,
+        "end": 131.03,
+        "zh": "[笑声] 快速问答。"
+      },
+      {
+        "en": "HOW OLD IS THE MOON?",
+        "start": 131.03,
+        "end": 132.365,
+        "zh": "月球有多少岁了？"
+      },
+      {
+        "en": "THE MOON'S ABOUT FOUR AND A HALF BILLION YEARS OLD.",
+        "start": 132.365,
+        "end": 134.3,
+        "zh": "月球大约有四十五亿年的历史。"
+      },
+      {
+        "en": "IT WAS ACTUALLY FORMED FROM- FROM PARTS OF THE EARTH, SO THEY'RE ABOUT THE SAME AGE.",
+        "start": 134.3,
+        "end": 137.871,
+        "zh": "它实际上是由地球的一部分形成的，所以它们的年龄差不多。"
+      },
+      {
+        "en": "DO YOU LIKE MOON PIES?",
+        "start": 137.871,
+        "end": 139.906,
+        "zh": "你喜欢月亮派吗？"
+      },
+      {
+        "en": "I DO ACTUALLY LIKE MOON PIES.",
+        "start": 139.906,
+        "end": 141.508,
+        "zh": "我确实喜欢月亮派。"
+      },
+      {
+        "en": "NICE MOON PIES AND RC COLA.",
+        "start": 141.508,
+        "end": 143.109,
+        "zh": "美味的月亮派配RC可乐。"
+      },
+      {
+        "en": "HOW MANY CRATERS ARE ON THE MOON?",
+        "start": 143.109,
+        "end": 145.144,
+        "zh": "月球上有多少个陨石坑？"
+      },
+      {
+        "en": "OH, CAN I GET MY GLOBE?",
+        "start": 145.144,
+        "end": 148.248,
+        "zh": "哦，我能拿我的地球仪吗？"
+      },
+      {
+        "en": "THE MOON IS FULL OF CRATERS.",
+        "start": 148.248,
+        "end": 150.35,
+        "zh": "月球上遍布陨石坑。"
+      },
+      {
+        "en": "THERE ARE SO MANY CRATERS THAT IN MANY PLACES, EVERY TIME A NEW CRATER COMES IN, IT OBLITERATES AN OLD ONE.",
+        "start": 150.35,
+        "end": 155.221,
+        "zh": "陨石坑太多了，在很多地方，每次有新的陨石坑形成，就会把旧的抹去。"
+      },
+      {
+        "en": "OH, WOW.",
+        "start": 155.221,
+        "end": 156.222,
+        "zh": "哇。"
+      },
+      {
+        "en": "WHAT'S YOUR FAVORITE MOON SONG?",
+        "start": 156.222,
+        "end": 157.257,
+        "zh": "你最喜欢的关于月亮的歌是什么？"
+      },
+      {
+        "en": "YOU KNOW WHAT?",
+        "start": 157.257,
+        "end": 158.091,
+        "zh": "你知道吗？"
+      },
+      {
+        "en": "I LIKE \"MOON RIVER.\"",
+        "start": 158.091,
+        "end": 159.225,
+        "zh": "我喜欢《月亮河》。"
+      },
+      {
+        "en": "WHAT IS THE DARK SIDE OF THE MOON?",
+        "start": 159.225,
+        "end": 161.06,
+        "zh": "月球的暗面是什么？"
+      },
+      {
+        "en": "THERE IS NO ACTUAL DARK SIDE OF THE MOON.",
+        "start": 161.06,
+        "end": 163.062,
+        "zh": "月球实际上没有黑暗面。"
+      },
+      {
+        "en": "BOTH SIDES OF THE MOON SEE THE SAME AMOUNT OF NIGHT AND DAY.",
+        "start": 163.062,
+        "end": 166.933,
+        "zh": "月球的两面经历相同的昼夜时间。"
+      },
+      {
+        "en": "WHEN IS THE NEXT FULL MOON?",
+        "start": 166.933,
+        "end": 168.801,
+        "zh": "下一次满月是什么时候？"
+      },
+      {
+        "en": "OH, I SHOULD KNOW THAT.",
+        "start": 168.801,
+        "end": 170.37,
+        "zh": "哦，我应该知道的。"
+      },
+      {
+        "en": "I ALWAYS KNOW THAT, AND I DON'T.",
+        "start": 170.37,
+        "end": 172.005,
+        "zh": "我总知道这个，但我现在不知道。"
+      },
+      {
+        "en": "I GUESS WE'LL CHECK OUR LUNAR CALENDAR.",
+        "start": 172.005,
+        "end": 173.873,
+        "zh": "我想我们会查一下农历日历。"
+      },
+      {
+        "en": "[ LAUGHS ] DOES THE MOON HAVE AN ATMOSPHERE?",
+        "start": 173.873,
+        "end": 177.34300000000002,
+        "zh": "[笑] 月球有大气层吗？"
+      },
+      {
+        "en": "SO, THE MOON DOESN'T REALLY HAVE AN ATMOSPHERE.",
+        "start": 177.34300000000002,
+        "end": 179.279,
+        "zh": "所以，月球并没有真正意义上的大气层。"
+      },
+      {
+        "en": "ITS ATMOSPHERE IS SO THIN, IT'S SOMETHING WE CALL AN EXOSPHERE, WHICH IS WHEN THE MOLECULES ARE SO FAR APART, THEY NEVER RUN INTO EACH OTHER.",
+        "start": 179.279,
+        "end": 185.285,
+        "zh": "它的大气层非常稀薄，我们称之为外逸层，这时分子之间的距离如此之远，它们永远不会相遇。"
+      },
+      {
+        "en": "IS THE MOON BEAUTIFUL?",
+        "start": 185.285,
+        "end": 186.719,
+        "zh": "月球美丽吗？"
+      },
+      {
+        "en": "OH, MY GOSH, THE MOON IS SO BEAUTIFUL.",
+        "start": 186.719,
+        "end": 188.454,
+        "zh": "天哪，月球太美了。"
+      },
+      {
+        "en": "I HEARD YOU'RE AN ARTIST, IS THAT RIGHT?",
+        "start": 188.454,
+        "end": 189.989,
+        "zh": "听说你是艺术家，对吗？"
+      },
+      {
+        "en": "I AM.",
+        "start": 189.989,
+        "end": 190.957,
+        "zh": "是的。"
+      },
+      {
+        "en": "WHY DID YOU PAINT THE MOON AND MARS?",
+        "start": 190.957,
+        "end": 193.059,
+        "zh": "你为什么画月球和火星？"
+      },
+      {
+        "en": "I FIND OUR SOLAR SYSTEM SO BEAUTIFUL AND INSPIRING, I JUST HAVE TO PUT MY BRUSHES TO CANVAS, AND, YOU KNOW WHAT, HOPEFULLY IN A FEW YEARS, WE'LL HAVE PAINTINGS LIKE THIS WITH PEOPLE ON THEM.",
+        "start": 193.059,
+        "end": 201.868,
+        "zh": "我觉得我们的太阳系如此美丽且鼓舞人心，我不得不挥笔作画，你知道吗，希望在几年内，我们能在这类画作上画上人类。"
+      },
+      {
+        "en": "THIS ONE TOOK A REALLY LONG TIME.",
+        "start": 201.868,
+        "end": 204.60399999999998,
+        "zh": "这一幅花了很长时间。"
+      },
+      {
+        "en": "IS THAT CURIOSITY?",
+        "start": 204.60399999999998,
+        "end": 205.805,
+        "zh": "那是好奇号吗？"
+      },
+      {
+        "en": "YES, IT WAS ONE OF THE-- ONE OF ITS SELFIES.",
+        "start": 205.805,
+        "end": 208.341,
+        "zh": "是的，那是它的一张自拍。"
+      },
+      {
+        "en": "I AM SO EXCITED FOR GOING TO THE MOON AND THE-THE NEW E-- SCIENCE THAT- THAT WE'RE GONNA SEE AND-AND LEARN ABOUT.",
+        "start": 208.341,
+        "end": 213.64600000000002,
+        "zh": "我太兴奋了，要去月球，去看到和学习那些新科学知识。"
+      },
+      {
+        "en": "I-- YES.",
+        "start": 213.64600000000002,
+        "end": 214.814,
+        "zh": "我——是的。"
+      },
+      {
+        "en": "[ LAUGHS ] DO YOU HAVE A QUESTION FOR NASA?",
+        "start": 214.814,
+        "end": 219.485,
+        "zh": "[笑] 你有想问NASA的问题吗？"
+      },
+      {
+        "en": "SEND YOUR QUESTIONS TO OUR EXPERTS ON TWITTER USING #ASKNASA.",
+        "start": 219.485,
+        "end": 224.65699999999998,
+        "zh": "把你的问题通过推特发给我们的专家，使用标签#ASKNASA。"
+      }
+    ],
+    "questions": [
+      {
+        "q": "视频中科学家认为月球上的水可能藏在哪里？",
+        "answer": "月球极地永久阴影中的陨石坑，那里非常寒冷。",
+        "keys": [
+          "poles",
+          "craters",
+          "shadow",
+          "极地",
+          "阴影",
+          "陨石坑"
+        ]
+      },
+      {
+        "q": "视频中说阿波罗计划曾将多少个登月舱送到月球表面？",
+        "answer": "六个。",
+        "keys": [
+          "six",
+          "6",
+          "六"
+        ]
+      },
+      {
+        "q": "月球是否有永远黑暗的一面？",
+        "answer": "没有，两面都有白天和黑夜。",
+        "keys": [
+          "no",
+          "both",
+          "day",
+          "没有",
+          "两面",
+          "白天"
+        ]
+      },
+      {
+        "q": "她为什么画月球和火星？",
+        "answer": "她觉得太阳系美丽而富有启发，想用绘画表达。",
+        "keys": [
+          "beautiful",
+          "inspiring",
+          "美丽",
+          "启发",
+          "绘画"
+        ]
+      }
+    ],
+    "scenario": "在已有生活场景中练习相关表达。",
+    "goals": [
+      "听懂主旨",
+      "复现关键内容",
+      "积累可迁移表达"
+    ],
+    "turns": [],
+    "relatedScenario": "hello",
+    "sourceUrl": "https://images.nasa.gov/details/NHQ_2019_1104_AskNASA",
+    "poster": "/media/nasa-moon.png",
+    "expressions": [
+      {
+        "text": "THAT'S A GREAT QUESTION",
+        "meaning": "这是个好问题",
+        "segment": 7
+      },
+      {
+        "text": "IN ORDER TO",
+        "meaning": "为了",
+        "segment": 8
+      },
+      {
+        "text": "FIND OUT",
+        "meaning": "弄清楚",
+        "segment": 13
+      },
+      {
+        "text": "AS WELL AS WE CAN",
+        "meaning": "尽我们所能",
+        "segment": 23
+      },
+      {
+        "text": "YOU KNOW WHAT",
+        "meaning": "你知道吗",
+        "segment": 37
+      },
+      {
+        "text": "IS THAT RIGHT",
+        "meaning": "是这样吗",
+        "segment": 51
+      }
+    ]
+  },
+  {
+    "id": "nasa-scientist",
+    "title": "走近太空食品科学家",
+    "subtitle": "Surprisingly STEM: Space Food Scientist",
+    "category": "拓展听力",
+    "level": "B1–B2",
+    "color": "#c9d5e5",
+    "icon": "work",
+    "duration": 426.57,
+    "segments": [
+      {
+        "en": "I would definitely consider space food as its own cuisine.",
+        "start": 0.333,
+        "end": 3.837,
+        "zh": "我绝对会把太空食物视为一种独特的料理。"
+      },
+      {
+        "en": "On Earth, cuisines are created when people from a region use generations of wisdom to flavor, to prepare and preserve the food.",
+        "start": 3.837,
+        "end": 12.971,
+        "zh": "在地球上，料理是由一个地区的人们用世代相传的智慧来调味、烹饪和保存食物而形成的。"
+      },
+      {
+        "en": "And because of unique challenges we're facing for space food, like we need to meet the safety standard, we need to meet the nutritional standard and the food need to be able to work with a microgravity environment.",
+        "start": 12.971,
+        "end": 25.442,
+        "zh": "而由于我们在太空食物上面对的独特挑战，比如需要达到安全标准、满足营养标准，而且食物还必须在微重力环境下正常运作。"
+      },
+      {
+        "en": "I think we formed our own cuisine.",
+        "start": 25.442,
+        "end": 27.569,
+        "zh": "我想我们确实形成了自己的料理。"
+      },
+      {
+        "en": "My name's Xulei Wu.",
+        "start": 35.702,
+        "end": 36.786,
+        "zh": "我叫 Xulei Wu。"
+      },
+      {
+        "en": "I'm a food scientist, by training, working in the Space Food System Laboratory.",
+        "start": 36.786,
+        "end": 41.04,
+        "zh": "我是一名经过专业训练的食品科学家，目前在太空食品系统实验室工作。"
+      },
+      {
+        "en": "We create and produce space food for various space programs.",
+        "start": 41.04,
+        "end": 45.378,
+        "zh": "我们为各种太空项目制作和生产太空食物。"
+      },
+      {
+        "en": "I'm the food system manager, so I work with our team and also our counterparts outside of the food lab to ensure a timely delivery of the space food to support International Space Station and the very soon Artemis 2 mission.",
+        "start": 45.378,
+        "end": 61.519,
+        "zh": "我是食品系统经理，所以我和我们的团队以及食品实验室外部的同行们合作，确保太空食物能够及时供应，以支持国际空间站以及即将到来的阿尔忒弥斯2号任务。"
+      },
+      {
+        "en": "Many people, when they hear \"space food\", they will be like, \"Yuck.\"",
+        "start": 61.519,
+        "end": 64.689,
+        "zh": "很多人听到“太空食物”的时候，都会觉得“恶心”。"
+      },
+      {
+        "en": "But actually many of our food product tastes pretty good despite like, the need to be low-sodium and also need to meet the safety requirement.",
+        "start": 64.689,
+        "end": 72.697,
+        "zh": "但其实我们的很多食品味道相当不错，尽管需要低钠而且还必须满足安全要求。"
+      },
+      {
+        "en": "They're actually tasting pretty good.",
+        "start": 72.697,
+        "end": 75.909,
+        "zh": "它们实际上尝起来挺好的。"
+      },
+      {
+        "en": "Food is very important.",
+        "start": 75.909,
+        "end": 77.911,
+        "zh": "食物非常重要。"
+      },
+      {
+        "en": "Food will provide the nutrition the astronaut would need for their health and performance.",
+        "start": 77.911,
+        "end": 83.208,
+        "zh": "食物会为宇航员提供他们健康和表现所需的营养。"
+      },
+      {
+        "en": "Food also provides a critical mental well-being to our crew members.",
+        "start": 83.208,
+        "end": 88.046,
+        "zh": "食物也对乘员的心理健康和幸福感非常重要。"
+      },
+      {
+        "en": "Even on the ground we gathered, we're celebrating with the food.",
+        "start": 88.046,
+        "end": 92.05,
+        "zh": "即使在地面上，我们聚在一起时也会用食物来庆祝。"
+      },
+      {
+        "en": "That's even so, when they're so far away from home.",
+        "start": 92.05,
+        "end": 95.136,
+        "zh": "而他们离家那么远时，这一点更是如此。"
+      },
+      {
+        "en": "Because they're so far away from home, that's why it's very important to send the food that will be shelf stable for a long time.",
+        "start": 95.136,
+        "end": 102.852,
+        "zh": "正因为他们离家很远，供应能长期在常温下稳定储存的食物才格外重要。"
+      },
+      {
+        "en": "On the International Space Station Standard Menu, there are over 200 different food and beverage items that we supply.",
+        "start": 102.852,
+        "end": 110.902,
+        "zh": "在国际空间站的标准菜单上，我们供应的食品和饮料项目超过200种。"
+      },
+      {
+        "en": "We do provide a crew food session training to crew members.",
+        "start": 110.902,
+        "end": 115.073,
+        "zh": "我们会为乘员安排食品试吃培训。"
+      },
+      {
+        "en": "Once they are assigned for a flight, they will come in to try all the food that we provide on the standard menu.",
+        "start": 115.073,
+        "end": 121.704,
+        "zh": "一旦他们被分配到飞行任务，他们就会来品尝我们在标准菜单上提供的所有食物。"
+      },
+      {
+        "en": "We're trying to make this easy for crew members, so we break into ten different categories.",
+        "start": 121.704,
+        "end": 126.584,
+        "zh": "我们想让这个过程对宇航员来说简单些，所以我们分成了十个不同的类别。"
+      },
+      {
+        "en": "So in those categories, we have breakfast, where they can find scrambled eggs, where they can find granola and blueberry, where they can find their own cereal.",
+        "start": 126.584,
+        "end": 135.301,
+        "zh": "在这些类别里，有早餐，他们能找到炒蛋、格兰诺拉麦片配蓝莓，还有他们自己选的麦片。"
+      },
+      {
+        "en": "And then for lunch and dinner, then we break down to like a vegetable and soup, meat and fish, um, side dishes.",
+        "start": 135.301,
+        "end": 143.935,
+        "zh": "然后是午餐和晚餐，我们进一步细分，包括蔬菜和汤、肉类和鱼类、还有配菜。"
+      },
+      {
+        "en": "And then we also have snack, and the dessert for crew member to choose as a well.",
+        "start": 143.935,
+        "end": 149.149,
+        "zh": "另外，我们还有零食和甜点供宇航员选择。"
+      },
+      {
+        "en": "Among the space food we send to International Space Station.",
+        "start": 149.149,
+        "end": 152.318,
+        "zh": "在我们送往国际空间站的太空食品中，"
+      },
+      {
+        "en": "There are several major types.",
+        "start": 152.318,
+        "end": 154.028,
+        "zh": "有几种主要的类型。"
+      },
+      {
+        "en": "The first type, those green pouches.",
+        "start": 154.028,
+        "end": 156.281,
+        "zh": "第一种是那些绿色的袋子。"
+      },
+      {
+        "en": "Those will thermal stabilize the food.",
+        "start": 156.281,
+        "end": 158.408,
+        "zh": "那些是经过热稳定处理的食品。"
+      },
+      {
+        "en": "They're just like the canned foods you can find in grocery store.",
+        "start": 158.408,
+        "end": 161.87,
+        "zh": "它们就像你在杂货店买到的罐头食品一样。"
+      },
+      {
+        "en": "This type of food utilize high heat to make the product sterile, so that they do not require refrigeration or freezing.",
+        "start": 161.87,
+        "end": 169.836,
+        "zh": "这种食品利用高温使产品无菌化，因此不需要冷藏或冷冻。"
+      },
+      {
+        "en": "They can heat up or eat as is by just opening the pouch.",
+        "start": 169.836,
+        "end": 173.381,
+        "zh": "打开袋子就可以加热或直接食用。"
+      },
+      {
+        "en": "The other type of food, which I love, this is a freeze dried product.",
+        "start": 173.381,
+        "end": 178.303,
+        "zh": "另一种类型的食品，也是我很喜欢的，是冻干产品。"
+      },
+      {
+        "en": "Freeze drying is a process to remove most of the water out of the food by removing the water out of the food.",
+        "start": 178.303,
+        "end": 185.31,
+        "zh": "冻干是一种去除食物中大部分水分的处理过程。"
+      },
+      {
+        "en": "The weight becomes super light and once they crew member adds the water back before consumption, it will reconstitute and represent the texture of this product again.",
+        "start": 185.31,
+        "end": 197.03,
+        "zh": "重量变得非常轻，宇航员在食用前加回水，它就会重新水化，恢复这种产品原本的质感。"
+      },
+      {
+        "en": "So the food we provide right now to our astronauts we consider as ready to eat.",
+        "start": 197.03,
+        "end": 203.161,
+        "zh": "所以我们目前提供给宇航员的食品被认为是即食的。"
+      },
+      {
+        "en": "So that means the crew member, all they need to do is either put this pouch inside of the food warmer to heat it up if they prefer it's warm, or they add water-- if it's a freeze dried product, they will need to add water first, and then they can heat up or let it hydrate for 10, 15 minutes before they open up and they eat.",
+        "start": 203.161,
+        "end": 221.429,
+        "zh": "也就是说，如果想吃热的，乘员可以把食品袋放进加热器；如果是冻干食品，需要先加水，再加热或等待十到十五分钟复水，然后打开食用。"
+      },
+      {
+        "en": "In the microgravity environment, water is supercritical.",
+        "start": 221.429,
+        "end": 224.849,
+        "zh": "在微重力环境中，水是非常关键的。"
+      },
+      {
+        "en": "Water acts like a glue bonding the food together.",
+        "start": 224.849,
+        "end": 228.561,
+        "zh": "水像胶水一样把食物粘在一起。"
+      },
+      {
+        "en": "And thanks to the surface tension of water, that allows the crew member to open the pouch carefully and use a spoon to scoop the food and deliver that into their mouths?",
+        "start": 228.561,
+        "end": 240.031,
+        "zh": "而且由于水的表面张力，宇航员可以小心地打开袋子，用勺子舀起食物送入口中。"
+      },
+      {
+        "en": "Definitely a lot of consideration goes into what recipes to create.",
+        "start": 240.031,
+        "end": 245.161,
+        "zh": "在决定要制作哪些食谱时，我们确实花了很多心思。"
+      },
+      {
+        "en": "First of all, we want the food to be tasting good.",
+        "start": 245.161,
+        "end": 248.289,
+        "zh": "首先，我们希望食物好吃。"
+      },
+      {
+        "en": "If the food not tasting good, then no crewmember would want to eat that.",
+        "start": 248.289,
+        "end": 252.043,
+        "zh": "如果食物不好吃，那么没有航天员会愿意吃。"
+      },
+      {
+        "en": "And secondly, we also want to bring nutritional benefits to crew members.",
+        "start": 252.043,
+        "end": 256.839,
+        "zh": "其次，我们也希望为航天员提供营养价值。"
+      },
+      {
+        "en": "So we're looking at what's already available in the current food system and what's lacking.",
+        "start": 256.839,
+        "end": 262.47,
+        "zh": "所以我们在看当前食物系统里已经有什么，以及缺少什么。"
+      },
+      {
+        "en": "My favorite part of this job is really to serve a large purpose that I'm part of the effort to support human space exploration, so that one day we can go back to the moon, and one day we're going to make our presence on Mars.",
+        "start": 262.47,
+        "end": 276.567,
+        "zh": "我最喜欢这份工作的地方在于能服务于一个宏大的目标——我是支持人类太空探索努力的一部分，这样有一天我们能重返月球，有一天我们能在火星上留下足迹。"
+      },
+      {
+        "en": "As we're preparing for those longer exploration missions, we're in the process to evaluate the shelf life because for the longer exploration mission, it needs longer shelf life.",
+        "start": 276.567,
+        "end": 288.079,
+        "zh": "在准备这些更长时间的探索任务时，我们正在评估保质期，因为更长时间的探索任务需要更长的保质期。"
+      },
+      {
+        "en": "Right now, for International Space Station, we're targeting three year shelf life.",
+        "start": 288.079,
+        "end": 292.125,
+        "zh": "目前，对于国际空间站，我们的目标是三年保质期。"
+      },
+      {
+        "en": "For Mars mission, we're targeting five to seven years shelf life.",
+        "start": 292.125,
+        "end": 295.878,
+        "zh": "对于火星任务，我们的目标是五到七年的保质期。"
+      },
+      {
+        "en": "So our food scientists are working to see what approach we can put in to ensure the food will still be good and nutritious, five to seven years after.",
+        "start": 295.878,
+        "end": 304.262,
+        "zh": "所以我们的食品科学家正在研究可以采取什么方法，确保食物在五到七年后仍然好吃且有营养。"
+      },
+      {
+        "en": "Microgravity creates its own unique challenges.",
+        "start": 304.262,
+        "end": 307.223,
+        "zh": "微重力带来了独特的挑战。"
+      },
+      {
+        "en": "Salt and pepper.",
+        "start": 307.223,
+        "end": 308.975,
+        "zh": "盐和胡椒。"
+      },
+      {
+        "en": "At home, that's just on our table, a salt and pepper shaker.",
+        "start": 308.975,
+        "end": 312.228,
+        "zh": "在家里，它们就在我们桌上，一个盐和胡椒罐。"
+      },
+      {
+        "en": "There's also crumbs.",
+        "start": 312.228,
+        "end": 313.896,
+        "zh": "还有碎屑。"
+      },
+      {
+        "en": "They could just float.",
+        "start": 313.896,
+        "end": 315.148,
+        "zh": "它们可能会飘浮起来。"
+      },
+      {
+        "en": "On earth, they just fall onto the table, fall onto to the ground.",
+        "start": 315.148,
+        "end": 318.151,
+        "zh": "在地球上，它们只会掉到桌上、掉到地上。"
+      },
+      {
+        "en": "In microgravity, they can get into equipment, mess with equipment.",
+        "start": 318.151,
+        "end": 321.654,
+        "zh": "在微重力环境中，它们可能会进入设备、干扰设备。"
+      },
+      {
+        "en": "Therefore, we have to dissolve the salt in water and send this as a liquid salt to be used in the microgravity environment.",
+        "start": 321.654,
+        "end": 330.371,
+        "zh": "因此，我们必须把盐溶解在水里，以液体盐的形式在微重力环境中使用。"
+      },
+      {
+        "en": "I become interested in food science.",
+        "start": 330.371,
+        "end": 332.832,
+        "zh": "我对食品科学产生兴趣。"
+      },
+      {
+        "en": "Two reasons, one is, when I need to determine which major to choose, I find it's very difficult because I like multiple disciplines.",
+        "start": 332.832,
+        "end": 340.548,
+        "zh": "有两个原因，一个是，当我需要选择专业时，我发现那很难，因为我喜欢多个学科。"
+      },
+      {
+        "en": "I love physics, I love chemistry, I like biology.",
+        "start": 340.548,
+        "end": 343.634,
+        "zh": "我热爱物理，热爱化学，也喜欢生物学。"
+      },
+      {
+        "en": "It's a hard time.",
+        "start": 343.634,
+        "end": 344.844,
+        "zh": "这是一段艰难的时期。"
+      },
+      {
+        "en": "At the same time, there was a big scandal broke out in China.",
+        "start": 344.844,
+        "end": 348.306,
+        "zh": "与此同时，中国爆发了一起重大丑闻。"
+      },
+      {
+        "en": "Many baby infant formula companies, they adulterated the formula with a chemical that actually could cause kidney stones and the kidney damaged.",
+        "start": 348.306,
+        "end": 358.941,
+        "zh": "许多婴儿配方奶粉公司，他们在配方中掺入了某种化学物质，而这种物质实际上可能导致肾结石和肾脏损伤。"
+      },
+      {
+        "en": "That's kind of the trigger that I realized, I want to study more about food safety.",
+        "start": 358.941,
+        "end": 363.905,
+        "zh": "正是这件事触发了我，让我意识到，我想更深入地研究食品安全。"
+      },
+      {
+        "en": "And food science happened to be a discipline that involves multiple different disciplines in that process.",
+        "start": 363.905,
+        "end": 371.245,
+        "zh": "而食品科学恰好是一门涉及多个不同学科的学科。"
+      },
+      {
+        "en": "I have never thought about landing a job at NASA because I was born and raised in China as a first generation immigrant.",
+        "start": 371.245,
+        "end": 379.045,
+        "zh": "我从未想过能在NASA工作，因为我是第一代移民，在中国出生并长大。"
+      },
+      {
+        "en": "Being able to work at NASA is something for me like a too good to be true.",
+        "start": 379.045,
+        "end": 383.716,
+        "zh": "能在NASA工作对我来说简直好得不像真的。"
+      },
+      {
+        "en": "I don't consider myself very smart.",
+        "start": 383.716,
+        "end": 386.344,
+        "zh": "我并不认为自己很聪明。"
+      },
+      {
+        "en": "I'm very hard-working, and I think it's important to discover what is your true interest, your true passion, what subject do you love the most.",
+        "start": 386.344,
+        "end": 395.978,
+        "zh": "我非常勤奋，而且我认为重要的是发现你真正的兴趣、真正的热情，你最热爱的是哪个学科。"
+      },
+      {
+        "en": "And then connect this to a career that is making a contribution to the society.",
+        "start": 395.978,
+        "end": 401.4,
+        "zh": "然后把这个跟一份能为社会做贡献的职业联系起来。"
+      },
+      {
+        "en": "If you run into some issues and doubt yourself to be the right fit for the STEM field, my advice to you would be it's okay to have a difficult time.",
+        "start": 401.4,
+        "end": 410.993,
+        "zh": "如果你遇到一些问题，并且怀疑自己是否适合STEM领域，我对你的建议是：经历一段困难时期没关系。"
+      },
+      {
+        "en": "Give it a try.",
+        "start": 410.993,
+        "end": 411.744,
+        "zh": "试试看。"
+      },
+      {
+        "en": "Give it a shot.",
+        "start": 411.744,
+        "end": 412.995,
+        "zh": "去尝试一下吧。"
+      },
+      {
+        "en": "Because as long as you work hard enough, you will find out what you're truly fit for.",
+        "start": 412.995,
+        "end": 417.625,
+        "zh": "因为只要你足够努力，你就会发现自己真正适合的是什么。"
+      },
+      {
+        "en": "Don't doubt yourself, you don't know what's your true potential.",
+        "start": 417.625,
+        "end": 420.128,
+        "zh": "不要怀疑自己，你并不知道自己真正的潜力有多大。"
+      },
+      {
+        "en": "Go explore. Go test it out.",
+        "start": 420.128,
+        "end": 421.921,
+        "zh": "去探索吧，去试一试。"
+      }
+    ],
+    "questions": [
+      {
+        "q": "太空食物需要满足哪些基本要求？",
+        "answer": "安全、营养、好吃，并适应微重力环境和长期储存。",
+        "keys": [
+          "safe",
+          "nutrition",
+          "microgravity",
+          "安全",
+          "营养",
+          "微重力",
+          "好吃"
+        ]
+      },
+      {
+        "q": "冻干处理为什么有用？吃之前需要做什么？",
+        "answer": "去除大部分水分使食物变轻；吃之前加水复原，必要时加热或等待吸水。",
+        "keys": [
+          "water",
+          "light",
+          "hydrate",
+          "水",
+          "轻",
+          "复原",
+          "加热"
+        ]
+      },
+      {
+        "q": "视频中，空间站和火星任务分别以多长保质期为目标？",
+        "answer": "空间站目标为三年，火星任务为五到七年。",
+        "keys": [
+          "three",
+          "3",
+          "三年",
+          "five",
+          "seven",
+          "五到七",
+          "5",
+          "7"
+        ]
+      },
+      {
+        "q": "为什么要把盐溶在水中再送到太空？",
+        "answer": "干燥颗粒会漂浮并干扰设备，液体盐更适合微重力环境。",
+        "keys": [
+          "float",
+          "equipment",
+          "漂浮",
+          "设备",
+          "颗粒"
+        ]
+      },
+      {
+        "q": "科学家给对 STEM 领域缺乏信心的人什么建议？",
+        "answer": "找到真正兴趣，坚持努力，勇于尝试，不要过早怀疑自己的潜力。",
+        "keys": [
+          "try",
+          "passion",
+          "hard",
+          "兴趣",
+          "努力",
+          "尝试",
+          "潜力"
+        ]
+      }
+    ],
+    "scenario": "在已有生活场景中练习相关表达。",
+    "goals": [
+      "听懂主旨",
+      "复现关键内容",
+      "积累可迁移表达"
+    ],
+    "turns": [],
+    "relatedScenario": "work",
+    "sourceUrl": "https://images.nasa.gov/details/SS_SpaceFoodScientist_Final_Social",
+    "poster": "/media/nasa-scientist.png",
+    "expressions": [
+      {
+        "text": "ready to eat",
+        "meaning": "可以直接食用的；即食的",
+        "segment": 34
+      },
+      {
+        "text": "heat it up",
+        "meaning": "把它加热",
+        "segment": 35
+      },
+      {
+        "text": "shelf life",
+        "meaning": "保质期",
+        "segment": 45
+      },
+      {
+        "text": "too good to be true",
+        "meaning": "好得令人难以置信",
+        "segment": 66
+      },
+      {
+        "text": "Give it a shot",
+        "meaning": "试试看",
+        "segment": 72
+      },
+      {
+        "text": "true potential",
+        "meaning": "真正的潜力",
+        "segment": 74
+      }
+    ]
+  },
+  {
+    "id": "nasa-station",
+    "title": "认识国际空间站",
+    "subtitle": "What is the International Space Station?",
+    "category": "拓展听力",
+    "level": "B1–B2",
+    "color": "#c9d5e5",
+    "icon": "meal",
+    "duration": 275.48,
+    "segments": [
+      {
+        "en": "Hi, I'm Jacob Keaton this is #AskNASA.",
+        "start": 0.233,
+        "end": 1.901,
+        "zh": "嗨，我是雅各布·基顿，这里是#问NASA。"
+      },
+      {
+        "en": "I'm here to answer your questions about the International Space Station.",
+        "start": 1.968,
+        "end": 5.305,
+        "zh": "我在这里回答你们关于国际空间站的问题。"
+      },
+      {
+        "en": "[Music] What is the International Space Station?",
+        "start": 5.372,
+        "end": 13.713,
+        "zh": "[音乐] 什么是国际空间站？"
+      },
+      {
+        "en": "This is the International Space Station.",
+        "start": 13.78,
+        "end": 16.716,
+        "zh": "这就是国际空间站。"
+      },
+      {
+        "en": "This is an orbiting outpost that is humanities first permanent home away from home.",
+        "start": 16.783,
+        "end": 20.854,
+        "zh": "这是一个轨道前哨，是人类在太空的第一个永久家园。"
+      },
+      {
+        "en": "It was built over the course of a decade by fifteen different countries and five space agencies.",
+        "start": 20.92,
+        "end": 26.226,
+        "zh": "它由十五个国家和五个航天机构历时十年建造而成。"
+      },
+      {
+        "en": "Onboard the crew lives in these cylindrical sections together they are about the size of a five-bedroom house that houses six people.",
+        "start": 26.292,
+        "end": 32.198,
+        "zh": "在船上，船员们住在这几个圆柱形的舱段里，加在一起大约相当于一个五卧室的房子，可容纳六个人。"
+      },
+      {
+        "en": "This right here is the Canadaarm which is a robotic arm that lives outside its about fifty feet long, maybe a little more.",
+        "start": 32.265,
+        "end": 38.171,
+        "zh": "这里就是加拿大臂，它是一条机械臂，位于外部，大约五十英尺长，或许更长一点。"
+      },
+      {
+        "en": "And it's capable of moving all of these pieces of space station around like a construction site.",
+        "start": 38.238,
+        "end": 42.642,
+        "zh": "它能够像在建筑工地一样移动空间站的各个部件。"
+      },
+      {
+        "en": "This is the Japanese laboratory complex, right here.",
+        "start": 42.709,
+        "end": 44.978,
+        "zh": "这里是日本实验舱，就在这儿。"
+      },
+      {
+        "en": "We've got a little astronaut right there for scale.",
+        "start": 45.044,
+        "end": 47.614,
+        "zh": "那儿有一个小小的宇航员作为比例参考。"
+      },
+      {
+        "en": "Each one of these boxes is an external experiment that is exposed to the vacuum of space.",
+        "start": 47.68,
+        "end": 53.386,
+        "zh": "这些箱子每一个都是一个外部实验，暴露在太空的真空中。"
+      },
+      {
+        "en": "Over here we have the European lab.",
+        "start": 53.453,
+        "end": 55.321,
+        "zh": "这边是欧洲实验舱。"
+      },
+      {
+        "en": "None of these components ever met on the ground.",
+        "start": 55.388,
+        "end": 57.724,
+        "zh": "这些部件从未在地面上组装过。"
+      },
+      {
+        "en": "The first time they ever touched each other was in space and they all worked perfectly because our engineers and teams have worked together so closely before we launched them.",
+        "start": 57.791,
+        "end": 65.799,
+        "zh": "它们第一次接触是在太空中，而且都完美运作，因为我们的工程师和团队在发射前就紧密合作了。"
+      },
+      {
+        "en": "Moving back here is the United States lab, thats where everything meets and joins up.",
+        "start": 65.865,
+        "end": 69.969,
+        "zh": "回到这里，是美国实验舱，那里是所有东西交汇对接的地方。"
+      },
+      {
+        "en": "This is the airlock right here, thats where astronauts do spacewalks from.",
+        "start": 70.036,
+        "end": 72.939,
+        "zh": "这里就是气闸舱，宇航员从这儿进行太空行走。"
+      },
+      {
+        "en": "They put on their spacesuits and they can go outside.",
+        "start": 73.006,
+        "end": 74.674,
+        "zh": "他们穿上航天服，就可以到外面去。"
+      },
+      {
+        "en": "These are the solar arrays, there are eight of them and this is what powers the space station.",
+        "start": 74.741,
+        "end": 77.777,
+        "zh": "这些是太阳能电池板，一共有八个，它们为空间站提供电力。"
+      },
+      {
+        "en": "Its an entirely solar powered vehicle.",
+        "start": 77.844,
+        "end": 80.146,
+        "zh": "它是一个完全由太阳能驱动的飞行器。"
+      },
+      {
+        "en": "And thats the International Space Station, our orbiting home in space.",
+        "start": 80.213,
+        "end": 83.583,
+        "zh": "那就是国际空间站，我们在太空中的轨道之家。"
+      },
+      {
+        "en": "Can I see the space station from Earth?",
+        "start": 89.72200000000001,
+        "end": 91.791,
+        "zh": "我能从地球上看到空间站吗？"
+      },
+      {
+        "en": "Yes you can.",
+        "start": 91.858,
+        "end": 92.459,
+        "zh": "是的，你可以。"
+      },
+      {
+        "en": "The space station's actually the third brightest object in the sky after the Sun and Moon.",
+        "start": 92.525,
+        "end": 96.529,
+        "zh": "空间站实际上是天空中仅次于太阳和月亮的第三亮的天体。"
+      },
+      {
+        "en": "It orbits the Earth once every ninety minutes, but it needs the Suns light to shine on these arrays so that we can see it.",
+        "start": 96.596,
+        "end": 102.33500000000001,
+        "zh": "它每九十分钟绕地球一圈，但需要太阳光照在这些太阳能板上，我们才能看到它。"
+      },
+      {
+        "en": "If you have a pair of binoculars you can actually make out pieces of the space station from the ground, but you dont need a telescope.",
+        "start": 102.402,
+        "end": 108.007,
+        "zh": "如果你有望远镜，你其实可以从地面上分辨出空间站的部件，但你不需要天文望远镜。"
+      },
+      {
+        "en": "A telescope zooms in too much and it moves far too fast.",
+        "start": 108.074,
+        "end": 111.244,
+        "zh": "天文望远镜放大的倍数太大，而它移动得太快了。"
+      },
+      {
+        "en": "NASA has a website called SpotTheStation which tells you when to go look.",
+        "start": 111.311,
+        "end": 114.581,
+        "zh": "NASA有一个叫SpotTheStation的网站，它会告诉你什么时候去看。"
+      },
+      {
+        "en": "You can walk outside and it looks just like an airplane moving through the sky except it doesn't flash and its very, very bright.",
+        "start": 114.64699999999999,
+        "end": 120.053,
+        "zh": "你走出去，它看起来就像一架飞机在天空中移动，只是它不闪烁，而且非常非常亮。"
+      },
+      {
+        "en": "The space station weighs about nine hundred thousand pounds and took more that forty rocket launches to get it into space.",
+        "start": 121.488,
+        "end": 126.493,
+        "zh": "空间站重约九十万磅，需要四十多次火箭发射才能将其送入太空。"
+      },
+      {
+        "en": "The space station runs on Greenwich Mean Time because the space station partnership spreads around the entire world so we had to pick one time zone that everybody could reference off of.",
+        "start": 126.559,
+        "end": 134.868,
+        "zh": "空间站使用格林尼治标准时间，因为空间站的合作伙伴遍布全世界，所以我们必须选择一个每个人都能参照的时区。"
+      },
+      {
+        "en": "The space station does have Wi-Fi.",
+        "start": 134.934,
+        "end": 136.903,
+        "zh": "空间站确实有Wi-Fi。"
+      },
+      {
+        "en": "A lot of the external payloads communicate with the inside of the space station via Wi-Fi.",
+        "start": 136.97,
+        "end": 141.941,
+        "zh": "很多外部载荷通过Wi-Fi与空间站内部通信。"
+      },
+      {
+        "en": "The space stations about the size of a football field including the endzones from end-to-end and from front-to-back is about the size of a football field to the sidelines.",
+        "start": 142.008,
+        "end": 151.084,
+        "zh": "空间站的大小大约相当于一个足球场，包括端区，从头到尾的长度，从前到后的宽度，都大约相当于一个足球场到边线的距离。"
+      },
+      {
+        "en": "How fast does the space station move?",
+        "start": 153.186,
+        "end": 155.989,
+        "zh": "空间站移动的速度有多快？"
+      },
+      {
+        "en": "Space station travels about seventeen thousand five hundred miles an hour, which is whats called orbital velocity for low Earth orbit.",
+        "start": 156.055,
+        "end": 161.995,
+        "zh": "空间站以大约每小时一万七千五百英里的速度飞行，这就是所谓的近地轨道的轨道速度。"
+      },
+      {
+        "en": "This means it circles the Earth once every ninety minutes.",
+        "start": 162.061,
+        "end": 164.731,
+        "zh": "这意味着它每九十分钟绕地球一圈。"
+      },
+      {
+        "en": "That means the crew gets to see sixteen sunrises and sixteen sunsets every day.",
+        "start": 164.797,
+        "end": 168.668,
+        "zh": "这意味着宇航员每天能看到十六次日出和十六次日落。"
+      },
+      {
+        "en": "What do the astronauts on space station work on?",
+        "start": 170.637,
+        "end": 172.472,
+        "zh": "空间站上的宇航员在做哪些工作？"
+      },
+      {
+        "en": "The crew on the space station is there to do research into all kinds of scientific disciplines from Earth science to space science to microgravity research to biology to just what it's like to live and work in space.",
+        "start": 172.539,
+        "end": 184.017,
+        "zh": "空间站上的宇航员在那里从事各种科学领域的研究，从地球科学到太空科学，到微重力研究，到生物学，再到在太空生活和工作是怎样的体验。"
+      },
+      {
+        "en": "When the crew isn't maintaining the space station, they are exploring the effects of microgravity on their own bodies as well as on the systems we will need to go further into the universe.",
+        "start": 184.083,
+        "end": 191.691,
+        "zh": "当宇航员不在维护空间站时，他们就在探索微重力对自身身体以及我们未来深入宇宙所需的系统的影响。"
+      },
+      {
+        "en": "[Music] NASA's working with its partners in commercial industry to transfer the lessons of the space station on to them so they can learn operate in low Earth orbit potentially building more platforms there to conduct all sorts of new and exciting research.",
+        "start": 191.758,
+        "end": 205.972,
+        "zh": "[音乐] NASA正与商业行业合作伙伴合作，将空间站的经验传授给他们，以便他们学习在近地轨道运营，可能在那里建造更多平台，开展各种新奇而激动人心的研究。"
+      },
+      {
+        "en": "NASA will be moving on to build an outpost around the Moon called the Gateway which is going to enable lunar exploration.",
+        "start": 206.039,
+        "end": 211.544,
+        "zh": "NASA将继续在月球周围建造一个名为“门户”的前哨站，这将支持月球探索。"
+      },
+      {
+        "en": "[Music] How will the space station help us go farther into space?",
+        "start": 211.611,
+        "end": 217.617,
+        "zh": "[音乐] 空间站将如何帮助我们更深入地探索太空？"
+      },
+      {
+        "en": "The space station, as our first permanent home in space has taught us what we really need to live and work and be productive in the space environment.",
+        "start": 217.684,
+        "end": 224.39,
+        "zh": "空间站作为我们在太空中的第一个永久家园，教会了我们真正需要在太空环境中生活、工作和保持高效所需的一切。"
+      },
+      {
+        "en": "The space station is about three hours from home if we ever need to get home.",
+        "start": 224.457,
+        "end": 228.461,
+        "zh": "空间站距离地球大约三个小时的路程，如果我们需要返回家园。"
+      },
+      {
+        "en": "As we go to the Moon under the Artemis program the crews will be about three days from home.",
+        "start": 228.528,
+        "end": 232.565,
+        "zh": "在阿尔忒弥斯计划下，我们前往月球时，宇航员将大约需要三天才能返回地球。"
+      },
+      {
+        "en": "After we learn how to work and live on the Moon we are going to go on to Mars.",
+        "start": 232.632,
+        "end": 236.102,
+        "zh": "在我们学会在月球上工作和生活后，我们将前往火星。"
+      },
+      {
+        "en": "Mars can be anywhere from six to nine months from home.",
+        "start": 236.16899999999998,
+        "end": 238.70499999999998,
+        "zh": "火星距离地球可能需要六到九个月的旅程。"
+      },
+      {
+        "en": "The space station will continue to be our base camp in low Earth orbit as we continue under the Artemis program to the Moon and on to Mars.",
+        "start": 238.77100000000002,
+        "end": 244.944,
+        "zh": "空间站将继续作为我们在近地轨道的大本营，而我们将在阿尔忒弥斯计划下继续前往月球及更远的火星。"
+      },
+      {
+        "en": "Coolest thing about the space station in my mind is the fact that fifteen countries worked together to build this and more than a hundred other countries have been invited onboard to conduct all sorts of experiments.",
+        "start": 245.011,
+        "end": 254.721,
+        "zh": "在我看来，空间站最酷的地方在于十五个国家合作建造了它，还有一百多个国家受邀登站进行各种实验。"
+      },
+      {
+        "en": "Its truly a global enterprise and it shows how when we put our minds to it we can really achieve something amazing.",
+        "start": 254.787,
+        "end": 259.993,
+        "zh": "这确实是一项全球性事业，它展示了当我们齐心协力时，我们确实能取得惊人的成就。"
+      },
+      {
+        "en": "[Music] Do you have a question for NASA?",
+        "start": 260.059,
+        "end": 266.432,
+        "zh": "[音乐] 你有问题要问NASA吗？"
+      },
+      {
+        "en": "Send your questions to our experts on Twitter using #AskNASA.",
+        "start": 266.499,
+        "end": 272.005,
+        "zh": "使用#AskNASA在Twitter上向我们的专家发送你的问题。"
+      }
+    ],
+    "questions": [
+      {
+        "q": "视频中说空间站依靠什么供电？",
+        "answer": "太阳能电池阵列，完全依靠太阳能供电。",
+        "keys": [
+          "solar",
+          "sun",
+          "太阳",
+          "太阳能"
+        ]
+      },
+      {
+        "q": "空间站大约多久绕地球一圈？",
+        "answer": "约九十分钟。",
+        "keys": [
+          "ninety",
+          "90",
+          "九十"
+        ]
+      },
+      {
+        "q": "视频中为什么空间站统一使用格林尼治时间？",
+        "answer": "合作伙伴遍布世界，需要一个共同参考的时区。",
+        "keys": [
+          "time zone",
+          "reference",
+          "world",
+          "时区",
+          "统一",
+          "世界"
+        ]
+      },
+      {
+        "q": "讲述者认为空间站最酷的一点是什么？",
+        "answer": "多个国家合作建造，并邀请更多国家开展实验，体现全球合作。",
+        "keys": [
+          "countries",
+          "together",
+          "global",
+          "国家",
+          "合作",
+          "全球"
+        ]
+      }
+    ],
+    "scenario": "在已有生活场景中练习相关表达。",
+    "goals": [
+      "听懂主旨",
+      "复现关键内容",
+      "积累可迁移表达"
+    ],
+    "turns": [],
+    "relatedScenario": "work",
+    "sourceUrl": "https://images.nasa.gov/details/NHQ_2019_1118_AskNASA - What is the International Space Station",
+    "poster": "/media/nasa-station.png",
+    "expressions": [
+      {
+        "text": "home away from home",
+        "meaning": "第二个家",
+        "segment": 4
+      },
+      {
+        "text": "over the course of",
+        "meaning": "在……期间",
+        "segment": 5
+      },
+      {
+        "text": "capable of",
+        "meaning": "能够",
+        "segment": 8
+      },
+      {
+        "text": "a pair of",
+        "meaning": "一副；一双",
+        "segment": 25
+      },
+      {
+        "text": "all kinds of",
+        "meaning": "各种各样的",
+        "segment": 39
+      },
+      {
+        "text": "put our minds to it",
+        "meaning": "下定决心并专心去做",
+        "segment": 51
+      }
+    ]
+  },
+  {
+    "id": "nasa-suit",
+    "title": "认识下一代航天服",
+    "subtitle": "Meet the next-generation spacesuits",
+    "category": "拓展听力",
+    "level": "B1–B2",
+    "color": "#c9d5e5",
+    "icon": "meal",
+    "duration": 210.1,
+    "segments": [
+      {
+        "en": "Hi, I'm Amy Ross. I'm a spacesuit engineer I designed spacesuits like these.",
+        "start": 3.22,
+        "end": 9.65,
+        "zh": "嗨，我是艾米·罗斯。我是一名太空服工程师，我设计了像这样的太空服。"
+      },
+      {
+        "en": "This is AskNASA and I'm here to answer your question.",
+        "start": 9.65,
+        "end": 12.64,
+        "zh": "这里是“问NASA”，我在这里回答你的问题。"
+      },
+      {
+        "en": "Music",
+        "start": 12.64,
+        "end": 14.64,
+        "zh": "音乐"
+      },
+      {
+        "en": "For the Artemis missions, Astronauts will wear spacesuits like these and they'll be able to walk on the moon in a space suit like this. The xEMU  stands for Exploration Extravehicular Mobility Unit.",
+        "start": 18.2,
+        "end": 27.16,
+        "zh": "对于阿尔忒弥斯任务，宇航员将穿着像这样的太空服，他们能够穿着这样的太空服在月球上行走。xEMU代表探索舱外移动单元。"
+      },
+      {
+        "en": "So xEMU. On the front of the suit, here this is called the display and control unit, and this is how they control the backpack or life-support system of the spacesuit. The new generation of spacesuits or the xEMU has a lot more mobility, so they're able to do the science we need them to do such as geology, pick up rock samples and also interact with Rovers. but can she",
+        "start": 27.16,
+        "end": 46.18,
+        "zh": "所以xEMU。在太空服的前面，这里叫做显示和控制单元，这是他们控制背包或太空服生命支持系统的方式。新一代的太空服或xEMU具有更多的机动性，所以他们能够做我们需要他们做的科学工作，比如地质学，捡起岩石样本，还能与漫游车互动。但她能"
+      },
+      {
+        "en": "But, can she dab?",
+        "start": 46.18,
+        "end": 48.2,
+        "zh": "但是，她能跳“达布”舞吗？"
+      },
+      {
+        "en": "Yes, she can.",
+        "start": 48.22,
+        "end": 49.84,
+        "zh": "是的，她能。"
+      },
+      {
+        "en": "She can also floss.",
+        "start": 49.84,
+        "end": 51.84,
+        "zh": "她还能跳“牙线”舞。"
+      },
+      {
+        "en": "There are new technologies. So we're implementing new materials and we have more bearings in the suit, and that allows her to move better. We make spacesuits for humans.",
+        "start": 52.5,
+        "end": 61.278999999999996,
+        "zh": "有新技术。所以我们正在使用新材料，并且在太空服中增加了更多的轴承，这让她能更好地移动。我们为人类制作太空服。"
+      },
+      {
+        "en": "They will be wearing the suit when we send the first woman to the moon and the next man in 2024.",
+        "start": 61.28,
+        "end": 66.38,
+        "zh": "当我们于2024年将第一位女性和下一位男性送上月球时，他们将穿着这套太空服。"
+      },
+      {
+        "en": "Yes, the layers of the spacesuit protect against all the harsh conditions on the lunar surface, including Moon dust. So the boots are very different more like a good hiking boot and they have adjustment for better fit. donning is a Donning is the term we use for putting on the spacesuit.",
+        "start": 66.44,
+        "end": 80.1,
+        "zh": "是的，太空服的多层构造能抵御月球表面的所有严酷条件，包括月尘。所以靴子非常不同，更像一双好的登山靴，并且有调节以适应更好的贴合。穿戴是我们用来表示穿上太空服的术语。"
+      },
+      {
+        "en": "Doffing is taking it off.",
+        "start": 80.1,
+        "end": 82.1,
+        "zh": "脱卸就是脱下来。"
+      },
+      {
+        "en": "So, why does NASA have two Artemis spacesuits? This is the Orion crew survival suit and it's This is the Orion Crew Survival Suit and it's different than the xEMU that you just saw and Dustin's gonna tell you all about it.",
+        "start": 83.52,
+        "end": 91.96000000000001,
+        "zh": "那么，为什么NASA有两套阿尔忒弥斯太空服？这是猎户座乘员生存服，它不同于你刚才看到的xEMU，达斯汀会告诉你关于它的一切。"
+      },
+      {
+        "en": "Thanks Amy. This is the Orion Crew Survival Suit.",
+        "start": 91.969,
+        "end": 94.999,
+        "zh": "谢谢艾米。这是猎户座乘员生存服。"
+      },
+      {
+        "en": "This suit is worn during launch and entry of Orion. This suit is also designed for contingency operations. If we had an emergency in deep space, the crew could actually survive in this suit and live for up to six days Is this spacesuit comfortable? Oh the spacesuit is very comfortable. It's multiple layers of fabric but they're all very form-fitting and tailored specifically to the",
+        "start": 94.999,
+        "end": 113.99000000000001,
+        "zh": "这套太空服在发射和进入猎户座时穿着。这套太空服也设计用于应急操作。如果我们在深空遇到紧急情况，乘员实际上可以穿着这套太空服生存，并生活长达六天。这套太空服舒服吗？哦，这套太空服非常舒适。它有多层织物，但都非常合身，并且是根据具体"
+      },
+      {
+        "en": "occupant. It fits perfectly to the person and also perfectly to the seat that they sit in.",
+        "start": 113.99000000000001,
+        "end": 118.64,
+        "zh": "穿着者量身定制的。它完美地贴合人，也完美地贴合他们坐的座椅。"
+      },
+      {
+        "en": "So, why is the spacesuit orange?",
+        "start": 118.74000000000001,
+        "end": 121.56,
+        "zh": "那么，为什么太空服是橙色的？"
+      },
+      {
+        "en": "Well, the original versions of the suit were actually blue and we actually egressed into the water fancy word for getting out of the vehicle, and we practiced our search and rescue ops. Orange is the most visible color for search-and-rescue crews coming to retrieve the crew.",
+        "start": 121.56,
+        "end": 135.44,
+        "zh": "嗯，这套太空服的最初版本实际上是蓝色的，而且我们实际上进行了水上出舱，这是“离开飞行器”的华丽说法，我们练习了搜救行动。橙色是搜救队前来接回乘员时最显眼的颜色。"
+      },
+      {
+        "en": "Hey,  what's that on your leg?",
+        "start": 135.44,
+        "end": 137.44,
+        "zh": "嘿，你腿上那是什么？"
+      },
+      {
+        "en": "Oh, you mean these? These are actually oxygen bottles so if we were to have to disconnect from the Orion capsule, they provide us about 30 minutes of air if an emergency was to to occur on orbit.",
+        "start": 137.6,
+        "end": 147.68,
+        "zh": "哦，你是指这些吗？这些实际上是氧气瓶，所以如果我们不得不与猎户座舱断开连接，如果在轨道上发生紧急情况，它们能为我们提供大约30分钟的空气。"
+      },
+      {
+        "en": "Hey, is that a space fanny pack under your arm?",
+        "start": 147.78,
+        "end": 150.98,
+        "zh": "嘿，你胳膊下面那个是太空腰包吗？"
+      },
+      {
+        "en": "This is actually my life preserver unit. In case, I had to jump out of Orion into the water, I can pull these tabs and deploy it. So everything about this spacesuit really is built for survival.",
+        "start": 150.98,
+        "end": 163.38,
+        "zh": "这其实是救生装置。万一我得从猎户座飞船跳进水里，我可以拉这些拉环把它展开。所以这套宇航服的每个部分都是为了生存而设计的。"
+      },
+      {
+        "en": "What's the spacesuit material experiment?",
+        "start": 163.38,
+        "end": 166.1,
+        "zh": "宇航服材料实验是什么？"
+      },
+      {
+        "en": "We're sending some spacesuit materials to Mars to test them in the Martian environment.",
+        "start": 166.1,
+        "end": 169.8,
+        "zh": "我们要送一些宇航服材料到火星，在火星环境中进行测试。"
+      },
+      {
+        "en": "This experiment will show how our helmet materials and our soft goods hold up in the Mars atmosphere. Our spacesuits really are a spacecraft human-shaped that protect our astronauts. These are the next-generation Artemis spacesuits that will go to the Moon and on to Mars",
+        "start": 169.81,
+        "end": 185.8,
+        "zh": "这个实验将展示我们的头盔材料和软质材料在火星大气中的表现。我们的宇航服实际上是贴身航天器，保护我们的宇航员。这些是下一代阿尔忒弥斯宇航服，将用于登月和火星任务。"
+      },
+      {
+        "en": "Laughing",
+        "start": 191.74,
+        "end": 193.74,
+        "zh": "笑声"
+      },
+      {
+        "en": "Do you have a question for NASA? Send your questions to our experts on Twitter using #Ask NASA.",
+        "start": 199.34,
+        "end": 208.65,
+        "zh": "你有问题要问NASA吗？在Twitter上用#Ask NASA标签把你的问题发给我们的专家。"
+      }
+    ],
+    "questions": [
+      {
+        "q": "视频中的新一代舱外航天服怎样帮助宇航员工作？",
+        "answer": "活动能力更强，便于采集岩石、开展地质研究和操作月球车。",
+        "keys": [
+          "mobility",
+          "move",
+          "rock",
+          "活动",
+          "岩石",
+          "移动"
+        ]
+      },
+      {
+        "q": "Orion 生存服主要在什么阶段穿着？",
+        "answer": "飞船发射和返回进入阶段，也支持紧急情况。",
+        "keys": [
+          "launch",
+          "entry",
+          "emergency",
+          "发射",
+          "返回",
+          "紧急"
+        ]
+      },
+      {
+        "q": "为什么生存服采用橙色？",
+        "answer": "搜救人员更容易看见橙色。",
+        "keys": [
+          "visible",
+          "rescue",
+          "看见",
+          "醒目",
+          "搜救"
+        ]
+      },
+      {
+        "q": "腿上的氧气瓶在视频中有什么作用？",
+        "answer": "离开飞船连接时，在紧急情况下提供约三十分钟空气。",
+        "keys": [
+          "oxygen",
+          "thirty",
+          "30",
+          "氧气",
+          "三十",
+          "空气"
+        ]
+      }
+    ],
+    "scenario": "在已有生活场景中练习相关表达。",
+    "goals": [
+      "听懂主旨",
+      "复现关键内容",
+      "积累可迁移表达"
+    ],
+    "turns": [],
+    "relatedScenario": "work",
+    "sourceUrl": "https://images.nasa.gov/details/NHQ_2019_1021_AskNASA - What Are the Next Generation Spacesuits",
+    "poster": "/media/nasa-suit.png",
+    "expressions": [
+      {
+        "text": "pick up",
+        "meaning": "捡起；拿起",
+        "segment": 4
+      },
+      {
+        "text": "putting on",
+        "meaning": "穿上",
+        "segment": 10
+      },
+      {
+        "text": "taking it off",
+        "meaning": "把它脱下",
+        "segment": 11
+      },
+      {
+        "text": "up to six days",
+        "meaning": "最长六天",
+        "segment": 14
+      },
+      {
+        "text": "you mean these",
+        "meaning": "你是说这些吗",
+        "segment": 19
+      },
+      {
+        "text": "In case",
+        "meaning": "以防；假如",
+        "segment": 21
+      }
+    ]
+  },
+  {
+    "id": "nasa-year",
+    "title": "问NASA：太空生活与成就",
+    "subtitle": "Ask NASA: Life and Achievements in Space",
+    "category": "拓展听力",
+    "level": "B1–B2",
+    "color": "#c9d5e5",
+    "icon": "meal",
+    "duration": 330.07,
+    "segments": [
+      {
+        "en": "Station this is Houston are you ready for the event?",
+        "start": 0.41,
+        "end": 4.0,
+        "zh": "地面站，这里是休斯敦，你们准备好进行活动了吗？"
+      },
+      {
+        "en": "Houston this is station. I'm ready.",
+        "start": 4.9,
+        "end": 7.06,
+        "zh": "休斯敦，这里是空间站。我已经准备好了。"
+      },
+      {
+        "en": "Hi I'm Christina Koch this is Ask NASA where we answer your questions even in space",
+        "start": 13.0,
+        "end": 21.32,
+        "zh": "嗨，我是克里斯蒂娜·科赫，这里是“问NASA”节目，我们在太空中回答你的问题。"
+      },
+      {
+        "en": "what personal space achievement are you most proud of?",
+        "start": 26.869,
+        "end": 31.16,
+        "zh": "你最自豪的个人空间成就是什么？"
+      },
+      {
+        "en": "well having been here for over 300 days I have to say there are a lot of things I've had the opportunity and privilege to do that have been something to feel proud of for me but most of all I would say it's giving back and contributing to this program that I've held in such high regard my entire life giving back to the teams that have",
+        "start": 31.16,
+        "end": 49.92,
+        "zh": "嗯，在这里待了超过300天，我得说有很多事情我有机会和特权去做，这些都让我感到自豪。但最重要的是，我认为是回馈和贡献于这个我一生都高度敬重的项目，回馈那些团队，他们"
+      },
+      {
+        "en": "made it possible for me to be here training teams engineering teams real-time operations teams on the ground and of course my team up here my crew mates.",
+        "start": 49.92,
+        "end": 59.26,
+        "zh": "让我能够在这里，培训团队、工程团队、地面实时操作团队，当然还有我的太空团队，我的宇航员同伴们。"
+      },
+      {
+        "en": "if you could pick where in space would you go now station again. Moon. Mars?",
+        "start": 59.26,
+        "end": 66.68,
+        "zh": "如果你可以选择，你现在会去太空的哪里？空间站、月球还是火星？"
+      },
+      {
+        "en": "I'd have to say that I would go to Mars and the reason I say that is because I think going deeper into space and answering some of the most fundamental questions that we have is one of the most important things we can do at NASA I think that going back to the moon first to prove out the technologies needed for that deeper",
+        "start": 66.68,
+        "end": 86.15899999999999,
+        "zh": "我得说我会去火星，因为我认为深入太空并回答我们一些最基本的问题，是我们在NASA能做的最重要的事情之一。我认为先重返月球来验证那些更深空任务所需的技术是"
+      },
+      {
+        "en": "space mission is really important and that's why I'm so excited that's what's on the horizon for us in the 2020s with the Artemis mission after nearly a year in space are you ready to come home or would you stay longer?",
+        "start": 86.15899999999999,
+        "end": 98.28,
+        "zh": "非常重要的，这也是为什么我很兴奋，这就是我们在2020年代通过阿尔忒弥斯任务所展望的。在太空待了将近一年，你准备好回家了，还是想待更久？"
+      },
+      {
+        "en": "I would say it's a little bit of both I am ready to come home and see my friends and loved ones but I have to say if they could visit here I'd probably stay forever I absolutely love my job here I love the ability to contribute and I love the work and I love the people do you have a favorite photo you've taken since you've been on station?",
+        "start": 98.28,
+        "end": 116.47999999999999,
+        "zh": "我想说两者都有一些。我准备好回家看我的朋友和亲人，但我必须说，如果他们能来这里探望，我可能永远待下去。我绝对热爱我在这里的工作，热爱我能贡献的能力，热爱这份工作，也热爱这里的人。你有没有在空间站上拍过最喜欢的照片？"
+      },
+      {
+        "en": "well I'd have to say that photography is one of my favorite things and is my favorite thing to use in my free time to capture the earth and also the universe around the space station if I had to pick just one picture I would say it was a picture that I took of the launch of Jessica Meir, Oleg Skripochka  and Ali Almansoori",
+        "start": 116.47999999999999,
+        "end": 138.39,
+        "zh": "嗯，我得说摄影是我最喜欢的事情之一，也是我在空闲时间最喜欢用来捕捉地球和空间站周围宇宙的方式。如果要选一张照片，我会说那是我拍的一张关于杰西卡·迈尔、奥列格·斯克里波奇卡和阿里·阿尔曼苏里发射的照片。"
+      },
+      {
+        "en": "and it was a picture of them actually in the rocket where the rocket almost looked like a star and you could see a halo around it of the actual second stage as it started and firing and it was just such a symbol to me of achieving your dream it was a",
+        "start": 138.39,
+        "end": 157.22,
+        "zh": "那是一张他们实际在火箭里的照片，火箭看起来几乎像一颗星星，你可以看到第二级启动和点火时周围的光晕。对我来说，这象征着实现梦想，那是一件"
+      },
+      {
+        "en": "beautiful thing that you could never see anywhere else other than here and it just sort of put a punctuation mark on the idea of a rocket launch and how awesome of a thing that is to be a part of and to be able to actually witness with your own eyes",
+        "start": 157.22,
+        "end": 173.426,
+        "zh": "美丽的事情，除了这里，你永远无法在其他地方看到。它就像是在火箭发射这个想法上加了一个句号，让参与其中并亲眼目睹成为一种多么了不起的事情。"
+      },
+      {
+        "en": "what a great question something that we call expeditionary skills behaviors and what that means is it's a set of skills that is important for being productive and doing your best in a close environment that is not something you're accustomed to on the earth such as the space station leadership followership group living team care self care communication things",
+        "start": 176.1,
+        "end": 199.43,
+        "zh": "真是个好问题，我们称之为远征技能和行为。这意味着这是一套技能，对于在封闭环境中高效工作和做到最好至关重要，这种环境是你在地球上不习惯的，比如空间站。领导力、追随力、集体生活、团队关怀、自我关怀、沟通等能力，"
+      },
+      {
+        "en": "that allow you and your crewmates to basically work at your best every single day and still get the mission done there is so much out-of-this-world science going on up here it's really exciting if you can imagine anything that happens to",
+        "start": 199.43,
+        "end": 217.97,
+        "zh": "这些让你和你的宇航员同伴们基本上能够每天都以最佳状态工作，并且仍然完成使命。这里正在进行着如此多超凡脱俗的科学，真的很令人兴奋。如果你能想象任何在地球上"
+      },
+      {
+        "en": "just be better served as a scientific question in microgravity than it does on the earth we can do that up here so that covers all kinds of realms of science including biology biotechnology physical science Earth and space science technology demonstrations and even human research on our own bodies one of the most exciting pieces of science that I've had the opportunity to be involved",
+        "start": 217.97,
+        "end": 241.01,
+        "zh": "在微重力下比在地球上更适合作为科学问题研究的事情，我们在这里都可以做。这涵盖了各种科学领域，包括生物学、生物技术、物理科学、地球和太空科学、技术演示，甚至是对我们自身的人体研究。我有机会参与的最令人兴奋的科学之一，"
+      },
+      {
+        "en": "in is directed towards developing medicines for fighting some of the diseases that we all face you know I think that's a question that we're all looking to answer right now there's so many different factors go into that question and the real answer is I think we're not necessarily limited fundamentally by any one thing it's really just a question of where can",
+        "start": 241.01,
+        "end": 261.359,
+        "zh": "是致力于开发药物以对抗我们共同面对的一些疾病。你知道，我认为这是我们现在都在寻求答案的问题。有很多不同的因素影响这个问题，真正的答案是，我认为我们并不一定从根本上受到任何一件事的限制，实际上只是一个问题，我们的"
+      },
+      {
+        "en": "our technology and our innovation take us one of the reasons I'm so happy that I've had the opportunity to do an extended mission is that that contributes to that understanding definitely the best thing is that you get a chance to contribute to the coolest work being done in my opinion by",
+        "start": 261.359,
+        "end": 280.139,
+        "zh": "技术和创新能带我们走多远。我很高兴有机会执行延长任务，因为这有助于加深这种理解。绝对最好的事情是，你有机会为我认为全人类所做的最酷的工作做出贡献。我一生"
+      },
+      {
+        "en": "all of humanity I have held this you know human spaceflight in such high regard my entire life and so to get the opportunity to actually contribute to it day in and day out is by far the best part about being up here now second I would say is definitely being able to float microgravity sure makes it fun to",
+        "start": 280.139,
+        "end": 300.84,
+        "zh": "都如此高度敬重人类太空飞行，所以有机会日复一日地真正为之贡献，绝对是这里最好的部分。第二，当然，能够漂浮在微重力中肯定让在这里移动变得有趣。"
+      },
+      {
+        "en": "get around here on the space station we have to work in every orientation we have stowage on the ceiling we have science experiments on the ceiling and so it's pretty fun to be able to float around to flip around just to get around",
+        "start": 300.84,
+        "end": 316.0,
+        "zh": "在空间站上，我们不得不在各个方向工作，天花板上有储物，天花板上有科学实验，所以能够漂浮着、翻转着到处移动，相当有趣。"
+      },
+      {
+        "en": "do you have a question for NASA send your questions to our experts using hashtag ask NASA",
+        "start": 319.479,
+        "end": 327.97,
+        "zh": "你有问题要问NASA吗？用#askNASA标签把你的问题发给我们的专家吧"
+      }
+    ],
+    "questions": [
+      {
+        "q": "克里斯蒂娜·科赫最自豪的个人空间成就是什么？",
+        "answer": "她说是回馈和贡献于她一生高度敬重的项目，包括培训团队、工程团队、地面实时操作团队和她的宇航员同伴们。",
+        "keys": [
+          "giving back",
+          "contributing",
+          "program",
+          "teams",
+          "proud"
+        ]
+      },
+      {
+        "q": "克里斯蒂娜·科赫会选择去太空的哪个地方？",
+        "answer": "她会去火星，因为深入太空回答基本问题很重要，但先要重返月球验证技术。",
+        "keys": [
+          "Mars",
+          "deeper into space",
+          "fundamental questions",
+          "moon",
+          "Artemis"
+        ]
+      },
+      {
+        "q": "在太空近一年后，克里斯蒂娜·科赫是准备好回家还是想待更久？",
+        "answer": "两者都有：她准备好回家见亲友，但如果他们能来访，她可能永远待下去。",
+        "keys": [
+          "both",
+          "ready to come home",
+          "friends and loved ones",
+          "visit",
+          "stay forever"
+        ]
+      },
+      {
+        "q": "克里斯蒂娜·科赫在空间站拍的最喜欢的照片是什么？",
+        "answer": "她最喜欢的是拍摄杰西卡·迈尔、奥列格·斯克里波奇卡和阿里·阿尔曼苏里发射的照片，火箭像星星并有光晕，象征实现梦想。",
+        "keys": [
+          "launch",
+          "rocket",
+          "star",
+          "halo",
+          "dream"
+        ]
+      }
+    ],
+    "scenario": "在已有生活场景中练习相关表达。",
+    "goals": [
+      "听懂主旨",
+      "复现关键内容",
+      "积累可迁移表达"
+    ],
+    "turns": [],
+    "relatedScenario": "work",
+    "sourceUrl": "https://images.nasa.gov/details/NHQ_2020_0212_AskNASA - Whats it Like to be in Space for a Year",
+    "poster": "/media/nasa-year.png",
+    "expressions": [
+      {
+        "text": "are you ready for the event",
+        "meaning": "你准备好进行活动了吗？",
+        "segment": 0
+      },
+      {
+        "text": "I'm ready",
+        "meaning": "我准备好了",
+        "segment": 1
+      },
+      {
+        "text": "most of all",
+        "meaning": "最重要的是",
+        "segment": 4
+      },
+      {
+        "text": "if you could pick",
+        "meaning": "如果你可以选择",
+        "segment": 6
+      },
+      {
+        "text": "I'd have to say",
+        "meaning": "我得说",
+        "segment": 7
+      },
+      {
+        "text": "a little bit of both",
+        "meaning": "两者都有一些",
+        "segment": 9
+      }
+    ]
+  }
+]

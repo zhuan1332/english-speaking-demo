@@ -1,0 +1,326 @@
+[
+  {
+    "en": "Hi, I'm Jacob Keaton this is #AskNASA.",
+    "start": 0.233,
+    "end": 1.901,
+    "zh": "嗨，我是雅各布·基顿，这里是#问NASA。"
+  },
+  {
+    "en": "I'm here to answer your questions about the International Space Station.",
+    "start": 1.968,
+    "end": 5.305,
+    "zh": "我在这里回答你们关于国际空间站的问题。"
+  },
+  {
+    "en": "[Music] What is the International Space Station?",
+    "start": 5.372,
+    "end": 13.713,
+    "zh": "[音乐] 什么是国际空间站？"
+  },
+  {
+    "en": "This is the International Space Station.",
+    "start": 13.78,
+    "end": 16.716,
+    "zh": "这就是国际空间站。"
+  },
+  {
+    "en": "This is an orbiting outpost that is humanities first permanent home away from home.",
+    "start": 16.783,
+    "end": 20.854,
+    "zh": "这是一个轨道前哨，是人类在太空的第一个永久家园。"
+  },
+  {
+    "en": "It was built over the course of a decade by fifteen different countries and five space agencies.",
+    "start": 20.92,
+    "end": 26.226,
+    "zh": "它由十五个国家和五个航天机构历时十年建造而成。"
+  },
+  {
+    "en": "Onboard the crew lives in these cylindrical sections together they are about the size of a five-bedroom house that houses six people.",
+    "start": 26.292,
+    "end": 32.198,
+    "zh": "在船上，船员们住在这几个圆柱形的舱段里，加在一起大约相当于一个五卧室的房子，可容纳六个人。"
+  },
+  {
+    "en": "This right here is the Canadaarm which is a robotic arm that lives outside its about fifty feet long, maybe a little more.",
+    "start": 32.265,
+    "end": 38.171,
+    "zh": "这里就是加拿大臂，它是一条机械臂，位于外部，大约五十英尺长，或许更长一点。"
+  },
+  {
+    "en": "And it's capable of moving all of these pieces of space station around like a construction site.",
+    "start": 38.238,
+    "end": 42.642,
+    "zh": "它能够像在建筑工地一样移动空间站的各个部件。"
+  },
+  {
+    "en": "This is the Japanese laboratory complex, right here.",
+    "start": 42.709,
+    "end": 44.978,
+    "zh": "这里是日本实验舱，就在这儿。"
+  },
+  {
+    "en": "We've got a little astronaut right there for scale.",
+    "start": 45.044,
+    "end": 47.614,
+    "zh": "那儿有一个小小的宇航员作为比例参考。"
+  },
+  {
+    "en": "Each one of these boxes is an external experiment that is exposed to the vacuum of space.",
+    "start": 47.68,
+    "end": 53.386,
+    "zh": "这些箱子每一个都是一个外部实验，暴露在太空的真空中。"
+  },
+  {
+    "en": "Over here we have the European lab.",
+    "start": 53.453,
+    "end": 55.321,
+    "zh": "这边是欧洲实验舱。"
+  },
+  {
+    "en": "None of these components ever met on the ground.",
+    "start": 55.388,
+    "end": 57.724,
+    "zh": "这些部件从未在地面上组装过。"
+  },
+  {
+    "en": "The first time they ever touched each other was in space and they all worked perfectly because our engineers and teams have worked together so closely before we launched them.",
+    "start": 57.791,
+    "end": 65.799,
+    "zh": "它们第一次接触是在太空中，而且都完美运作，因为我们的工程师和团队在发射前就紧密合作了。"
+  },
+  {
+    "en": "Moving back here is the United States lab, thats where everything meets and joins up.",
+    "start": 65.865,
+    "end": 69.969,
+    "zh": "回到这里，是美国实验舱，那里是所有东西交汇对接的地方。"
+  },
+  {
+    "en": "This is the airlock right here, thats where astronauts do spacewalks from.",
+    "start": 70.036,
+    "end": 72.939,
+    "zh": "这里就是气闸舱，宇航员从这儿进行太空行走。"
+  },
+  {
+    "en": "They put on their spacesuits and they can go outside.",
+    "start": 73.006,
+    "end": 74.674,
+    "zh": "他们穿上航天服，就可以到外面去。"
+  },
+  {
+    "en": "These are the solar arrays, there are eight of them and this is what powers the space station.",
+    "start": 74.741,
+    "end": 77.777,
+    "zh": "这些是太阳能电池板，一共有八个，它们为空间站提供电力。"
+  },
+  {
+    "en": "Its an entirely solar powered vehicle.",
+    "start": 77.844,
+    "end": 80.146,
+    "zh": "它是一个完全由太阳能驱动的飞行器。"
+  },
+  {
+    "en": "And thats the International Space Station, our orbiting home in space.",
+    "start": 80.213,
+    "end": 83.583,
+    "zh": "那就是国际空间站，我们在太空中的轨道之家。"
+  },
+  {
+    "en": "Can I see the space station from Earth?",
+    "start": 89.72200000000001,
+    "end": 91.791,
+    "zh": "我能从地球上看到空间站吗？"
+  },
+  {
+    "en": "Yes you can.",
+    "start": 91.858,
+    "end": 92.459,
+    "zh": "是的，你可以。"
+  },
+  {
+    "en": "The space station's actually the third brightest object in the sky after the Sun and Moon.",
+    "start": 92.525,
+    "end": 96.529,
+    "zh": "空间站实际上是天空中仅次于太阳和月亮的第三亮的天体。"
+  },
+  {
+    "en": "It orbits the Earth once every ninety minutes, but it needs the Suns light to shine on these arrays so that we can see it.",
+    "start": 96.596,
+    "end": 102.33500000000001,
+    "zh": "它每九十分钟绕地球一圈，但需要太阳光照在这些太阳能板上，我们才能看到它。"
+  },
+  {
+    "en": "If you have a pair of binoculars you can actually make out pieces of the space station from the ground, but you dont need a telescope.",
+    "start": 102.402,
+    "end": 108.007,
+    "zh": "如果你有望远镜，你其实可以从地面上分辨出空间站的部件，但你不需要天文望远镜。"
+  },
+  {
+    "en": "A telescope zooms in too much and it moves far too fast.",
+    "start": 108.074,
+    "end": 111.244,
+    "zh": "天文望远镜放大的倍数太大，而它移动得太快了。"
+  },
+  {
+    "en": "NASA has a website called SpotTheStation which tells you when to go look.",
+    "start": 111.311,
+    "end": 114.581,
+    "zh": "NASA有一个叫SpotTheStation的网站，它会告诉你什么时候去看。"
+  },
+  {
+    "en": "You can walk outside and it looks just like an airplane moving through the sky except it doesn't flash and its very, very bright.",
+    "start": 114.64699999999999,
+    "end": 120.053,
+    "zh": "你走出去，它看起来就像一架飞机在天空中移动，只是它不闪烁，而且非常非常亮。"
+  },
+  {
+    "en": "The space station weighs about nine hundred thousand pounds and took more that forty rocket launches to get it into space.",
+    "start": 121.488,
+    "end": 126.493,
+    "zh": "空间站重约九十万磅，需要四十多次火箭发射才能将其送入太空。"
+  },
+  {
+    "en": "The space station runs on Greenwich Mean Time because the space station partnership spreads around the entire world so we had to pick one time zone that everybody could reference off of.",
+    "start": 126.559,
+    "end": 134.868,
+    "zh": "空间站使用格林尼治标准时间，因为空间站的合作伙伴遍布全世界，所以我们必须选择一个每个人都能参照的时区。"
+  },
+  {
+    "en": "The space station does have Wi-Fi.",
+    "start": 134.934,
+    "end": 136.903,
+    "zh": "空间站确实有Wi-Fi。"
+  },
+  {
+    "en": "A lot of the external payloads communicate with the inside of the space station via Wi-Fi.",
+    "start": 136.97,
+    "end": 141.941,
+    "zh": "很多外部载荷通过Wi-Fi与空间站内部通信。"
+  },
+  {
+    "en": "The space stations about the size of a football field including the endzones from end-to-end and from front-to-back is about the size of a football field to the sidelines.",
+    "start": 142.008,
+    "end": 151.084,
+    "zh": "空间站的大小大约相当于一个足球场，包括端区，从头到尾的长度，从前到后的宽度，都大约相当于一个足球场到边线的距离。"
+  },
+  {
+    "en": "How fast does the space station move?",
+    "start": 153.186,
+    "end": 155.989,
+    "zh": "空间站移动的速度有多快？"
+  },
+  {
+    "en": "Space station travels about seventeen thousand five hundred miles an hour, which is whats called orbital velocity for low Earth orbit.",
+    "start": 156.055,
+    "end": 161.995,
+    "zh": "空间站以大约每小时一万七千五百英里的速度飞行，这就是所谓的近地轨道的轨道速度。"
+  },
+  {
+    "en": "This means it circles the Earth once every ninety minutes.",
+    "start": 162.061,
+    "end": 164.731,
+    "zh": "这意味着它每九十分钟绕地球一圈。"
+  },
+  {
+    "en": "That means the crew gets to see sixteen sunrises and sixteen sunsets every day.",
+    "start": 164.797,
+    "end": 168.668,
+    "zh": "这意味着宇航员每天能看到十六次日出和十六次日落。"
+  },
+  {
+    "en": "What do the astronauts on space station work on?",
+    "start": 170.637,
+    "end": 172.472,
+    "zh": "空间站上的宇航员在做哪些工作？"
+  },
+  {
+    "en": "The crew on the space station is there to do research into all kinds of scientific disciplines from Earth science to space science to microgravity research to biology to just what it's like to live and work in space.",
+    "start": 172.539,
+    "end": 184.017,
+    "zh": "空间站上的宇航员在那里从事各种科学领域的研究，从地球科学到太空科学，到微重力研究，到生物学，再到在太空生活和工作是怎样的体验。"
+  },
+  {
+    "en": "When the crew isn't maintaining the space station, they are exploring the effects of microgravity on their own bodies as well as on the systems we will need to go further into the universe.",
+    "start": 184.083,
+    "end": 191.691,
+    "zh": "当宇航员不在维护空间站时，他们就在探索微重力对自身身体以及我们未来深入宇宙所需的系统的影响。"
+  },
+  {
+    "en": "[Music] NASA's working with its partners in commercial industry to transfer the lessons of the space station on to them so they can learn operate in low Earth orbit potentially building more platforms there to conduct all sorts of new and exciting research.",
+    "start": 191.758,
+    "end": 205.972,
+    "zh": "[音乐] NASA正与商业行业合作伙伴合作，将空间站的经验传授给他们，以便他们学习在近地轨道运营，可能在那里建造更多平台，开展各种新奇而激动人心的研究。"
+  },
+  {
+    "en": "NASA will be moving on to build an outpost around the Moon called the Gateway which is going to enable lunar exploration.",
+    "start": 206.039,
+    "end": 211.544,
+    "zh": "NASA将继续在月球周围建造一个名为“门户”的前哨站，这将支持月球探索。"
+  },
+  {
+    "en": "[Music] How will the space station help us go farther into space?",
+    "start": 211.611,
+    "end": 217.617,
+    "zh": "[音乐] 空间站将如何帮助我们更深入地探索太空？"
+  },
+  {
+    "en": "The space station, as our first permanent home in space has taught us what we really need to live and work and be productive in the space environment.",
+    "start": 217.684,
+    "end": 224.39,
+    "zh": "空间站作为我们在太空中的第一个永久家园，教会了我们真正需要在太空环境中生活、工作和保持高效所需的一切。"
+  },
+  {
+    "en": "The space station is about three hours from home if we ever need to get home.",
+    "start": 224.457,
+    "end": 228.461,
+    "zh": "空间站距离地球大约三个小时的路程，如果我们需要返回家园。"
+  },
+  {
+    "en": "As we go to the Moon under the Artemis program the crews will be about three days from home.",
+    "start": 228.528,
+    "end": 232.565,
+    "zh": "在阿尔忒弥斯计划下，我们前往月球时，宇航员将大约需要三天才能返回地球。"
+  },
+  {
+    "en": "After we learn how to work and live on the Moon we are going to go on to Mars.",
+    "start": 232.632,
+    "end": 236.102,
+    "zh": "在我们学会在月球上工作和生活后，我们将前往火星。"
+  },
+  {
+    "en": "Mars can be anywhere from six to nine months from home.",
+    "start": 236.16899999999998,
+    "end": 238.70499999999998,
+    "zh": "火星距离地球可能需要六到九个月的旅程。"
+  },
+  {
+    "en": "The space station will continue to be our base camp in low Earth orbit as we continue under the Artemis program to the Moon and on to Mars.",
+    "start": 238.77100000000002,
+    "end": 244.944,
+    "zh": "空间站将继续作为我们在近地轨道的大本营，而我们将在阿尔忒弥斯计划下继续前往月球及更远的火星。"
+  },
+  {
+    "en": "Coolest thing about the space station in my mind is the fact that fifteen countries worked together to build this and more than a hundred other countries have been invited onboard to conduct all sorts of experiments.",
+    "start": 245.011,
+    "end": 254.721,
+    "zh": "在我看来，空间站最酷的地方在于十五个国家合作建造了它，还有一百多个国家受邀登站进行各种实验。"
+  },
+  {
+    "en": "Its truly a global enterprise and it shows how when we put our minds to it we can really achieve something amazing.",
+    "start": 254.787,
+    "end": 259.993,
+    "zh": "这确实是一项全球性事业，它展示了当我们齐心协力时，我们确实能取得惊人的成就。"
+  },
+  {
+    "en": "[Music] Do you have a question for NASA?",
+    "start": 260.059,
+    "end": 266.432,
+    "zh": "[音乐] 你有问题要问NASA吗？"
+  },
+  {
+    "en": "Send your questions to our experts on Twitter using #AskNASA.",
+    "start": 266.499,
+    "end": 272.005,
+    "zh": "使用#AskNASA在Twitter上向我们的专家发送你的问题。"
+  }
+]

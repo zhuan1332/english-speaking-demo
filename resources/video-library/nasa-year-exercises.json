@@ -1,0 +1,77 @@
+{
+  "title": "问NASA：太空生活与成就",
+  "subtitle": "Ask NASA: Life and Achievements in Space",
+  "relatedScenario": "work",
+  "questions": [
+    {
+      "q": "克里斯蒂娜·科赫最自豪的个人空间成就是什么？",
+      "answer": "她说是回馈和贡献于她一生高度敬重的项目，包括培训团队、工程团队、地面实时操作团队和她的宇航员同伴们。",
+      "keys": [
+        "giving back",
+        "contributing",
+        "program",
+        "teams",
+        "proud"
+      ]
+    },
+    {
+      "q": "克里斯蒂娜·科赫会选择去太空的哪个地方？",
+      "answer": "她会去火星，因为深入太空回答基本问题很重要，但先要重返月球验证技术。",
+      "keys": [
+        "Mars",
+        "deeper into space",
+        "fundamental questions",
+        "moon",
+        "Artemis"
+      ]
+    },
+    {
+      "q": "在太空近一年后，克里斯蒂娜·科赫是准备好回家还是想待更久？",
+      "answer": "两者都有：她准备好回家见亲友，但如果他们能来访，她可能永远待下去。",
+      "keys": [
+        "both",
+        "ready to come home",
+        "friends and loved ones",
+        "visit",
+        "stay forever"
+      ]
+    },
+    {
+      "q": "克里斯蒂娜·科赫在空间站拍的最喜欢的照片是什么？",
+      "answer": "她最喜欢的是拍摄杰西卡·迈尔、奥列格·斯克里波奇卡和阿里·阿尔曼苏里发射的照片，火箭像星星并有光晕，象征实现梦想。",
+      "keys": [
+        "launch",
+        "rocket",
+        "star",
+        "halo",
+        "dream"
+      ]
+    }
+  ],
+  "expressions": [
+    [
+      "are you ready for the event",
+      "你准备好进行活动了吗？"
+    ],
+    [
+      "I'm ready",
+      "我准备好了"
+    ],
+    [
+      "most of all",
+      "最重要的是"
+    ],
+    [
+      "if you could pick",
+      "如果你可以选择"
+    ],
+    [
+      "I'd have to say",
+      "我得说"
+    ],
+    [
+      "a little bit of both",
+      "两者都有一些"
+    ]
+  ]
+}

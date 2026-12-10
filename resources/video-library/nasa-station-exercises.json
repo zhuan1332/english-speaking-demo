@@ -1,0 +1,76 @@
+{
+  "title": "认识国际空间站",
+  "subtitle": "What is the International Space Station?",
+  "relatedScenario": "work",
+  "questions": [
+    {
+      "q": "视频中说空间站依靠什么供电？",
+      "answer": "太阳能电池阵列，完全依靠太阳能供电。",
+      "keys": [
+        "solar",
+        "sun",
+        "太阳",
+        "太阳能"
+      ]
+    },
+    {
+      "q": "空间站大约多久绕地球一圈？",
+      "answer": "约九十分钟。",
+      "keys": [
+        "ninety",
+        "90",
+        "九十"
+      ]
+    },
+    {
+      "q": "视频中为什么空间站统一使用格林尼治时间？",
+      "answer": "合作伙伴遍布世界，需要一个共同参考的时区。",
+      "keys": [
+        "time zone",
+        "reference",
+        "world",
+        "时区",
+        "统一",
+        "世界"
+      ]
+    },
+    {
+      "q": "讲述者认为空间站最酷的一点是什么？",
+      "answer": "多个国家合作建造，并邀请更多国家开展实验，体现全球合作。",
+      "keys": [
+        "countries",
+        "together",
+        "global",
+        "国家",
+        "合作",
+        "全球"
+      ]
+    }
+  ],
+  "expressions": [
+    [
+      "home away from home",
+      "第二个家"
+    ],
+    [
+      "over the course of",
+      "在……期间"
+    ],
+    [
+      "capable of",
+      "能够"
+    ],
+    [
+      "a pair of",
+      "一副；一双"
+    ],
+    [
+      "all kinds of",
+      "各种各样的"
+    ],
+    [
+      "put our minds to it",
+      "下定决心并专心去做"
+    ]
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "title": "一起了解月球",
+  "subtitle": "Questions about the Moon",
+  "relatedScenario": "hello",
+  "questions": [
+    {
+      "q": "视频中科学家认为月球上的水可能藏在哪里？",
+      "answer": "月球极地永久阴影中的陨石坑，那里非常寒冷。",
+      "keys": [
+        "poles",
+        "craters",
+        "shadow",
+        "极地",
+        "阴影",
+        "陨石坑"
+      ]
+    },
+    {
+      "q": "视频中说阿波罗计划曾将多少个登月舱送到月球表面？",
+      "answer": "六个。",
+      "keys": [
+        "six",
+        "6",
+        "六"
+      ]
+    },
+    {
+      "q": "月球是否有永远黑暗的一面？",
+      "answer": "没有，两面都有白天和黑夜。",
+      "keys": [
+        "no",
+        "both",
+        "day",
+        "没有",
+        "两面",
+        "白天"
+      ]
+    },
+    {
+      "q": "她为什么画月球和火星？",
+      "answer": "她觉得太阳系美丽而富有启发，想用绘画表达。",
+      "keys": [
+        "beautiful",
+        "inspiring",
+        "美丽",
+        "启发",
+        "绘画"
+      ]
+    }
+  ],
+  "expressions": [
+    [
+      "THAT'S A GREAT QUESTION",
+      "这是个好问题"
+    ],
+    [
+      "IN ORDER TO",
+      "为了"
+    ],
+    [
+      "FIND OUT",
+      "弄清楚"
+    ],
+    [
+      "AS WELL AS WE CAN",
+      "尽我们所能"
+    ],
+    [
+      "YOU KNOW WHAT",
+      "你知道吗"
+    ],
+    [
+      "IS THAT RIGHT",
+      "是这样吗"
+    ]
+  ]
+}

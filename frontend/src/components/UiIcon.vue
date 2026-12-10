@@ -1,0 +1,6 @@
+<script setup lang="ts">
+import { House, Play, Headphones, MessagesSquare, Bookmark, BookOpen, ChartNoAxesCombined, ArrowUpRight, ArrowRight, ArrowLeft, ChevronRight, Check, Plus, X, Search, Clock, LockKeyhole, UnlockKeyhole, Mic, Pause, Volume2, RotateCcw, Download, Settings2, Sparkles, Coffee, CalendarDays, Utensils, Users, Hotel, BriefcaseBusiness, Send, Trash2, CheckCircle2, CircleHelp, Repeat2, Leaf, ChevronDown } from 'lucide-vue-next';
+defineProps<{name:string;size?:number}>();
+const icons:Record<string,unknown>={home:House,play:Play,headphones:Headphones,chat:MessagesSquare,bookmark:Bookmark,book:BookOpen,chart:ChartNoAxesCombined,up:ArrowUpRight,arrow:ArrowRight,back:ArrowLeft,chevron:ChevronRight,check:Check,plus:Plus,x:X,search:Search,clock:Clock,lock:LockKeyhole,unlock:UnlockKeyhole,mic:Mic,pause:Pause,volume:Volume2,reset:RotateCcw,download:Download,settings:Settings2,spark:Sparkles,coffee:Coffee,calendar:CalendarDays,meal:Utensils,people:Users,hotel:Hotel,work:BriefcaseBusiness,send:Send,trash:Trash2,done:CheckCircle2,help:CircleHelp,repeat:Repeat2,leaf:Leaf,down:ChevronDown};
+</script>
+<template><component :is="icons[name]||icons.spark" :size="size||19" :stroke-width="1.7" aria-hidden="true" /></template>

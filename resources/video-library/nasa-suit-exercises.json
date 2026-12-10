@@ -1,0 +1,80 @@
+{
+  "title": "认识下一代航天服",
+  "subtitle": "Meet the next-generation spacesuits",
+  "relatedScenario": "work",
+  "questions": [
+    {
+      "q": "视频中的新一代舱外航天服怎样帮助宇航员工作？",
+      "answer": "活动能力更强，便于采集岩石、开展地质研究和操作月球车。",
+      "keys": [
+        "mobility",
+        "move",
+        "rock",
+        "活动",
+        "岩石",
+        "移动"
+      ]
+    },
+    {
+      "q": "Orion 生存服主要在什么阶段穿着？",
+      "answer": "飞船发射和返回进入阶段，也支持紧急情况。",
+      "keys": [
+        "launch",
+        "entry",
+        "emergency",
+        "发射",
+        "返回",
+        "紧急"
+      ]
+    },
+    {
+      "q": "为什么生存服采用橙色？",
+      "answer": "搜救人员更容易看见橙色。",
+      "keys": [
+        "visible",
+        "rescue",
+        "看见",
+        "醒目",
+        "搜救"
+      ]
+    },
+    {
+      "q": "腿上的氧气瓶在视频中有什么作用？",
+      "answer": "离开飞船连接时，在紧急情况下提供约三十分钟空气。",
+      "keys": [
+        "oxygen",
+        "thirty",
+        "30",
+        "氧气",
+        "三十",
+        "空气"
+      ]
+    }
+  ],
+  "expressions": [
+    [
+      "pick up",
+      "捡起；拿起"
+    ],
+    [
+      "putting on",
+      "穿上"
+    ],
+    [
+      "taking it off",
+      "把它脱下"
+    ],
+    [
+      "up to six days",
+      "最长六天"
+    ],
+    [
+      "you mean these",
+      "你是说这些吗"
+    ],
+    [
+      "In case",
+      "以防；假如"
+    ]
+  ]
+}

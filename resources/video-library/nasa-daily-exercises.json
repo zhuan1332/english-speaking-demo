@@ -1,0 +1,80 @@
+{
+  "title": "太空中的日常生活",
+  "subtitle": "Daily life in space",
+  "relatedScenario": "hello",
+  "questions": [
+    {
+      "q": "视频中如何在地球上模拟部分失重效果？",
+      "answer": "在大水池中保持中性浮力，既不上浮也不下沉。",
+      "keys": [
+        "pool",
+        "water",
+        "buoyancy",
+        "水池",
+        "水下",
+        "浮力"
+      ]
+    },
+    {
+      "q": "她带了哪两件个人物品去太空？",
+      "answer": "短笛和从六岁起陪伴她的熊猫玩偶。",
+      "keys": [
+        "piccolo",
+        "panda",
+        "短笛",
+        "熊猫",
+        "玩偶"
+      ]
+    },
+    {
+      "q": "宇航员睡觉时如何避免四处漂浮？",
+      "answer": "睡袋固定在墙边，也可以用带子固定身体。",
+      "keys": [
+        "bag",
+        "strap",
+        "belt",
+        "睡袋",
+        "固定",
+        "带子"
+      ]
+    },
+    {
+      "q": "太空厕所如何收集排泄物？",
+      "answer": "利用风扇产生气流，像吸尘器一样将物质吸入并收集。",
+      "keys": [
+        "fan",
+        "vacuum",
+        "风扇",
+        "气流",
+        "吸尘",
+        "吸入"
+      ]
+    }
+  ],
+  "expressions": [
+    [
+      "GET USED TO",
+      "习惯于"
+    ],
+    [
+      "TAKE INTO ACCOUNT",
+      "考虑到"
+    ],
+    [
+      "AS NEEDED",
+      "按需要"
+    ],
+    [
+      "EVERY ONCE IN A WHILE",
+      "偶尔"
+    ],
+    [
+      "TAKE A MOMENT",
+      "花一点时间"
+    ],
+    [
+      "NO MATTER WHO WE ARE",
+      "无论我们是谁"
+    ]
+  ]
+}
