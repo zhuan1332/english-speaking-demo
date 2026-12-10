@@ -7,6 +7,14 @@ const reports=[];const flowWidth=Number(process.env.FLOW_WIDTH||375);
 const makeState=()=>({progress:{coffee:{passes:2,ready:false,viewed:true,ranges:[],position:0,drafts:{},answers:{},checks:{},recordings:[]}},words:[{id:'word-test',text:'Could you give me a little more time?',meaning:'可以再给我一点时间吗？',note:'在工作中礼貌地请求延期',type:'表达',tags:'工作',date:'2026-11-25T00:00:00Z',due:'2026-11-01T00:00:00Z',level:0,sources:[{lesson:'coffee',segment:0,sentence:'Could you give me a little more time?',zh:'可以再给我一点时间吗？'}]}],events:[...(process.env.INTEREST_ONLY?[]:[{id:'learning-interests',type:'preferences',date:'2026-12-10T00:00:00Z',title:'学习兴趣',interests:process.env.PRODUCT_SCREENSHOTS?['拓展听力']:[]}]),{id:'event-test',type:'watch',title:'完成第二遍无字幕观看',lesson:'coffee',date:'2026-11-25T00:00:00Z'}],reviews:[],chats:[]});
 async function setup(width,role='admin'){
  const context=await browser.newContext({viewport:{width,height:844},deviceScaleFactor:1});let state=makeState(),revision=1,logged=true;
+ if(process.env.SCREENSHOT_NAMES){
+  state.words=[
+   {text:'astronaut',meaning:'宇航员',type:'单词',tags:'太空科学',note:''},
+   {text:'Could you give me a little more time?',meaning:'可以再给我一点时间吗？',type:'表达',tags:'工作',note:'礼貌地请求更多时间'},
+   {text:'step by step',meaning:'一步一步地；循序渐进地',type:'词组',tags:'日常表达',note:''}
+  ].map((w,i)=>({...w,id:'sample-word-'+i,date:'2026-12-10T01:00:00Z',due:'2026-12-10T01:00:00Z',level:0,sources:[]}));
+  state.events=state.events.filter(e=>e.type==='preferences').concat([{id:'sample-watch',type:'watch',title:'完成无字幕观看',lesson:'nasa-career',date:'2026-12-10T02:00:00Z'}]);
+ }
  await context.route('**/api/**',async route=>{
   const req=route.request(),path=new URL(req.url()).pathname;let body={};try{body=req.postDataJSON()||{}}catch{}
   let result={};const user={id:999999,username:'visual_test',role};
@@ -64,13 +72,14 @@ try{
   }
   if(process.env.PRODUCT_SCREENSHOTS){
    const dest=new URL('../../docs/screenshots/',import.meta.url);await fs.mkdir(dest,{recursive:true});
-   for(const [name,path] of [['home','/'],['videos','/videos'],['video-practice','/learn/nasa-career?tab=transcript'],['dictation','/learn/nasa-career?tab=dictation'],['shadowing','/learn/nasa-career?tab=shadow'],['scenarios','/scenarios']]){
+   for(const [name,path] of [['home','/'],['videos','/videos'],['video-practice','/learn/nasa-career?tab=transcript'],['dictation','/learn/nasa-career?tab=dictation'],['shadowing','/learn/nasa-career?tab=shadow'],['scenarios','/scenarios'],['vocabulary','/vocabulary'],['history','/history']]){
+    if(process.env.SCREENSHOT_NAMES&&!process.env.SCREENSHOT_NAMES.split(',').includes(name))continue;
     await goto(path);await page.evaluate(()=>document.fonts.ready);
     const captureTab={'video-practice':'原文积累',dictation:'听写复现',shadowing:'跟读练习'}[name];if(captureTab)await page.getByRole('button',{name:captureTab,exact:true}).click();
     if(['video-practice','dictation','shadowing'].includes(name)){await page.locator('video').evaluate(async v=>{if(v.readyState<2)await new Promise(resolve=>v.addEventListener('loadeddata',resolve,{once:true}));v.currentTime=12;await new Promise(resolve=>v.addEventListener('seeked',resolve,{once:true}));v.pause();});}
     if(name==='dictation'){await page.getByLabel('听写内容').fill('Hi I am Jasmin');await page.getByRole('button',{name:'校验这次听写'}).click();}
     if(name==='shadowing'){await page.getByRole('button',{name:'查看英文原句'}).click();}
-    await page.mouse.move(0,0);await page.waitForTimeout(1800);await page.screenshot({path:new URL(name+'.png',dest).pathname.replace(/^\/(\w:)/,'$1'),fullPage:['dictation','shadowing'].includes(name)});
+    await page.mouse.move(0,0);await page.waitForTimeout(1800);await page.screenshot({path:new URL(name+'.png',dest).pathname.replace(/^\/(\w:)/,'$1'),fullPage:['dictation','shadowing','vocabulary','history'].includes(name)});
    }
    await browser.close();process.exit(0);
   }
