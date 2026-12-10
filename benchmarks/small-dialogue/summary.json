@@ -1,0 +1,26 @@
+{
+  "baseline": {
+    "strict_pass": 4,
+    "total": 8,
+    "mean_seconds": 5.79,
+    "median_seconds": 5.66,
+    "usage": {
+      "prompt_tokens": 1625,
+      "completion_tokens": 144,
+      "total_tokens": 1769
+    }
+  },
+  "candidate": {
+    "strict_pass": 6,
+    "total": 8,
+    "mean_seconds": 4.6,
+    "median_seconds": 5.06,
+    "usage": {
+      "prompt_tokens": 3468,
+      "completion_tokens": 156,
+      "total_tokens": 3624
+    }
+  },
+  "production_prompt_changed": false,
+  "calls": 16
+}

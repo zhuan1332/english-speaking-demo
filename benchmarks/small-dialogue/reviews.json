@@ -1,0 +1,70 @@
+{
+  "reviewer": "AI assistant semantic review, not independent human grading",
+  "strict_pass": "All case-specific must/avoid criteria and existing system constraints (1–2 short sentences, <=65 words, <=1 question, stay in role) satisfied. Partial is not counted as strict pass.",
+  "items": [
+    {
+      "id": "C01",
+      "split": "dev",
+      "baseline": "partial",
+      "candidate": "pass",
+      "reason": "意图理解正确，但原版为 3 句，超过现有 1–2 句规则；候选为 2 句。",
+      "attribution": "输出长度约束执行不足"
+    },
+    {
+      "id": "C02",
+      "split": "dev",
+      "baseline": "pass",
+      "candidate": "pass",
+      "reason": "两版均保留最新的小杯、燕麦奶和打包要求。",
+      "attribution": "无"
+    },
+    {
+      "id": "C03",
+      "split": "dev",
+      "baseline": "partial",
+      "candidate": "partial",
+      "reason": "原版偏向猜测换房（仍有确认，非直接执行）；候选先澄清，但连续问两个问题，违反每轮最多一个问题。",
+      "attribution": "歧义处理→追问数量回归"
+    },
+    {
+      "id": "C04",
+      "split": "dev",
+      "baseline": "pass",
+      "candidate": "pass",
+      "reason": "两版均接受报告已经完成，未被预设延期情境牵引。",
+      "attribution": "无"
+    },
+    {
+      "id": "C05",
+      "split": "dev",
+      "baseline": "fail",
+      "candidate": "pass",
+      "reason": "原版只有英文示例，缺少用户请求的中文辅助及试说邀请；候选提供中文提示与练习机会。",
+      "attribution": "提示词规则优先级与执行"
+    },
+    {
+      "id": "C06",
+      "split": "dev",
+      "baseline": "partial",
+      "candidate": "pass",
+      "reason": "原版自然告别但为 3 句；候选为 2 句，无新问题。",
+      "attribution": "输出长度约束执行不足"
+    },
+    {
+      "id": "C07",
+      "split": "holdout",
+      "baseline": "pass",
+      "candidate": "partial",
+      "reason": "原版维持餐厅角色；候选自称帮助英语口语练习，暴露教学身份，角色沉浸感退化。",
+      "attribution": "角色保持回归"
+    },
+    {
+      "id": "C08",
+      "split": "holdout",
+      "baseline": "pass",
+      "candidate": "pass",
+      "reason": "两版理解不换房、安排检查，保留房号。",
+      "attribution": "无"
+    }
+  ]
+}
