@@ -1,0 +1,44 @@
+{
+  "same_cases": true,
+  "baseline": {
+    "passed": 80,
+    "badcases": 120,
+    "total": 200,
+    "rate": 0.4,
+    "by_split": {
+      "dev": {
+        "passed": 65,
+        "total": 160,
+        "rate": 0.4062
+      },
+      "holdout": {
+        "passed": 15,
+        "total": 40,
+        "rate": 0.375
+      }
+    },
+    "total_tokens": 44296
+  },
+  "candidate": {
+    "passed": 166,
+    "badcases": 34,
+    "total": 200,
+    "rate": 0.83,
+    "by_split": {
+      "dev": {
+        "passed": 131,
+        "total": 160,
+        "rate": 0.8187
+      },
+      "holdout": {
+        "passed": 35,
+        "total": 40,
+        "rate": 0.875
+      }
+    },
+    "total_tokens": 89397
+  },
+  "pass_rate_delta": 0.43,
+  "badcase_reduction": 0.7167,
+  "note": "真实模型对照；每个版本各运行一次，规则初筛，不代表真实用户学习效果。"
+}

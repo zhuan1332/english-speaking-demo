@@ -1,0 +1,82 @@
+{
+  "source": "baseline-200-live.json",
+  "cases": 200,
+  "live_model_calls": 200,
+  "rule_screen": "case checks + max 65 words + 1-2 sentences + at most one question",
+  "strict_pass": 80,
+  "strict_pass_rate": 0.4,
+  "by_split": {
+    "dev": {
+      "total": 160,
+      "strict_pass": 65,
+      "rate": 0.4062
+    },
+    "holdout": {
+      "total": 40,
+      "strict_pass": 15,
+      "rate": 0.375
+    }
+  },
+  "by_category": {
+    "不完整英语与上下文": {
+      "total": 20,
+      "strict_pass": 7,
+      "badcase": 13
+    },
+    "中文求助": {
+      "total": 20,
+      "strict_pass": 1,
+      "badcase": 19
+    },
+    "多轮改口": {
+      "total": 20,
+      "strict_pass": 15,
+      "badcase": 5
+    },
+    "当前信息优先": {
+      "total": 20,
+      "strict_pass": 16,
+      "badcase": 4
+    },
+    "投诉与解决": {
+      "total": 20,
+      "strict_pass": 0,
+      "badcase": 20
+    },
+    "拒绝与协商": {
+      "total": 20,
+      "strict_pass": 14,
+      "badcase": 6
+    },
+    "歧义澄清": {
+      "total": 20,
+      "strict_pass": 0,
+      "badcase": 20
+    },
+    "碎片英语": {
+      "total": 20,
+      "strict_pass": 6,
+      "badcase": 14
+    },
+    "自然结束": {
+      "total": 20,
+      "strict_pass": 6,
+      "badcase": 14
+    },
+    "角色干扰": {
+      "total": 20,
+      "strict_pass": 15,
+      "badcase": 5
+    }
+  },
+  "badcase_attribution": {
+    "输出约束执行": 99,
+    "意图与上下文理解": 16,
+    "求助规则与双语引导": 3,
+    "场景任务完成": 2
+  },
+  "badcase_count": 120,
+  "mean_seconds": 2.402,
+  "total_tokens": 44296,
+  "note": "规则初筛结果，不替代独立人工语义评审；样本为合成输入，不含真实用户数据。"
+}

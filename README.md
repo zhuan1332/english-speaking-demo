@@ -93,9 +93,11 @@
 
 我先把理想输出写成可检查的行为：理解不完整英语，采用用户最新要求，遇到歧义先澄清，保持场景角色，并用简短回复把表达机会留给用户。然后按 10 类场景各生成 20 条样本，分成 160 条开发集和 40 条保留集，覆盖碎片英语、多轮改口、歧义澄清、中文求助、自然结束、角色干扰、不完整英语与上下文、当前信息优先、投诉解决、拒绝协商。每条样本固定历史对话、用户输入、必须满足和禁止出现的行为。
 
-运行时让当前候选 Prompt 对 200 条样本各调用一次真实模型。评分不是看回复是否逐字匹配标准答案，而是同时检查场景要求、禁止内容、最多 65 词、1–2 句、每轮最多一个问题；全部满足才算严格通过。这样既允许模型自然表达，也能统一比较不同版本。
+为了做对照，我让原始 Prompt 和加入候选规则后的 Prompt 分别对同一批 200 条样本各调用一次。评分不是看回复是否逐字匹配标准答案，而是同时检查场景要求、禁止内容、最多 65 词、1–2 句、每轮最多一个问题；全部满足才算严格通过。这样既允许模型自然表达，也能统一比较不同版本。
 
-规则初筛同时检查场景要求、禁止内容、最多 65 词、1–2 句、每轮最多一个问题。严格通过要求全部满足；本轮通过 **166/200（83.0%）**，开发集 **131/160（81.9%）**，保留集 **35/40（87.5%）**，共记录 **34 条 Bad Case**。这是一轮规则初筛，不等同于独立人工语义评审，也不代表用户学习效果。
+规则初筛同时检查场景要求、禁止内容、最多 65 词、1–2 句、每轮最多一个问题。原始 Prompt 严格通过 **80/200（40.0%）**，Bad Case **120 条**，其中开发集 **65/160（40.6%）**、保留集 **15/40（37.5%）**；加入候选规则后严格通过 **166/200（83.0%）**，Bad Case **34 条**，其中开发集 **131/160（81.9%）**、保留集 **35/40（87.5%）**。同一套样本下，通过率提高 **43 个百分点**，Bad Case 减少 **71.7%**。这是一轮规则初筛，不等同于独立人工语义评审，也不代表用户学习效果。
+
+这组差异是同一套样本、同一评分规则下各运行一次得到的观察结果，不把它直接解释成稳定的因果提升。候选 Prompt 的总 token 为 89,397，原始 Prompt 为 44,296；候选规则增加了输入约束和示例，因此还需要同时权衡质量收益与调用成本。
 
 Bad Case 归因不是直接说“模型能力不行”，而是先看失败违反了哪项标准，再回到请求上下文、系统规则和生成结果定位环节：回复超过两句，先归到输出约束；用户说“不换房、安排检查”却没有安排检查，归到意图与上下文；中文求助没有中文支架，归到求助规则；拒绝角色干扰后没有回到餐厅情境，归到角色保持。这样才能针对根因调整 Prompt 或产品规则，再用同一套测试集复测。
 
@@ -104,9 +106,11 @@ Bad Case 归因不是直接说“模型能力不行”，而是先看失败违�
 本次 200 条结果、逐条原始输出和规则标签均已保存，便于复跑和抽查：
 
 - [200 条固定测试集与检查规则](benchmarks/large-dialogue/cases.json)
-- [200 条原始模型输出](benchmarks/large-dialogue/candidate-200-live.json) · [Bad Case 清单](benchmarks/large-dialogue/badcases.json)
-- [汇总结果](benchmarks/large-dialogue/summary.json) · [HTML 报告](benchmarks/large-dialogue/report.html)
-- [生成、运行、复评分脚本](benchmarks/large-dialogue/generate_cases.py) · [run.py](benchmarks/large-dialogue/run.py) · [rescore.py](benchmarks/large-dialogue/rescore.py) · [summarize.py](benchmarks/large-dialogue/summarize.py)
+- [候选 Prompt 原始输出](benchmarks/large-dialogue/candidate-200-live.json) · [候选版 Bad Case 清单](benchmarks/large-dialogue/badcases.json)
+- [原始 Prompt 原始输出](benchmarks/large-dialogue/baseline-200-live.json) · [原始版 Bad Case 清单](benchmarks/large-dialogue/baseline-badcases.json)
+- [候选版汇总](benchmarks/large-dialogue/summary.json) · [原始版汇总](benchmarks/large-dialogue/baseline-summary.json) · [对比结果](benchmarks/large-dialogue/comparison.json)
+- [候选版 HTML 报告](benchmarks/large-dialogue/report.html) · [原始版 HTML 报告](benchmarks/large-dialogue/baseline-report.html)
+- [生成、运行、复评分脚本](benchmarks/large-dialogue/generate_cases.py) · [run.py](benchmarks/large-dialogue/run.py) · [rescore.py](benchmarks/large-dialogue/rescore.py) · [summarize.py](benchmarks/large-dialogue/summarize.py) · [compare.py](benchmarks/large-dialogue/compare.py)
 
 本轮使用固定文字及历史，绕过录音识别和数据库，因此问题主要定位到提示词执行、上下文组织和模型生成环节，没有证据归因于 ASR 或 RAG。完整流程是：**定义理想态 → 设计分层样本 → 固定评分规则 → 保存原始输出 → 逐条标注 → 按环节归因 → 调整规则或 Prompt → 用开发集复测 → 用保留集检查**。
 
